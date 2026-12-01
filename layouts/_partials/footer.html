@@ -3,4 +3,5 @@
     {{ range site.Params.social }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}
   </p>
   <p>&copy; {{ now.Year }} {{ site.Title }}</p>
+  {{ with hugo.Data.art }}<p class="credit">Art in the margins: Ernst Haeckel, <a href="https://en.wikipedia.org/wiki/Kunstformen_der_Natur"><i>Kunstformen der Natur</i></a> (1904), public domain.</p>{{ end }}
 </footer>

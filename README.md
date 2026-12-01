@@ -32,3 +32,14 @@ The `-D` flag also shows the draft posts.
 ## Publish
 
 A push to `master` starts the workflow `.github/workflows/hugo.yml`. The workflow builds the site and publishes it on GitHub Pages at https://kostastsa.github.io. The Pages source in the repo settings must be "GitHub Actions".
+
+## Art in the margins
+
+The margins show line drawings from Ernst Haeckel, "Kunstformen der Natur" (1904, public domain). Each page load shows a new set. A figure with a higher score in mdview shows more often.
+
+To update the figures after you vote in mdview:
+
+1. Run `python3 scripts/import_art.py` (option: `--min-score N`, default 1).
+2. Commit `static/art/` and `data/art.json`, then push.
+
+The script takes only the Haeckel figures (ids `oNNN-NN`). It does not take the other mdview figures (ids `pNNN-N`), because their source is under copyright. The color and the opacity are in `assets/css/main.css` (`.art`).

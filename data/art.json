@@ -1,0 +1,578 @@
+[
+ {
+  "id": "o003-18",
+  "file": "o003-18-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 4,
+  "plate": 3,
+  "genus": "Stentor"
+ },
+ {
+  "id": "o002-09",
+  "file": "o002-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 3,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o007-01",
+  "file": "o007-01-line.webp",
+  "w": 584,
+  "h": 584,
+  "score": 3,
+  "plate": 7,
+  "genus": "Epibulia"
+ },
+ {
+  "id": "o086-02",
+  "file": "o086-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 3,
+  "plate": 86,
+  "genus": "Parthenope"
+ },
+ {
+  "id": "o022-04",
+  "file": "o022-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 2,
+  "plate": 22,
+  "genus": "Elaphospyris"
+ },
+ {
+  "id": "o048-10",
+  "file": "o048-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 2,
+  "plate": 48,
+  "genus": "Lucernaria"
+ },
+ {
+  "id": "o051-03",
+  "file": "o051-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 2,
+  "plate": 51,
+  "genus": "Collosphaera"
+ },
+ {
+  "id": "o065-18",
+  "file": "o065-18-line.webp",
+  "w": 358,
+  "h": 358,
+  "score": 2,
+  "plate": 65,
+  "genus": "Delesseria"
+ },
+ {
+  "id": "o001-04",
+  "file": "o001-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 1,
+  "genus": "Circogonia"
+ },
+ {
+  "id": "o002-16",
+  "file": "o002-16-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o002-20",
+  "file": "o002-20-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o004-21",
+  "file": "o004-21-line.webp",
+  "w": 392,
+  "h": 392,
+  "score": 1,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o005-16",
+  "file": "o005-16-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 5,
+  "genus": "Ascandra"
+ },
+ {
+  "id": "o006-01",
+  "file": "o006-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 6,
+  "genus": "Tubuletta"
+ },
+ {
+  "id": "o009-16",
+  "file": "o009-16-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 9,
+  "genus": "Macandrina"
+ },
+ {
+  "id": "o012-22",
+  "file": "o012-22-line.webp",
+  "w": 612,
+  "h": 612,
+  "score": 1,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o012-24",
+  "file": "o012-24-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o014-06",
+  "file": "o014-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 14,
+  "genus": "Peridinium"
+ },
+ {
+  "id": "o014-09",
+  "file": "o014-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 14,
+  "genus": "Peridinium"
+ },
+ {
+  "id": "o015-22",
+  "file": "o015-22-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 15,
+  "genus": "Zonaria"
+ },
+ {
+  "id": "o016-07",
+  "file": "o016-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 16,
+  "genus": "Pegantha"
+ },
+ {
+  "id": "o016-19",
+  "file": "o016-19-line.webp",
+  "w": 516,
+  "h": 516,
+  "score": 1,
+  "plate": 16,
+  "genus": "Pegantha"
+ },
+ {
+  "id": "o018-07",
+  "file": "o018-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 18,
+  "genus": "Linantha"
+ },
+ {
+  "id": "o019-09",
+  "file": "o019-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 19,
+  "genus": "Pennatula"
+ },
+ {
+  "id": "o021-06",
+  "file": "o021-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 21,
+  "genus": "Xiphacantha"
+ },
+ {
+  "id": "o021-11",
+  "file": "o021-11-line.webp",
+  "w": 502,
+  "h": 502,
+  "score": 1,
+  "plate": 21,
+  "genus": "Xiphacantha"
+ },
+ {
+  "id": "o022-20",
+  "file": "o022-20-line.webp",
+  "w": 478,
+  "h": 478,
+  "score": 1,
+  "plate": 22,
+  "genus": "Elaphospyris"
+ },
+ {
+  "id": "o024-06",
+  "file": "o024-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 24,
+  "genus": "Staurastrum"
+ },
+ {
+  "id": "o024-16",
+  "file": "o024-16-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 24,
+  "genus": "Staurastrum"
+ },
+ {
+  "id": "o026-04",
+  "file": "o026-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 26,
+  "genus": "Carmaris"
+ },
+ {
+  "id": "o027-05",
+  "file": "o027-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 27,
+  "genus": "Hormiphora"
+ },
+ {
+  "id": "o027-08",
+  "file": "o027-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 27,
+  "genus": "Hormiphora"
+ },
+ {
+  "id": "o028-06",
+  "file": "o028-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 28,
+  "genus": "Toreuma"
+ },
+ {
+  "id": "o030-02",
+  "file": "o030-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 30,
+  "genus": "Clypeaster"
+ },
+ {
+  "id": "o032-07",
+  "file": "o032-07-line.webp",
+  "w": 602,
+  "h": 602,
+  "score": 1,
+  "plate": 32,
+  "genus": "Pedalion"
+ },
+ {
+  "id": "o032-09",
+  "file": "o032-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 32,
+  "genus": "Pedalion"
+ },
+ {
+  "id": "o033-20",
+  "file": "o033-20-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 33,
+  "genus": "Flustra"
+ },
+ {
+  "id": "o034-08",
+  "file": "o034-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 34,
+  "genus": "Pediastrum"
+ },
+ {
+  "id": "o034-10",
+  "file": "o034-10-line.webp",
+  "w": 382,
+  "h": 382,
+  "score": 1,
+  "plate": 34,
+  "genus": "Pediastrum"
+ },
+ {
+  "id": "o036-05",
+  "file": "o036-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 36,
+  "genus": "Aequorea"
+ },
+ {
+  "id": "o036-11",
+  "file": "o036-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 36,
+  "genus": "Aequorea"
+ },
+ {
+  "id": "o037-22",
+  "file": "o037-22-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 37,
+  "genus": "Discolabe"
+ },
+ {
+  "id": "o040-06",
+  "file": "o040-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 40,
+  "genus": "Asterias"
+ },
+ {
+  "id": "o040-15",
+  "file": "o040-15-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 40,
+  "genus": "Asterias"
+ },
+ {
+  "id": "o041-01",
+  "file": "o041-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 41,
+  "genus": "Dorataspis"
+ },
+ {
+  "id": "o041-04",
+  "file": "o041-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 41,
+  "genus": "Dorataspis"
+ },
+ {
+  "id": "o041-08",
+  "file": "o041-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 41,
+  "genus": "Dorataspis"
+ },
+ {
+  "id": "o042-02",
+  "file": "o042-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 42,
+  "genus": "Ostracion"
+ },
+ {
+  "id": "o043-11",
+  "file": "o043-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 43,
+  "genus": "Aeolis"
+ },
+ {
+  "id": "o048-28",
+  "file": "o048-28-line.webp",
+  "w": 340,
+  "h": 340,
+  "score": 1,
+  "plate": 48,
+  "genus": "Lucernaria"
+ },
+ {
+  "id": "o050-19",
+  "file": "o050-19-line.webp",
+  "w": 402,
+  "h": 402,
+  "score": 1,
+  "plate": 50,
+  "genus": "Sporadipus"
+ },
+ {
+  "id": "o053-03",
+  "file": "o053-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 53,
+  "genus": "Murex"
+ },
+ {
+  "id": "o054-05",
+  "file": "o054-05-line.webp",
+  "w": 394,
+  "h": 394,
+  "score": 1,
+  "plate": 54,
+  "genus": "Octopus"
+ },
+ {
+  "id": "o057-01",
+  "file": "o057-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 57,
+  "genus": "Lepas"
+ },
+ {
+  "id": "o065-08",
+  "file": "o065-08-line.webp",
+  "w": 494,
+  "h": 494,
+  "score": 1,
+  "plate": 65,
+  "genus": "Delesseria"
+ },
+ {
+  "id": "o065-28",
+  "file": "o065-28-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 65,
+  "genus": "Delesseria"
+ },
+ {
+  "id": "o067-06",
+  "file": "o067-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 67,
+  "genus": "Vampyrus"
+ },
+ {
+  "id": "o070-08",
+  "file": "o070-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 70,
+  "genus": "Astrophyton"
+ },
+ {
+  "id": "o078-07",
+  "file": "o078-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 78,
+  "genus": "Charybdea"
+ },
+ {
+  "id": "o084-13",
+  "file": "o084-13-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 84,
+  "genus": "Navicula"
+ },
+ {
+  "id": "o087-05",
+  "file": "o087-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 87,
+  "genus": "Pegasus"
+ },
+ {
+  "id": "o087-15",
+  "file": "o087-15-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 87,
+  "genus": "Pegasus"
+ },
+ {
+  "id": "o088-11",
+  "file": "o088-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 88,
+  "genus": "Pilema"
+ },
+ {
+  "id": "o100-15",
+  "file": "o100-15-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 1,
+  "plate": 100,
+  "genus": "Antilope"
+ }
+]

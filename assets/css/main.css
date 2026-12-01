@@ -106,3 +106,18 @@ h3::before { content: "### "; color: var(--primary); }
 .site-footer { margin-top: 3rem; padding: 1.5rem 0 2.5rem; border-top: .35rem dotted var(--border); color: var(--muted); font-size: .9em; }
 .site-footer p { margin: .4rem 0; }
 .social { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; }
+
+/* Art in the margins (assets/js/art.js) */
+.art {
+  position: fixed;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--primary);
+  opacity: var(--art-opacity, .18);
+  -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+  -webkit-mask-size: contain; mask-size: contain;
+  -webkit-mask-position: center; mask-position: center;
+}
+.art[hidden] { display: none; }
+@media (prefers-color-scheme: dark) { .art { --art-opacity: .22; } }
+@media print { .art { display: none; } }

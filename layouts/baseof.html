@@ -14,5 +14,9 @@
     {{ block "main" . }}{{ end }}
   </main>
   {{ partial "footer.html" . }}
+  {{ with hugo.Data.art }}
+  <script type="application/json" id="art-data" data-base="{{ "art/" | relURL }}">{{ . | jsonify | safeJS }}</script>
+  {{ with resources.Get "js/art.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}
+  {{ end }}
 </body>
 </html>
