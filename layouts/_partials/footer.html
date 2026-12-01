@@ -1,0 +1,6 @@
+<footer class="site-footer">
+  <p class="social">
+    {{ range site.Params.social }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}
+  </p>
+  <p>&copy; {{ now.Year }} {{ site.Title }}</p>
+</footer>

@@ -1,0 +1,23 @@
+{{ define "main" }}
+<section class="intro">
+  {{ with site.Params.avatar }}<img class="avatar" src="{{ . | relURL }}" alt="Photo of {{ site.Title }}" width="120" height="120">{{ end }}
+  {{ .Content }}
+</section>
+
+{{ $posts := where site.RegularPages "Section" "blog" }}
+{{ with $posts }}
+<h2 class="list-heading">Latest posts</h2>
+{{ range first 3 . }}{{ partial "entry.html" . }}{{ end }}
+<p><a href="{{ "/blog/" | relURL }}">All posts ⟶</a></p>
+{{ end }}
+
+<h2 class="list-heading">News</h2>
+<ul class="news">
+  {{ range hugo.Data.news }}
+  <li>
+    <div class="date">{{ .date }}</div>
+    <div>{{ with .label }}<strong class="label">{{ . }}</strong> {{ end }}{{ .text | markdownify }}</div>
+  </li>
+  {{ end }}
+</ul>
+{{ end }}

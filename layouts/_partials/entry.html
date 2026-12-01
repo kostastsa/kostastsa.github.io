@@ -1,0 +1,6 @@
+<article class="entry">
+  <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+  <p class="date"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time></p>
+  <p>{{ .Summary | plainify | truncate 280 }}</p>
+  <p><a class="more" href="{{ .RelPermalink }}">Read more ⟶</a></p>
+</article>

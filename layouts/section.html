@@ -1,0 +1,10 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+{{ $pager := .Paginate .RegularPages }}
+{{ range $pager.Pages }}{{ partial "entry.html" . }}{{ else }}<p class="empty">No posts yet.</p>{{ end }}
+<nav class="pager">
+  {{ with $pager.Prev }}<a href="{{ .URL }}">← Newer</a>{{ end }}
+  {{ with $pager.Next }}<a href="{{ .URL }}">Older →</a>{{ end }}
+</nav>
+{{ end }}
