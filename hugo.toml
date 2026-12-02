@@ -5,7 +5,7 @@ title = "Kostas Tsampourakis"
 enableRobotsTXT = true
 
 [params]
-  tagline = "Statistician. Bayesian inference for dynamical systems and signal processing."
+  tagline = "ML researcher. Bayesian inference for dynamical systems and signal processing."
   description = "Personal website of Kostas Tsampourakis: research, publications and CV."
   avatar = "/images/profile.jpg"
 

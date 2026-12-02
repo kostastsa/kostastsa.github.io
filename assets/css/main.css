@@ -12,7 +12,7 @@
   --primary-hover: #b91c3c;  /* link background on hover */
   --on-primary: #ffffff;     /* link text on hover */
   --border: #663399;         /* dotted rules */
-  --accent: #4f7f1f;         /* news labels */
+  --accent: #c400c4;         /* news labels (magenta) */
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -24,7 +24,7 @@
     --primary-hover: #50fa7b;
     --on-primary: #000000;
     --border: #0066ff;
-    --accent: #98bf64;
+    --accent: #ff55ff;
   }
 }
 

@@ -1,4 +1,4 @@
-# Newest first. "label" is optional and shows in green.
+# Newest first. "label" is optional and shows in magenta.
 - date: "May 2026"
   label: "Two preprints submitted"
   text: "— one to IEEE Transactions on Signal Processing and one to Statistics and Computing."
