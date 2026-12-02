@@ -5,7 +5,8 @@ The script reads the figures and the scores of the viewers (mdview/art/figures, 
 It takes only the organisms of Haeckel's "Kunstformen der Natur" (1904, public domain, ids oNNN-NN).
 It does not take the other figures (ids pNNN-N), because their source is under copyright.
 
-It copies each figure with a score of at least --min-score to static/art/ and writes data/art.json.
+It copies each figure with a score of at least --min-score, and each figure of a plate in scripts/art-plates.txt
+(score 0 if it has no vote), to static/art/ and writes data/art.json.
 It removes old figures from static/art/. Run it again when the scores change in mdview.
 
     python3 scripts/import_art.py [--min-score 1]
@@ -20,6 +21,7 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent
 OUT_IMG = SITE / "static" / "art"
 OUT_DATA = SITE / "data" / "art.json"
+PLATES = SITE / "scripts" / "art-plates.txt"
 ORGANISM = re.compile(r"o\d{3}-\d{2}")
 
 
@@ -32,6 +34,13 @@ def art_dir():
     raise SystemExit("No art folder found. Set VIEWKIT_ART.")
 
 
+def plates():
+    if not PLATES.is_file():
+        return set()
+    text = "\n".join(l.split("#")[0] for l in PLATES.read_text().splitlines())
+    return {int(x) for x in re.split(r"[\s,]+", text) if x}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--min-score", type=int, default=1)
@@ -42,17 +51,19 @@ def main():
     raw = json.loads((src / "scores.json").read_text())
     scores = {k: v["up"] - v["down"] if isinstance(v, dict) else v for k, v in raw.items()}
 
+    keep_plates = plates()
     picked = []
-    for fid, score in sorted(scores.items(), key=lambda x: (-x[1], x[0])):
-        f = manifest.get(fid)
-        if score < args.min_score or not ORGANISM.fullmatch(fid) or not f or not f.get("line"):
-            continue
-        if not (src / f["line"]).is_file():
-            continue
+    for fid, f in sorted(manifest.items(), key=lambda x: (-scores.get(x[0], 0), x[0])):
+        score = scores.get(fid, 0)
         name = f.get("name", "")  # for example tafel_003_stentor_o18
         m = re.match(r"tafel_(\d+)_([a-z]+)", name)
+        plate = int(m.group(1)) if m else None
+        if not ORGANISM.fullmatch(fid) or not f.get("line") or not (src / f["line"]).is_file():
+            continue
+        if score < args.min_score and plate not in keep_plates:
+            continue
         picked.append({"id": fid, "file": f["line"], "w": f["w"], "h": f["h"], "score": score,
-                       "plate": int(m.group(1)) if m else None, "genus": m.group(2).capitalize() if m else ""})
+                       "plate": plate, "genus": m.group(2).capitalize() if m else ""})
 
     OUT_IMG.mkdir(parents=True, exist_ok=True)
     keep = {p["file"] for p in picked}

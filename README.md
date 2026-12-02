@@ -42,4 +42,6 @@ To update the figures after you vote in mdview:
 1. Run `python3 scripts/import_art.py` (option: `--min-score N`, default 1).
 2. Commit `static/art/` and `data/art.json`, then push.
 
+The script also takes all the figures of the plates in `scripts/art-plates.txt`, with or without a vote. A figure without a vote gets the score 0. To use only the voted figures, empty this file.
+
 The script takes only the Haeckel figures (ids `oNNN-NN`). It does not take the other mdview figures (ids `pNNN-N`), because their source is under copyright. The color and the opacity are in `assets/css/main.css` (`.art`).

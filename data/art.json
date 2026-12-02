@@ -1,91 +1,244 @@
 [
  {
-  "id": "o003-18",
-  "file": "o003-18-line.webp",
+  "id": "o001-01",
+  "file": "o001-01-line.webp",
   "w": 640,
   "h": 640,
-  "score": 4,
-  "plate": 3,
-  "genus": "Stentor"
+  "score": 0,
+  "plate": 1,
+  "genus": "Circogonia"
  },
  {
-  "id": "o002-09",
-  "file": "o002-09-line.webp",
+  "id": "o001-02",
+  "file": "o001-02-line.webp",
   "w": 640,
   "h": 640,
-  "score": 3,
-  "plate": 2,
-  "genus": "Globigerina"
+  "score": 0,
+  "plate": 1,
+  "genus": "Circogonia"
  },
  {
-  "id": "o007-01",
-  "file": "o007-01-line.webp",
-  "w": 584,
-  "h": 584,
-  "score": 3,
-  "plate": 7,
-  "genus": "Epibulia"
- },
- {
-  "id": "o086-02",
-  "file": "o086-02-line.webp",
+  "id": "o001-03",
+  "file": "o001-03-line.webp",
   "w": 640,
   "h": 640,
-  "score": 3,
-  "plate": 86,
-  "genus": "Parthenope"
- },
- {
-  "id": "o022-04",
-  "file": "o022-04-line.webp",
-  "w": 640,
-  "h": 640,
-  "score": 2,
-  "plate": 22,
-  "genus": "Elaphospyris"
- },
- {
-  "id": "o048-10",
-  "file": "o048-10-line.webp",
-  "w": 640,
-  "h": 640,
-  "score": 2,
-  "plate": 48,
-  "genus": "Lucernaria"
- },
- {
-  "id": "o051-03",
-  "file": "o051-03-line.webp",
-  "w": 640,
-  "h": 640,
-  "score": 2,
-  "plate": 51,
-  "genus": "Collosphaera"
- },
- {
-  "id": "o065-18",
-  "file": "o065-18-line.webp",
-  "w": 358,
-  "h": 358,
-  "score": 2,
-  "plate": 65,
-  "genus": "Delesseria"
+  "score": 0,
+  "plate": 1,
+  "genus": "Circogonia"
  },
  {
   "id": "o001-04",
   "file": "o001-04-line.webp",
-  "w": 640,
-  "h": 640,
-  "score": 1,
+  "w": 612,
+  "h": 612,
+  "score": 0,
   "plate": 1,
   "genus": "Circogonia"
+ },
+ {
+  "id": "o001-05",
+  "file": "o001-05-line.webp",
+  "w": 572,
+  "h": 572,
+  "score": 0,
+  "plate": 1,
+  "genus": "Circogonia"
+ },
+ {
+  "id": "o001-06",
+  "file": "o001-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 1,
+  "genus": "Circogonia"
+ },
+ {
+  "id": "o001-07",
+  "file": "o001-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 1,
+  "genus": "Circogonia"
+ },
+ {
+  "id": "o001-08",
+  "file": "o001-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 1,
+  "genus": "Circogonia"
+ },
+ {
+  "id": "o002-01",
+  "file": "o002-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o002-02",
+  "file": "o002-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o002-03",
+  "file": "o002-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o002-04",
+  "file": "o002-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o002-05",
+  "file": "o002-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o002-06",
+  "file": "o002-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o002-07",
+  "file": "o002-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o002-08",
+  "file": "o002-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o002-09",
+  "file": "o002-09-line.webp",
+  "w": 425,
+  "h": 425,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o002-10",
+  "file": "o002-10-line.webp",
+  "w": 453,
+  "h": 453,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o002-11",
+  "file": "o002-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o002-12",
+  "file": "o002-12-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o002-13",
+  "file": "o002-13-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o002-14",
+  "file": "o002-14-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o002-15",
+  "file": "o002-15-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
  },
  {
   "id": "o002-16",
   "file": "o002-16-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o002-17",
+  "file": "o002-17-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o002-18",
+  "file": "o002-18-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o002-19",
+  "file": "o002-19-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 2,
   "genus": "Globigerina"
  },
@@ -94,25 +247,493 @@
   "file": "o002-20-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 2,
   "genus": "Globigerina"
  },
  {
-  "id": "o004-21",
-  "file": "o004-21-line.webp",
-  "w": 392,
-  "h": 392,
-  "score": 1,
+  "id": "o002-21",
+  "file": "o002-21-line.webp",
+  "w": 365,
+  "h": 365,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o002-22",
+  "file": "o002-22-line.webp",
+  "w": 486,
+  "h": 486,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o002-23",
+  "file": "o002-23-line.webp",
+  "w": 310,
+  "h": 310,
+  "score": 0,
+  "plate": 2,
+  "genus": "Globigerina"
+ },
+ {
+  "id": "o003-01",
+  "file": "o003-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 3,
+  "genus": "Stentor"
+ },
+ {
+  "id": "o003-02",
+  "file": "o003-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 3,
+  "genus": "Stentor"
+ },
+ {
+  "id": "o003-03",
+  "file": "o003-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 3,
+  "genus": "Stentor"
+ },
+ {
+  "id": "o003-04",
+  "file": "o003-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 3,
+  "genus": "Stentor"
+ },
+ {
+  "id": "o003-05",
+  "file": "o003-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 3,
+  "genus": "Stentor"
+ },
+ {
+  "id": "o003-06",
+  "file": "o003-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 3,
+  "genus": "Stentor"
+ },
+ {
+  "id": "o003-07",
+  "file": "o003-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 3,
+  "genus": "Stentor"
+ },
+ {
+  "id": "o003-08",
+  "file": "o003-08-line.webp",
+  "w": 369,
+  "h": 369,
+  "score": 0,
+  "plate": 3,
+  "genus": "Stentor"
+ },
+ {
+  "id": "o003-09",
+  "file": "o003-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 3,
+  "genus": "Stentor"
+ },
+ {
+  "id": "o003-10",
+  "file": "o003-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 3,
+  "genus": "Stentor"
+ },
+ {
+  "id": "o003-11",
+  "file": "o003-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 3,
+  "genus": "Stentor"
+ },
+ {
+  "id": "o003-12",
+  "file": "o003-12-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 3,
+  "genus": "Stentor"
+ },
+ {
+  "id": "o003-13",
+  "file": "o003-13-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 3,
+  "genus": "Stentor"
+ },
+ {
+  "id": "o003-14",
+  "file": "o003-14-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 3,
+  "genus": "Stentor"
+ },
+ {
+  "id": "o003-15",
+  "file": "o003-15-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 3,
+  "genus": "Stentor"
+ },
+ {
+  "id": "o003-16",
+  "file": "o003-16-line.webp",
+  "w": 480,
+  "h": 480,
+  "score": 0,
+  "plate": 3,
+  "genus": "Stentor"
+ },
+ {
+  "id": "o004-01",
+  "file": "o004-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 4,
   "genus": "Triceratium"
  },
  {
-  "id": "o005-16",
-  "file": "o005-16-line.webp",
+  "id": "o004-02",
+  "file": "o004-02-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o004-03",
+  "file": "o004-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o004-04",
+  "file": "o004-04-line.webp",
+  "w": 523,
+  "h": 523,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o004-05",
+  "file": "o004-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o004-06",
+  "file": "o004-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o004-07",
+  "file": "o004-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o004-08",
+  "file": "o004-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o004-09",
+  "file": "o004-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o004-10",
+  "file": "o004-10-line.webp",
+  "w": 451,
+  "h": 451,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o004-11",
+  "file": "o004-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o004-12",
+  "file": "o004-12-line.webp",
+  "w": 484,
+  "h": 484,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o004-13",
+  "file": "o004-13-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o004-14",
+  "file": "o004-14-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o004-15",
+  "file": "o004-15-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o004-16",
+  "file": "o004-16-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o004-17",
+  "file": "o004-17-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o004-18",
+  "file": "o004-18-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o004-19",
+  "file": "o004-19-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o004-20",
+  "file": "o004-20-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o004-21",
+  "file": "o004-21-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o004-22",
+  "file": "o004-22-line.webp",
+  "w": 616,
+  "h": 616,
+  "score": 0,
+  "plate": 4,
+  "genus": "Triceratium"
+ },
+ {
+  "id": "o005-01",
+  "file": "o005-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 5,
+  "genus": "Ascandra"
+ },
+ {
+  "id": "o005-02",
+  "file": "o005-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 5,
+  "genus": "Ascandra"
+ },
+ {
+  "id": "o005-03",
+  "file": "o005-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 5,
+  "genus": "Ascandra"
+ },
+ {
+  "id": "o005-04",
+  "file": "o005-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 5,
+  "genus": "Ascandra"
+ },
+ {
+  "id": "o005-05",
+  "file": "o005-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 5,
+  "genus": "Ascandra"
+ },
+ {
+  "id": "o005-06",
+  "file": "o005-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 5,
+  "genus": "Ascandra"
+ },
+ {
+  "id": "o005-07",
+  "file": "o005-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 5,
+  "genus": "Ascandra"
+ },
+ {
+  "id": "o005-08",
+  "file": "o005-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 5,
+  "genus": "Ascandra"
+ },
+ {
+  "id": "o005-09",
+  "file": "o005-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 5,
+  "genus": "Ascandra"
+ },
+ {
+  "id": "o005-10",
+  "file": "o005-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 5,
+  "genus": "Ascandra"
+ },
+ {
+  "id": "o005-11",
+  "file": "o005-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 5,
+  "genus": "Ascandra"
+ },
+ {
+  "id": "o005-12",
+  "file": "o005-12-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 5,
+  "genus": "Ascandra"
+ },
+ {
+  "id": "o005-13",
+  "file": "o005-13-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 5,
   "genus": "Ascandra"
  },
@@ -121,43 +742,637 @@
   "file": "o006-01-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 6,
   "genus": "Tubuletta"
+ },
+ {
+  "id": "o006-02",
+  "file": "o006-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 6,
+  "genus": "Tubuletta"
+ },
+ {
+  "id": "o006-03",
+  "file": "o006-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 6,
+  "genus": "Tubuletta"
+ },
+ {
+  "id": "o006-04",
+  "file": "o006-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 6,
+  "genus": "Tubuletta"
+ },
+ {
+  "id": "o006-05",
+  "file": "o006-05-line.webp",
+  "w": 626,
+  "h": 626,
+  "score": 0,
+  "plate": 6,
+  "genus": "Tubuletta"
+ },
+ {
+  "id": "o006-06",
+  "file": "o006-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 6,
+  "genus": "Tubuletta"
+ },
+ {
+  "id": "o006-07",
+  "file": "o006-07-line.webp",
+  "w": 561,
+  "h": 561,
+  "score": 0,
+  "plate": 6,
+  "genus": "Tubuletta"
+ },
+ {
+  "id": "o006-08",
+  "file": "o006-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 6,
+  "genus": "Tubuletta"
+ },
+ {
+  "id": "o006-09",
+  "file": "o006-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 6,
+  "genus": "Tubuletta"
+ },
+ {
+  "id": "o006-10",
+  "file": "o006-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 6,
+  "genus": "Tubuletta"
+ },
+ {
+  "id": "o006-11",
+  "file": "o006-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 6,
+  "genus": "Tubuletta"
+ },
+ {
+  "id": "o006-12",
+  "file": "o006-12-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 6,
+  "genus": "Tubuletta"
+ },
+ {
+  "id": "o006-13",
+  "file": "o006-13-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 6,
+  "genus": "Tubuletta"
+ },
+ {
+  "id": "o006-14",
+  "file": "o006-14-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 6,
+  "genus": "Tubuletta"
+ },
+ {
+  "id": "o007-01",
+  "file": "o007-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 7,
+  "genus": "Epibulia"
+ },
+ {
+  "id": "o007-02",
+  "file": "o007-02-line.webp",
+  "w": 580,
+  "h": 580,
+  "score": 0,
+  "plate": 7,
+  "genus": "Epibulia"
+ },
+ {
+  "id": "o007-03",
+  "file": "o007-03-line.webp",
+  "w": 585,
+  "h": 585,
+  "score": 0,
+  "plate": 7,
+  "genus": "Epibulia"
+ },
+ {
+  "id": "o007-04",
+  "file": "o007-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 7,
+  "genus": "Epibulia"
+ },
+ {
+  "id": "o007-05",
+  "file": "o007-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 7,
+  "genus": "Epibulia"
+ },
+ {
+  "id": "o007-06",
+  "file": "o007-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 7,
+  "genus": "Epibulia"
+ },
+ {
+  "id": "o007-07",
+  "file": "o007-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 7,
+  "genus": "Epibulia"
+ },
+ {
+  "id": "o007-08",
+  "file": "o007-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 7,
+  "genus": "Epibulia"
+ },
+ {
+  "id": "o007-09",
+  "file": "o007-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 7,
+  "genus": "Epibulia"
+ },
+ {
+  "id": "o007-10",
+  "file": "o007-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 7,
+  "genus": "Epibulia"
+ },
+ {
+  "id": "o007-11",
+  "file": "o007-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 7,
+  "genus": "Epibulia"
+ },
+ {
+  "id": "o009-01",
+  "file": "o009-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 9,
+  "genus": "Macandrina"
+ },
+ {
+  "id": "o009-02",
+  "file": "o009-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 9,
+  "genus": "Macandrina"
+ },
+ {
+  "id": "o009-03",
+  "file": "o009-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 9,
+  "genus": "Macandrina"
+ },
+ {
+  "id": "o009-04",
+  "file": "o009-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 9,
+  "genus": "Macandrina"
+ },
+ {
+  "id": "o009-05",
+  "file": "o009-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 9,
+  "genus": "Macandrina"
+ },
+ {
+  "id": "o009-06",
+  "file": "o009-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 9,
+  "genus": "Macandrina"
+ },
+ {
+  "id": "o009-07",
+  "file": "o009-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 9,
+  "genus": "Macandrina"
+ },
+ {
+  "id": "o009-08",
+  "file": "o009-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 9,
+  "genus": "Macandrina"
+ },
+ {
+  "id": "o009-09",
+  "file": "o009-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 9,
+  "genus": "Macandrina"
+ },
+ {
+  "id": "o009-10",
+  "file": "o009-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 9,
+  "genus": "Macandrina"
+ },
+ {
+  "id": "o009-11",
+  "file": "o009-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 9,
+  "genus": "Macandrina"
+ },
+ {
+  "id": "o009-12",
+  "file": "o009-12-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 9,
+  "genus": "Macandrina"
+ },
+ {
+  "id": "o009-13",
+  "file": "o009-13-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 9,
+  "genus": "Macandrina"
+ },
+ {
+  "id": "o009-14",
+  "file": "o009-14-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 9,
+  "genus": "Macandrina"
+ },
+ {
+  "id": "o009-15",
+  "file": "o009-15-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 9,
+  "genus": "Macandrina"
  },
  {
   "id": "o009-16",
   "file": "o009-16-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 9,
   "genus": "Macandrina"
  },
  {
-  "id": "o012-22",
-  "file": "o012-22-line.webp",
-  "w": 612,
-  "h": 612,
-  "score": 1,
+  "id": "o009-17",
+  "file": "o009-17-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 9,
+  "genus": "Macandrina"
+ },
+ {
+  "id": "o012-01",
+  "file": "o012-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 12,
   "genus": "Miliola"
  },
  {
-  "id": "o012-24",
-  "file": "o012-24-line.webp",
+  "id": "o012-02",
+  "file": "o012-02-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 12,
   "genus": "Miliola"
+ },
+ {
+  "id": "o012-03",
+  "file": "o012-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o012-04",
+  "file": "o012-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o012-05",
+  "file": "o012-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o012-06",
+  "file": "o012-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o012-07",
+  "file": "o012-07-line.webp",
+  "w": 540,
+  "h": 540,
+  "score": 0,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o012-08",
+  "file": "o012-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o012-09",
+  "file": "o012-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o012-10",
+  "file": "o012-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o012-11",
+  "file": "o012-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o012-12",
+  "file": "o012-12-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o012-13",
+  "file": "o012-13-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o012-14",
+  "file": "o012-14-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o012-15",
+  "file": "o012-15-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o012-16",
+  "file": "o012-16-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o012-17",
+  "file": "o012-17-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o012-18",
+  "file": "o012-18-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o012-19",
+  "file": "o012-19-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o012-20",
+  "file": "o012-20-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o012-21",
+  "file": "o012-21-line.webp",
+  "w": 610,
+  "h": 610,
+  "score": 0,
+  "plate": 12,
+  "genus": "Miliola"
+ },
+ {
+  "id": "o014-01",
+  "file": "o014-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 14,
+  "genus": "Peridinium"
+ },
+ {
+  "id": "o014-02",
+  "file": "o014-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 14,
+  "genus": "Peridinium"
+ },
+ {
+  "id": "o014-03",
+  "file": "o014-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 14,
+  "genus": "Peridinium"
+ },
+ {
+  "id": "o014-04",
+  "file": "o014-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 14,
+  "genus": "Peridinium"
+ },
+ {
+  "id": "o014-05",
+  "file": "o014-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 14,
+  "genus": "Peridinium"
  },
  {
   "id": "o014-06",
   "file": "o014-06-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
+  "plate": 14,
+  "genus": "Peridinium"
+ },
+ {
+  "id": "o014-07",
+  "file": "o014-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 14,
+  "genus": "Peridinium"
+ },
+ {
+  "id": "o014-08",
+  "file": "o014-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 14,
   "genus": "Peridinium"
  },
@@ -166,88 +1381,817 @@
   "file": "o014-09-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 14,
   "genus": "Peridinium"
  },
  {
-  "id": "o015-22",
-  "file": "o015-22-line.webp",
+  "id": "o014-10",
+  "file": "o014-10-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
+  "plate": 14,
+  "genus": "Peridinium"
+ },
+ {
+  "id": "o014-11",
+  "file": "o014-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 14,
+  "genus": "Peridinium"
+ },
+ {
+  "id": "o014-12",
+  "file": "o014-12-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 14,
+  "genus": "Peridinium"
+ },
+ {
+  "id": "o015-01",
+  "file": "o015-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 15,
   "genus": "Zonaria"
  },
  {
-  "id": "o016-07",
-  "file": "o016-07-line.webp",
+  "id": "o015-02",
+  "file": "o015-02-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
+  "plate": 15,
+  "genus": "Zonaria"
+ },
+ {
+  "id": "o015-03",
+  "file": "o015-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 15,
+  "genus": "Zonaria"
+ },
+ {
+  "id": "o015-04",
+  "file": "o015-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 15,
+  "genus": "Zonaria"
+ },
+ {
+  "id": "o015-05",
+  "file": "o015-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 15,
+  "genus": "Zonaria"
+ },
+ {
+  "id": "o015-06",
+  "file": "o015-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 15,
+  "genus": "Zonaria"
+ },
+ {
+  "id": "o015-07",
+  "file": "o015-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 15,
+  "genus": "Zonaria"
+ },
+ {
+  "id": "o015-08",
+  "file": "o015-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 15,
+  "genus": "Zonaria"
+ },
+ {
+  "id": "o015-09",
+  "file": "o015-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 15,
+  "genus": "Zonaria"
+ },
+ {
+  "id": "o015-10",
+  "file": "o015-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 15,
+  "genus": "Zonaria"
+ },
+ {
+  "id": "o015-11",
+  "file": "o015-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 15,
+  "genus": "Zonaria"
+ },
+ {
+  "id": "o015-12",
+  "file": "o015-12-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 15,
+  "genus": "Zonaria"
+ },
+ {
+  "id": "o015-13",
+  "file": "o015-13-line.webp",
+  "w": 533,
+  "h": 533,
+  "score": 0,
+  "plate": 15,
+  "genus": "Zonaria"
+ },
+ {
+  "id": "o015-14",
+  "file": "o015-14-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 15,
+  "genus": "Zonaria"
+ },
+ {
+  "id": "o016-01",
+  "file": "o016-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 16,
   "genus": "Pegantha"
  },
  {
-  "id": "o016-19",
-  "file": "o016-19-line.webp",
-  "w": 516,
-  "h": 516,
-  "score": 1,
+  "id": "o016-02",
+  "file": "o016-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 16,
   "genus": "Pegantha"
+ },
+ {
+  "id": "o016-03",
+  "file": "o016-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 16,
+  "genus": "Pegantha"
+ },
+ {
+  "id": "o016-04",
+  "file": "o016-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 16,
+  "genus": "Pegantha"
+ },
+ {
+  "id": "o016-05",
+  "file": "o016-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 16,
+  "genus": "Pegantha"
+ },
+ {
+  "id": "o016-06",
+  "file": "o016-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 16,
+  "genus": "Pegantha"
+ },
+ {
+  "id": "o016-07",
+  "file": "o016-07-line.webp",
+  "w": 581,
+  "h": 581,
+  "score": 0,
+  "plate": 16,
+  "genus": "Pegantha"
+ },
+ {
+  "id": "o016-08",
+  "file": "o016-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 16,
+  "genus": "Pegantha"
+ },
+ {
+  "id": "o016-09",
+  "file": "o016-09-line.webp",
+  "w": 469,
+  "h": 469,
+  "score": 0,
+  "plate": 16,
+  "genus": "Pegantha"
+ },
+ {
+  "id": "o016-10",
+  "file": "o016-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 16,
+  "genus": "Pegantha"
+ },
+ {
+  "id": "o016-11",
+  "file": "o016-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 16,
+  "genus": "Pegantha"
+ },
+ {
+  "id": "o018-01",
+  "file": "o018-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 18,
+  "genus": "Linantha"
+ },
+ {
+  "id": "o018-02",
+  "file": "o018-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 18,
+  "genus": "Linantha"
+ },
+ {
+  "id": "o018-03",
+  "file": "o018-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 18,
+  "genus": "Linantha"
+ },
+ {
+  "id": "o018-04",
+  "file": "o018-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 18,
+  "genus": "Linantha"
+ },
+ {
+  "id": "o018-05",
+  "file": "o018-05-line.webp",
+  "w": 557,
+  "h": 557,
+  "score": 0,
+  "plate": 18,
+  "genus": "Linantha"
+ },
+ {
+  "id": "o018-06",
+  "file": "o018-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 18,
+  "genus": "Linantha"
  },
  {
   "id": "o018-07",
   "file": "o018-07-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 18,
   "genus": "Linantha"
+ },
+ {
+  "id": "o018-08",
+  "file": "o018-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 18,
+  "genus": "Linantha"
+ },
+ {
+  "id": "o018-09",
+  "file": "o018-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 18,
+  "genus": "Linantha"
+ },
+ {
+  "id": "o018-10",
+  "file": "o018-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 18,
+  "genus": "Linantha"
+ },
+ {
+  "id": "o019-01",
+  "file": "o019-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 19,
+  "genus": "Pennatula"
+ },
+ {
+  "id": "o019-02",
+  "file": "o019-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 19,
+  "genus": "Pennatula"
+ },
+ {
+  "id": "o019-03",
+  "file": "o019-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 19,
+  "genus": "Pennatula"
+ },
+ {
+  "id": "o019-04",
+  "file": "o019-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 19,
+  "genus": "Pennatula"
+ },
+ {
+  "id": "o019-05",
+  "file": "o019-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 19,
+  "genus": "Pennatula"
+ },
+ {
+  "id": "o019-06",
+  "file": "o019-06-line.webp",
+  "w": 565,
+  "h": 565,
+  "score": 0,
+  "plate": 19,
+  "genus": "Pennatula"
+ },
+ {
+  "id": "o019-07",
+  "file": "o019-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 19,
+  "genus": "Pennatula"
+ },
+ {
+  "id": "o019-08",
+  "file": "o019-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 19,
+  "genus": "Pennatula"
  },
  {
   "id": "o019-09",
   "file": "o019-09-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 19,
   "genus": "Pennatula"
+ },
+ {
+  "id": "o019-10",
+  "file": "o019-10-line.webp",
+  "w": 577,
+  "h": 577,
+  "score": 0,
+  "plate": 19,
+  "genus": "Pennatula"
+ },
+ {
+  "id": "o019-11",
+  "file": "o019-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 19,
+  "genus": "Pennatula"
+ },
+ {
+  "id": "o019-12",
+  "file": "o019-12-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 19,
+  "genus": "Pennatula"
+ },
+ {
+  "id": "o019-13",
+  "file": "o019-13-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 19,
+  "genus": "Pennatula"
+ },
+ {
+  "id": "o019-14",
+  "file": "o019-14-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 19,
+  "genus": "Pennatula"
+ },
+ {
+  "id": "o019-15",
+  "file": "o019-15-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 19,
+  "genus": "Pennatula"
+ },
+ {
+  "id": "o021-01",
+  "file": "o021-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 21,
+  "genus": "Xiphacantha"
+ },
+ {
+  "id": "o021-02",
+  "file": "o021-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 21,
+  "genus": "Xiphacantha"
+ },
+ {
+  "id": "o021-03",
+  "file": "o021-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 21,
+  "genus": "Xiphacantha"
+ },
+ {
+  "id": "o021-04",
+  "file": "o021-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 21,
+  "genus": "Xiphacantha"
+ },
+ {
+  "id": "o021-05",
+  "file": "o021-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 21,
+  "genus": "Xiphacantha"
  },
  {
   "id": "o021-06",
   "file": "o021-06-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 21,
   "genus": "Xiphacantha"
  },
  {
-  "id": "o021-11",
-  "file": "o021-11-line.webp",
-  "w": 502,
-  "h": 502,
-  "score": 1,
+  "id": "o021-07",
+  "file": "o021-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 21,
   "genus": "Xiphacantha"
  },
  {
-  "id": "o022-20",
-  "file": "o022-20-line.webp",
-  "w": 478,
-  "h": 478,
-  "score": 1,
+  "id": "o022-01",
+  "file": "o022-01-line.webp",
+  "w": 622,
+  "h": 622,
+  "score": 0,
   "plate": 22,
   "genus": "Elaphospyris"
+ },
+ {
+  "id": "o022-02",
+  "file": "o022-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 22,
+  "genus": "Elaphospyris"
+ },
+ {
+  "id": "o022-03",
+  "file": "o022-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 22,
+  "genus": "Elaphospyris"
+ },
+ {
+  "id": "o022-04",
+  "file": "o022-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 22,
+  "genus": "Elaphospyris"
+ },
+ {
+  "id": "o022-05",
+  "file": "o022-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 22,
+  "genus": "Elaphospyris"
+ },
+ {
+  "id": "o022-06",
+  "file": "o022-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 22,
+  "genus": "Elaphospyris"
+ },
+ {
+  "id": "o022-07",
+  "file": "o022-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 22,
+  "genus": "Elaphospyris"
+ },
+ {
+  "id": "o022-08",
+  "file": "o022-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 22,
+  "genus": "Elaphospyris"
+ },
+ {
+  "id": "o022-09",
+  "file": "o022-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 22,
+  "genus": "Elaphospyris"
+ },
+ {
+  "id": "o022-10",
+  "file": "o022-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 22,
+  "genus": "Elaphospyris"
+ },
+ {
+  "id": "o022-11",
+  "file": "o022-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 22,
+  "genus": "Elaphospyris"
+ },
+ {
+  "id": "o022-12",
+  "file": "o022-12-line.webp",
+  "w": 627,
+  "h": 627,
+  "score": 0,
+  "plate": 22,
+  "genus": "Elaphospyris"
+ },
+ {
+  "id": "o022-13",
+  "file": "o022-13-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 22,
+  "genus": "Elaphospyris"
+ },
+ {
+  "id": "o022-14",
+  "file": "o022-14-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 22,
+  "genus": "Elaphospyris"
+ },
+ {
+  "id": "o022-15",
+  "file": "o022-15-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 22,
+  "genus": "Elaphospyris"
+ },
+ {
+  "id": "o024-01",
+  "file": "o024-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 24,
+  "genus": "Staurastrum"
+ },
+ {
+  "id": "o024-02",
+  "file": "o024-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 24,
+  "genus": "Staurastrum"
+ },
+ {
+  "id": "o024-03",
+  "file": "o024-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 24,
+  "genus": "Staurastrum"
+ },
+ {
+  "id": "o024-04",
+  "file": "o024-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 24,
+  "genus": "Staurastrum"
+ },
+ {
+  "id": "o024-05",
+  "file": "o024-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 24,
+  "genus": "Staurastrum"
  },
  {
   "id": "o024-06",
   "file": "o024-06-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
+  "plate": 24,
+  "genus": "Staurastrum"
+ },
+ {
+  "id": "o024-07",
+  "file": "o024-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 24,
+  "genus": "Staurastrum"
+ },
+ {
+  "id": "o024-08",
+  "file": "o024-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 24,
+  "genus": "Staurastrum"
+ },
+ {
+  "id": "o024-09",
+  "file": "o024-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 24,
+  "genus": "Staurastrum"
+ },
+ {
+  "id": "o024-10",
+  "file": "o024-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 24,
+  "genus": "Staurastrum"
+ },
+ {
+  "id": "o024-11",
+  "file": "o024-11-line.webp",
+  "w": 552,
+  "h": 552,
+  "score": 0,
+  "plate": 24,
+  "genus": "Staurastrum"
+ },
+ {
+  "id": "o024-12",
+  "file": "o024-12-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 24,
+  "genus": "Staurastrum"
+ },
+ {
+  "id": "o024-13",
+  "file": "o024-13-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 24,
+  "genus": "Staurastrum"
+ },
+ {
+  "id": "o024-14",
+  "file": "o024-14-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 24,
+  "genus": "Staurastrum"
+ },
+ {
+  "id": "o024-15",
+  "file": "o024-15-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 24,
   "genus": "Staurastrum"
  },
@@ -256,25 +2200,169 @@
   "file": "o024-16-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 24,
   "genus": "Staurastrum"
+ },
+ {
+  "id": "o026-01",
+  "file": "o026-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 26,
+  "genus": "Carmaris"
+ },
+ {
+  "id": "o026-02",
+  "file": "o026-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 26,
+  "genus": "Carmaris"
+ },
+ {
+  "id": "o026-03",
+  "file": "o026-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 26,
+  "genus": "Carmaris"
  },
  {
   "id": "o026-04",
   "file": "o026-04-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 26,
   "genus": "Carmaris"
+ },
+ {
+  "id": "o026-05",
+  "file": "o026-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 26,
+  "genus": "Carmaris"
+ },
+ {
+  "id": "o026-06",
+  "file": "o026-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 26,
+  "genus": "Carmaris"
+ },
+ {
+  "id": "o026-07",
+  "file": "o026-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 26,
+  "genus": "Carmaris"
+ },
+ {
+  "id": "o026-08",
+  "file": "o026-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 26,
+  "genus": "Carmaris"
+ },
+ {
+  "id": "o026-09",
+  "file": "o026-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 26,
+  "genus": "Carmaris"
+ },
+ {
+  "id": "o026-10",
+  "file": "o026-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 26,
+  "genus": "Carmaris"
+ },
+ {
+  "id": "o026-11",
+  "file": "o026-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 26,
+  "genus": "Carmaris"
+ },
+ {
+  "id": "o027-01",
+  "file": "o027-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 27,
+  "genus": "Hormiphora"
+ },
+ {
+  "id": "o027-02",
+  "file": "o027-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 27,
+  "genus": "Hormiphora"
+ },
+ {
+  "id": "o027-03",
+  "file": "o027-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 27,
+  "genus": "Hormiphora"
+ },
+ {
+  "id": "o027-04",
+  "file": "o027-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 27,
+  "genus": "Hormiphora"
  },
  {
   "id": "o027-05",
   "file": "o027-05-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
+  "plate": 27,
+  "genus": "Hormiphora"
+ },
+ {
+  "id": "o027-06",
+  "file": "o027-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 27,
+  "genus": "Hormiphora"
+ },
+ {
+  "id": "o027-07",
+  "file": "o027-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 27,
   "genus": "Hormiphora"
  },
@@ -283,115 +2371,808 @@
   "file": "o027-08-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 27,
   "genus": "Hormiphora"
  },
  {
-  "id": "o028-06",
-  "file": "o028-06-line.webp",
+  "id": "o027-09",
+  "file": "o027-09-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
+  "plate": 27,
+  "genus": "Hormiphora"
+ },
+ {
+  "id": "o027-10",
+  "file": "o027-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 27,
+  "genus": "Hormiphora"
+ },
+ {
+  "id": "o027-11",
+  "file": "o027-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 27,
+  "genus": "Hormiphora"
+ },
+ {
+  "id": "o027-12",
+  "file": "o027-12-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 27,
+  "genus": "Hormiphora"
+ },
+ {
+  "id": "o027-13",
+  "file": "o027-13-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 27,
+  "genus": "Hormiphora"
+ },
+ {
+  "id": "o027-14",
+  "file": "o027-14-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 27,
+  "genus": "Hormiphora"
+ },
+ {
+  "id": "o027-15",
+  "file": "o027-15-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 27,
+  "genus": "Hormiphora"
+ },
+ {
+  "id": "o027-16",
+  "file": "o027-16-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 27,
+  "genus": "Hormiphora"
+ },
+ {
+  "id": "o028-01",
+  "file": "o028-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 28,
   "genus": "Toreuma"
+ },
+ {
+  "id": "o028-02",
+  "file": "o028-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 28,
+  "genus": "Toreuma"
+ },
+ {
+  "id": "o028-03",
+  "file": "o028-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 28,
+  "genus": "Toreuma"
+ },
+ {
+  "id": "o028-04",
+  "file": "o028-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 28,
+  "genus": "Toreuma"
+ },
+ {
+  "id": "o028-05",
+  "file": "o028-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 28,
+  "genus": "Toreuma"
+ },
+ {
+  "id": "o030-01",
+  "file": "o030-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 30,
+  "genus": "Clypeaster"
  },
  {
   "id": "o030-02",
   "file": "o030-02-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 30,
   "genus": "Clypeaster"
  },
  {
-  "id": "o032-07",
-  "file": "o032-07-line.webp",
-  "w": 602,
-  "h": 602,
-  "score": 1,
+  "id": "o030-03",
+  "file": "o030-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 30,
+  "genus": "Clypeaster"
+ },
+ {
+  "id": "o030-04",
+  "file": "o030-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 30,
+  "genus": "Clypeaster"
+ },
+ {
+  "id": "o030-05",
+  "file": "o030-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 30,
+  "genus": "Clypeaster"
+ },
+ {
+  "id": "o030-06",
+  "file": "o030-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 30,
+  "genus": "Clypeaster"
+ },
+ {
+  "id": "o030-07",
+  "file": "o030-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 30,
+  "genus": "Clypeaster"
+ },
+ {
+  "id": "o030-08",
+  "file": "o030-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 30,
+  "genus": "Clypeaster"
+ },
+ {
+  "id": "o030-09",
+  "file": "o030-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 30,
+  "genus": "Clypeaster"
+ },
+ {
+  "id": "o032-01",
+  "file": "o032-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 32,
   "genus": "Pedalion"
  },
  {
-  "id": "o032-09",
-  "file": "o032-09-line.webp",
+  "id": "o032-02",
+  "file": "o032-02-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 32,
   "genus": "Pedalion"
+ },
+ {
+  "id": "o032-03",
+  "file": "o032-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 32,
+  "genus": "Pedalion"
+ },
+ {
+  "id": "o032-04",
+  "file": "o032-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 32,
+  "genus": "Pedalion"
+ },
+ {
+  "id": "o032-05",
+  "file": "o032-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 32,
+  "genus": "Pedalion"
+ },
+ {
+  "id": "o032-06",
+  "file": "o032-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 32,
+  "genus": "Pedalion"
+ },
+ {
+  "id": "o032-07",
+  "file": "o032-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 32,
+  "genus": "Pedalion"
+ },
+ {
+  "id": "o032-08",
+  "file": "o032-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 32,
+  "genus": "Pedalion"
+ },
+ {
+  "id": "o033-01",
+  "file": "o033-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 33,
+  "genus": "Flustra"
+ },
+ {
+  "id": "o033-02",
+  "file": "o033-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 33,
+  "genus": "Flustra"
+ },
+ {
+  "id": "o033-03",
+  "file": "o033-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 33,
+  "genus": "Flustra"
+ },
+ {
+  "id": "o033-04",
+  "file": "o033-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 33,
+  "genus": "Flustra"
+ },
+ {
+  "id": "o033-05",
+  "file": "o033-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 33,
+  "genus": "Flustra"
+ },
+ {
+  "id": "o033-06",
+  "file": "o033-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 33,
+  "genus": "Flustra"
+ },
+ {
+  "id": "o033-07",
+  "file": "o033-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 33,
+  "genus": "Flustra"
+ },
+ {
+  "id": "o033-08",
+  "file": "o033-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 33,
+  "genus": "Flustra"
+ },
+ {
+  "id": "o033-09",
+  "file": "o033-09-line.webp",
+  "w": 524,
+  "h": 524,
+  "score": 0,
+  "plate": 33,
+  "genus": "Flustra"
+ },
+ {
+  "id": "o033-10",
+  "file": "o033-10-line.webp",
+  "w": 434,
+  "h": 434,
+  "score": 0,
+  "plate": 33,
+  "genus": "Flustra"
+ },
+ {
+  "id": "o033-11",
+  "file": "o033-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 33,
+  "genus": "Flustra"
+ },
+ {
+  "id": "o033-12",
+  "file": "o033-12-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 33,
+  "genus": "Flustra"
+ },
+ {
+  "id": "o033-13",
+  "file": "o033-13-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 33,
+  "genus": "Flustra"
+ },
+ {
+  "id": "o033-14",
+  "file": "o033-14-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 33,
+  "genus": "Flustra"
+ },
+ {
+  "id": "o033-15",
+  "file": "o033-15-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 33,
+  "genus": "Flustra"
+ },
+ {
+  "id": "o033-16",
+  "file": "o033-16-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 33,
+  "genus": "Flustra"
+ },
+ {
+  "id": "o033-17",
+  "file": "o033-17-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 33,
+  "genus": "Flustra"
+ },
+ {
+  "id": "o033-18",
+  "file": "o033-18-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 33,
+  "genus": "Flustra"
+ },
+ {
+  "id": "o033-19",
+  "file": "o033-19-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 33,
+  "genus": "Flustra"
  },
  {
   "id": "o033-20",
   "file": "o033-20-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 33,
   "genus": "Flustra"
+ },
+ {
+  "id": "o033-21",
+  "file": "o033-21-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 33,
+  "genus": "Flustra"
+ },
+ {
+  "id": "o034-01",
+  "file": "o034-01-line.webp",
+  "w": 386,
+  "h": 386,
+  "score": 0,
+  "plate": 34,
+  "genus": "Pediastrum"
+ },
+ {
+  "id": "o034-02",
+  "file": "o034-02-line.webp",
+  "w": 482,
+  "h": 482,
+  "score": 0,
+  "plate": 34,
+  "genus": "Pediastrum"
+ },
+ {
+  "id": "o034-03",
+  "file": "o034-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 34,
+  "genus": "Pediastrum"
+ },
+ {
+  "id": "o034-04",
+  "file": "o034-04-line.webp",
+  "w": 444,
+  "h": 444,
+  "score": 0,
+  "plate": 34,
+  "genus": "Pediastrum"
+ },
+ {
+  "id": "o034-05",
+  "file": "o034-05-line.webp",
+  "w": 375,
+  "h": 375,
+  "score": 0,
+  "plate": 34,
+  "genus": "Pediastrum"
+ },
+ {
+  "id": "o034-06",
+  "file": "o034-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 34,
+  "genus": "Pediastrum"
+ },
+ {
+  "id": "o034-07",
+  "file": "o034-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 34,
+  "genus": "Pediastrum"
  },
  {
   "id": "o034-08",
   "file": "o034-08-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
+  "plate": 34,
+  "genus": "Pediastrum"
+ },
+ {
+  "id": "o034-09",
+  "file": "o034-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 34,
   "genus": "Pediastrum"
  },
  {
   "id": "o034-10",
   "file": "o034-10-line.webp",
-  "w": 382,
-  "h": 382,
-  "score": 1,
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 34,
   "genus": "Pediastrum"
+ },
+ {
+  "id": "o034-11",
+  "file": "o034-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 34,
+  "genus": "Pediastrum"
+ },
+ {
+  "id": "o034-12",
+  "file": "o034-12-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 34,
+  "genus": "Pediastrum"
+ },
+ {
+  "id": "o034-13",
+  "file": "o034-13-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 34,
+  "genus": "Pediastrum"
+ },
+ {
+  "id": "o034-14",
+  "file": "o034-14-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 34,
+  "genus": "Pediastrum"
+ },
+ {
+  "id": "o034-15",
+  "file": "o034-15-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 34,
+  "genus": "Pediastrum"
+ },
+ {
+  "id": "o036-01",
+  "file": "o036-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 36,
+  "genus": "Aequorea"
+ },
+ {
+  "id": "o036-02",
+  "file": "o036-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 36,
+  "genus": "Aequorea"
+ },
+ {
+  "id": "o036-03",
+  "file": "o036-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 36,
+  "genus": "Aequorea"
+ },
+ {
+  "id": "o036-04",
+  "file": "o036-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 36,
+  "genus": "Aequorea"
  },
  {
   "id": "o036-05",
   "file": "o036-05-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 36,
   "genus": "Aequorea"
  },
  {
-  "id": "o036-11",
-  "file": "o036-11-line.webp",
+  "id": "o037-01",
+  "file": "o037-01-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
-  "plate": 36,
-  "genus": "Aequorea"
- },
- {
-  "id": "o037-22",
-  "file": "o037-22-line.webp",
-  "w": 640,
-  "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 37,
   "genus": "Discolabe"
+ },
+ {
+  "id": "o037-02",
+  "file": "o037-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 37,
+  "genus": "Discolabe"
+ },
+ {
+  "id": "o037-03",
+  "file": "o037-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 37,
+  "genus": "Discolabe"
+ },
+ {
+  "id": "o037-04",
+  "file": "o037-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 37,
+  "genus": "Discolabe"
+ },
+ {
+  "id": "o037-05",
+  "file": "o037-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 37,
+  "genus": "Discolabe"
+ },
+ {
+  "id": "o037-06",
+  "file": "o037-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 37,
+  "genus": "Discolabe"
+ },
+ {
+  "id": "o040-01",
+  "file": "o040-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 40,
+  "genus": "Asterias"
+ },
+ {
+  "id": "o040-02",
+  "file": "o040-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 40,
+  "genus": "Asterias"
+ },
+ {
+  "id": "o040-03",
+  "file": "o040-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 40,
+  "genus": "Asterias"
+ },
+ {
+  "id": "o040-04",
+  "file": "o040-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 40,
+  "genus": "Asterias"
+ },
+ {
+  "id": "o040-05",
+  "file": "o040-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 40,
+  "genus": "Asterias"
  },
  {
   "id": "o040-06",
   "file": "o040-06-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 40,
   "genus": "Asterias"
  },
  {
-  "id": "o040-15",
-  "file": "o040-15-line.webp",
+  "id": "o040-07",
+  "file": "o040-07-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
+  "plate": 40,
+  "genus": "Asterias"
+ },
+ {
+  "id": "o040-08",
+  "file": "o040-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 40,
+  "genus": "Asterias"
+ },
+ {
+  "id": "o040-09",
+  "file": "o040-09-line.webp",
+  "w": 392,
+  "h": 392,
+  "score": 0,
+  "plate": 40,
+  "genus": "Asterias"
+ },
+ {
+  "id": "o040-10",
+  "file": "o040-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 40,
+  "genus": "Asterias"
+ },
+ {
+  "id": "o040-11",
+  "file": "o040-11-line.webp",
+  "w": 368,
+  "h": 368,
+  "score": 0,
+  "plate": 40,
+  "genus": "Asterias"
+ },
+ {
+  "id": "o040-12",
+  "file": "o040-12-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 40,
   "genus": "Asterias"
  },
@@ -400,7 +3181,25 @@
   "file": "o041-01-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
+  "plate": 41,
+  "genus": "Dorataspis"
+ },
+ {
+  "id": "o041-02",
+  "file": "o041-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 41,
+  "genus": "Dorataspis"
+ },
+ {
+  "id": "o041-03",
+  "file": "o041-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 41,
   "genus": "Dorataspis"
  },
@@ -409,7 +3208,34 @@
   "file": "o041-04-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
+  "plate": 41,
+  "genus": "Dorataspis"
+ },
+ {
+  "id": "o041-05",
+  "file": "o041-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 41,
+  "genus": "Dorataspis"
+ },
+ {
+  "id": "o041-06",
+  "file": "o041-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 41,
+  "genus": "Dorataspis"
+ },
+ {
+  "id": "o041-07",
+  "file": "o041-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 41,
   "genus": "Dorataspis"
  },
@@ -418,61 +3244,691 @@
   "file": "o041-08-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 41,
   "genus": "Dorataspis"
+ },
+ {
+  "id": "o041-09",
+  "file": "o041-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 41,
+  "genus": "Dorataspis"
+ },
+ {
+  "id": "o041-10",
+  "file": "o041-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 41,
+  "genus": "Dorataspis"
+ },
+ {
+  "id": "o042-01",
+  "file": "o042-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 42,
+  "genus": "Ostracion"
  },
  {
   "id": "o042-02",
   "file": "o042-02-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 42,
   "genus": "Ostracion"
  },
  {
-  "id": "o043-11",
-  "file": "o043-11-line.webp",
+  "id": "o042-03",
+  "file": "o042-03-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
+  "plate": 42,
+  "genus": "Ostracion"
+ },
+ {
+  "id": "o042-04",
+  "file": "o042-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 42,
+  "genus": "Ostracion"
+ },
+ {
+  "id": "o042-05",
+  "file": "o042-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 42,
+  "genus": "Ostracion"
+ },
+ {
+  "id": "o042-06",
+  "file": "o042-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 42,
+  "genus": "Ostracion"
+ },
+ {
+  "id": "o042-07",
+  "file": "o042-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 42,
+  "genus": "Ostracion"
+ },
+ {
+  "id": "o042-08",
+  "file": "o042-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 42,
+  "genus": "Ostracion"
+ },
+ {
+  "id": "o042-09",
+  "file": "o042-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 42,
+  "genus": "Ostracion"
+ },
+ {
+  "id": "o042-10",
+  "file": "o042-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 42,
+  "genus": "Ostracion"
+ },
+ {
+  "id": "o043-01",
+  "file": "o043-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 43,
   "genus": "Aeolis"
  },
  {
-  "id": "o048-28",
-  "file": "o048-28-line.webp",
-  "w": 340,
-  "h": 340,
-  "score": 1,
+  "id": "o043-02",
+  "file": "o043-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 43,
+  "genus": "Aeolis"
+ },
+ {
+  "id": "o043-03",
+  "file": "o043-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 43,
+  "genus": "Aeolis"
+ },
+ {
+  "id": "o043-04",
+  "file": "o043-04-line.webp",
+  "w": 478,
+  "h": 478,
+  "score": 0,
+  "plate": 43,
+  "genus": "Aeolis"
+ },
+ {
+  "id": "o043-05",
+  "file": "o043-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 43,
+  "genus": "Aeolis"
+ },
+ {
+  "id": "o043-06",
+  "file": "o043-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 43,
+  "genus": "Aeolis"
+ },
+ {
+  "id": "o043-07",
+  "file": "o043-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 43,
+  "genus": "Aeolis"
+ },
+ {
+  "id": "o043-08",
+  "file": "o043-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 43,
+  "genus": "Aeolis"
+ },
+ {
+  "id": "o043-09",
+  "file": "o043-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 43,
+  "genus": "Aeolis"
+ },
+ {
+  "id": "o048-01",
+  "file": "o048-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 48,
   "genus": "Lucernaria"
  },
  {
-  "id": "o050-19",
-  "file": "o050-19-line.webp",
-  "w": 402,
-  "h": 402,
-  "score": 1,
+  "id": "o048-02",
+  "file": "o048-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 48,
+  "genus": "Lucernaria"
+ },
+ {
+  "id": "o048-03",
+  "file": "o048-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 48,
+  "genus": "Lucernaria"
+ },
+ {
+  "id": "o048-04",
+  "file": "o048-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 48,
+  "genus": "Lucernaria"
+ },
+ {
+  "id": "o048-05",
+  "file": "o048-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 48,
+  "genus": "Lucernaria"
+ },
+ {
+  "id": "o048-06",
+  "file": "o048-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 48,
+  "genus": "Lucernaria"
+ },
+ {
+  "id": "o048-07",
+  "file": "o048-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 48,
+  "genus": "Lucernaria"
+ },
+ {
+  "id": "o050-01",
+  "file": "o050-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 50,
   "genus": "Sporadipus"
+ },
+ {
+  "id": "o050-02",
+  "file": "o050-02-line.webp",
+  "w": 562,
+  "h": 562,
+  "score": 0,
+  "plate": 50,
+  "genus": "Sporadipus"
+ },
+ {
+  "id": "o050-03",
+  "file": "o050-03-line.webp",
+  "w": 562,
+  "h": 562,
+  "score": 0,
+  "plate": 50,
+  "genus": "Sporadipus"
+ },
+ {
+  "id": "o050-04",
+  "file": "o050-04-line.webp",
+  "w": 537,
+  "h": 537,
+  "score": 0,
+  "plate": 50,
+  "genus": "Sporadipus"
+ },
+ {
+  "id": "o050-05",
+  "file": "o050-05-line.webp",
+  "w": 594,
+  "h": 594,
+  "score": 0,
+  "plate": 50,
+  "genus": "Sporadipus"
+ },
+ {
+  "id": "o050-06",
+  "file": "o050-06-line.webp",
+  "w": 539,
+  "h": 539,
+  "score": 0,
+  "plate": 50,
+  "genus": "Sporadipus"
+ },
+ {
+  "id": "o050-07",
+  "file": "o050-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 50,
+  "genus": "Sporadipus"
+ },
+ {
+  "id": "o050-08",
+  "file": "o050-08-line.webp",
+  "w": 521,
+  "h": 521,
+  "score": 0,
+  "plate": 50,
+  "genus": "Sporadipus"
+ },
+ {
+  "id": "o050-09",
+  "file": "o050-09-line.webp",
+  "w": 537,
+  "h": 537,
+  "score": 0,
+  "plate": 50,
+  "genus": "Sporadipus"
+ },
+ {
+  "id": "o050-10",
+  "file": "o050-10-line.webp",
+  "w": 430,
+  "h": 430,
+  "score": 0,
+  "plate": 50,
+  "genus": "Sporadipus"
+ },
+ {
+  "id": "o050-11",
+  "file": "o050-11-line.webp",
+  "w": 476,
+  "h": 476,
+  "score": 0,
+  "plate": 50,
+  "genus": "Sporadipus"
+ },
+ {
+  "id": "o050-12",
+  "file": "o050-12-line.webp",
+  "w": 591,
+  "h": 591,
+  "score": 0,
+  "plate": 50,
+  "genus": "Sporadipus"
+ },
+ {
+  "id": "o050-13",
+  "file": "o050-13-line.webp",
+  "w": 579,
+  "h": 579,
+  "score": 0,
+  "plate": 50,
+  "genus": "Sporadipus"
+ },
+ {
+  "id": "o050-14",
+  "file": "o050-14-line.webp",
+  "w": 547,
+  "h": 547,
+  "score": 0,
+  "plate": 50,
+  "genus": "Sporadipus"
+ },
+ {
+  "id": "o050-15",
+  "file": "o050-15-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 50,
+  "genus": "Sporadipus"
+ },
+ {
+  "id": "o050-16",
+  "file": "o050-16-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 50,
+  "genus": "Sporadipus"
+ },
+ {
+  "id": "o050-17",
+  "file": "o050-17-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 50,
+  "genus": "Sporadipus"
+ },
+ {
+  "id": "o050-18",
+  "file": "o050-18-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 50,
+  "genus": "Sporadipus"
+ },
+ {
+  "id": "o050-19",
+  "file": "o050-19-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 50,
+  "genus": "Sporadipus"
+ },
+ {
+  "id": "o051-01",
+  "file": "o051-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 51,
+  "genus": "Collosphaera"
+ },
+ {
+  "id": "o051-02",
+  "file": "o051-02-line.webp",
+  "w": 416,
+  "h": 416,
+  "score": 0,
+  "plate": 51,
+  "genus": "Collosphaera"
+ },
+ {
+  "id": "o051-03",
+  "file": "o051-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 51,
+  "genus": "Collosphaera"
+ },
+ {
+  "id": "o051-04",
+  "file": "o051-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 51,
+  "genus": "Collosphaera"
+ },
+ {
+  "id": "o051-05",
+  "file": "o051-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 51,
+  "genus": "Collosphaera"
+ },
+ {
+  "id": "o051-06",
+  "file": "o051-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 51,
+  "genus": "Collosphaera"
+ },
+ {
+  "id": "o051-07",
+  "file": "o051-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 51,
+  "genus": "Collosphaera"
+ },
+ {
+  "id": "o051-08",
+  "file": "o051-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 51,
+  "genus": "Collosphaera"
+ },
+ {
+  "id": "o051-09",
+  "file": "o051-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 51,
+  "genus": "Collosphaera"
+ },
+ {
+  "id": "o051-10",
+  "file": "o051-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 51,
+  "genus": "Collosphaera"
+ },
+ {
+  "id": "o051-11",
+  "file": "o051-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 51,
+  "genus": "Collosphaera"
+ },
+ {
+  "id": "o051-12",
+  "file": "o051-12-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 51,
+  "genus": "Collosphaera"
+ },
+ {
+  "id": "o051-13",
+  "file": "o051-13-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 51,
+  "genus": "Collosphaera"
+ },
+ {
+  "id": "o053-01",
+  "file": "o053-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 53,
+  "genus": "Murex"
+ },
+ {
+  "id": "o053-02",
+  "file": "o053-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 53,
+  "genus": "Murex"
  },
  {
   "id": "o053-03",
   "file": "o053-03-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 53,
   "genus": "Murex"
  },
  {
+  "id": "o053-04",
+  "file": "o053-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 53,
+  "genus": "Murex"
+ },
+ {
+  "id": "o053-05",
+  "file": "o053-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 53,
+  "genus": "Murex"
+ },
+ {
+  "id": "o053-06",
+  "file": "o053-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 53,
+  "genus": "Murex"
+ },
+ {
+  "id": "o053-07",
+  "file": "o053-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 53,
+  "genus": "Murex"
+ },
+ {
+  "id": "o053-08",
+  "file": "o053-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 53,
+  "genus": "Murex"
+ },
+ {
+  "id": "o054-01",
+  "file": "o054-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 54,
+  "genus": "Octopus"
+ },
+ {
+  "id": "o054-02",
+  "file": "o054-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 54,
+  "genus": "Octopus"
+ },
+ {
+  "id": "o054-03",
+  "file": "o054-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 54,
+  "genus": "Octopus"
+ },
+ {
+  "id": "o054-04",
+  "file": "o054-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 54,
+  "genus": "Octopus"
+ },
+ {
   "id": "o054-05",
   "file": "o054-05-line.webp",
-  "w": 394,
-  "h": 394,
-  "score": 1,
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 54,
+  "genus": "Octopus"
+ },
+ {
+  "id": "o054-06",
+  "file": "o054-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 54,
+  "genus": "Octopus"
+ },
+ {
+  "id": "o054-07",
+  "file": "o054-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 54,
+  "genus": "Octopus"
+ },
+ {
+  "id": "o054-08",
+  "file": "o054-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 54,
   "genus": "Octopus"
  },
@@ -481,97 +3937,925 @@
   "file": "o057-01-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 57,
   "genus": "Lepas"
  },
  {
+  "id": "o057-02",
+  "file": "o057-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 57,
+  "genus": "Lepas"
+ },
+ {
+  "id": "o057-03",
+  "file": "o057-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 57,
+  "genus": "Lepas"
+ },
+ {
+  "id": "o057-04",
+  "file": "o057-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 57,
+  "genus": "Lepas"
+ },
+ {
+  "id": "o057-05",
+  "file": "o057-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 57,
+  "genus": "Lepas"
+ },
+ {
+  "id": "o057-06",
+  "file": "o057-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 57,
+  "genus": "Lepas"
+ },
+ {
+  "id": "o057-07",
+  "file": "o057-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 57,
+  "genus": "Lepas"
+ },
+ {
+  "id": "o057-08",
+  "file": "o057-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 57,
+  "genus": "Lepas"
+ },
+ {
+  "id": "o057-09",
+  "file": "o057-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 57,
+  "genus": "Lepas"
+ },
+ {
+  "id": "o057-10",
+  "file": "o057-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 57,
+  "genus": "Lepas"
+ },
+ {
+  "id": "o057-11",
+  "file": "o057-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 57,
+  "genus": "Lepas"
+ },
+ {
+  "id": "o057-12",
+  "file": "o057-12-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 57,
+  "genus": "Lepas"
+ },
+ {
+  "id": "o057-13",
+  "file": "o057-13-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 57,
+  "genus": "Lepas"
+ },
+ {
+  "id": "o057-14",
+  "file": "o057-14-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 57,
+  "genus": "Lepas"
+ },
+ {
+  "id": "o057-15",
+  "file": "o057-15-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 57,
+  "genus": "Lepas"
+ },
+ {
+  "id": "o065-01",
+  "file": "o065-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 65,
+  "genus": "Delesseria"
+ },
+ {
+  "id": "o065-02",
+  "file": "o065-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 65,
+  "genus": "Delesseria"
+ },
+ {
+  "id": "o065-03",
+  "file": "o065-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 65,
+  "genus": "Delesseria"
+ },
+ {
+  "id": "o065-04",
+  "file": "o065-04-line.webp",
+  "w": 512,
+  "h": 512,
+  "score": 0,
+  "plate": 65,
+  "genus": "Delesseria"
+ },
+ {
+  "id": "o065-05",
+  "file": "o065-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 65,
+  "genus": "Delesseria"
+ },
+ {
+  "id": "o065-06",
+  "file": "o065-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 65,
+  "genus": "Delesseria"
+ },
+ {
+  "id": "o065-07",
+  "file": "o065-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 65,
+  "genus": "Delesseria"
+ },
+ {
   "id": "o065-08",
   "file": "o065-08-line.webp",
-  "w": 494,
-  "h": 494,
-  "score": 1,
+  "w": 623,
+  "h": 623,
+  "score": 0,
   "plate": 65,
   "genus": "Delesseria"
  },
  {
-  "id": "o065-28",
-  "file": "o065-28-line.webp",
+  "id": "o065-09",
+  "file": "o065-09-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 65,
   "genus": "Delesseria"
  },
  {
-  "id": "o067-06",
-  "file": "o067-06-line.webp",
+  "id": "o065-10",
+  "file": "o065-10-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
+  "plate": 65,
+  "genus": "Delesseria"
+ },
+ {
+  "id": "o065-11",
+  "file": "o065-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 65,
+  "genus": "Delesseria"
+ },
+ {
+  "id": "o065-12",
+  "file": "o065-12-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 65,
+  "genus": "Delesseria"
+ },
+ {
+  "id": "o065-13",
+  "file": "o065-13-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 65,
+  "genus": "Delesseria"
+ },
+ {
+  "id": "o065-14",
+  "file": "o065-14-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 65,
+  "genus": "Delesseria"
+ },
+ {
+  "id": "o065-15",
+  "file": "o065-15-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 65,
+  "genus": "Delesseria"
+ },
+ {
+  "id": "o067-01",
+  "file": "o067-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 67,
   "genus": "Vampyrus"
  },
  {
-  "id": "o070-08",
-  "file": "o070-08-line.webp",
+  "id": "o067-02",
+  "file": "o067-02-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
+  "plate": 67,
+  "genus": "Vampyrus"
+ },
+ {
+  "id": "o067-03",
+  "file": "o067-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 67,
+  "genus": "Vampyrus"
+ },
+ {
+  "id": "o067-04",
+  "file": "o067-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 67,
+  "genus": "Vampyrus"
+ },
+ {
+  "id": "o067-05",
+  "file": "o067-05-line.webp",
+  "w": 622,
+  "h": 622,
+  "score": 0,
+  "plate": 67,
+  "genus": "Vampyrus"
+ },
+ {
+  "id": "o067-06",
+  "file": "o067-06-line.webp",
+  "w": 623,
+  "h": 623,
+  "score": 0,
+  "plate": 67,
+  "genus": "Vampyrus"
+ },
+ {
+  "id": "o067-07",
+  "file": "o067-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 67,
+  "genus": "Vampyrus"
+ },
+ {
+  "id": "o067-08",
+  "file": "o067-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 67,
+  "genus": "Vampyrus"
+ },
+ {
+  "id": "o067-09",
+  "file": "o067-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 67,
+  "genus": "Vampyrus"
+ },
+ {
+  "id": "o067-10",
+  "file": "o067-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 67,
+  "genus": "Vampyrus"
+ },
+ {
+  "id": "o067-11",
+  "file": "o067-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 67,
+  "genus": "Vampyrus"
+ },
+ {
+  "id": "o067-12",
+  "file": "o067-12-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 67,
+  "genus": "Vampyrus"
+ },
+ {
+  "id": "o067-13",
+  "file": "o067-13-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 67,
+  "genus": "Vampyrus"
+ },
+ {
+  "id": "o067-14",
+  "file": "o067-14-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 67,
+  "genus": "Vampyrus"
+ },
+ {
+  "id": "o067-15",
+  "file": "o067-15-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 67,
+  "genus": "Vampyrus"
+ },
+ {
+  "id": "o070-01",
+  "file": "o070-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 70,
   "genus": "Astrophyton"
+ },
+ {
+  "id": "o070-02",
+  "file": "o070-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 70,
+  "genus": "Astrophyton"
+ },
+ {
+  "id": "o070-03",
+  "file": "o070-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 70,
+  "genus": "Astrophyton"
+ },
+ {
+  "id": "o070-04",
+  "file": "o070-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 70,
+  "genus": "Astrophyton"
+ },
+ {
+  "id": "o070-05",
+  "file": "o070-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 70,
+  "genus": "Astrophyton"
+ },
+ {
+  "id": "o070-06",
+  "file": "o070-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 70,
+  "genus": "Astrophyton"
+ },
+ {
+  "id": "o070-07",
+  "file": "o070-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 70,
+  "genus": "Astrophyton"
+ },
+ {
+  "id": "o078-01",
+  "file": "o078-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 78,
+  "genus": "Charybdea"
+ },
+ {
+  "id": "o078-02",
+  "file": "o078-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 78,
+  "genus": "Charybdea"
+ },
+ {
+  "id": "o078-03",
+  "file": "o078-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 78,
+  "genus": "Charybdea"
+ },
+ {
+  "id": "o078-04",
+  "file": "o078-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 78,
+  "genus": "Charybdea"
+ },
+ {
+  "id": "o078-05",
+  "file": "o078-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 78,
+  "genus": "Charybdea"
+ },
+ {
+  "id": "o078-06",
+  "file": "o078-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 78,
+  "genus": "Charybdea"
  },
  {
   "id": "o078-07",
   "file": "o078-07-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 78,
   "genus": "Charybdea"
  },
  {
-  "id": "o084-13",
-  "file": "o084-13-line.webp",
+  "id": "o078-08",
+  "file": "o078-08-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
+  "plate": 78,
+  "genus": "Charybdea"
+ },
+ {
+  "id": "o078-09",
+  "file": "o078-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 78,
+  "genus": "Charybdea"
+ },
+ {
+  "id": "o078-10",
+  "file": "o078-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 78,
+  "genus": "Charybdea"
+ },
+ {
+  "id": "o078-11",
+  "file": "o078-11-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 78,
+  "genus": "Charybdea"
+ },
+ {
+  "id": "o084-01",
+  "file": "o084-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 84,
   "genus": "Navicula"
+ },
+ {
+  "id": "o084-02",
+  "file": "o084-02-line.webp",
+  "w": 574,
+  "h": 574,
+  "score": 0,
+  "plate": 84,
+  "genus": "Navicula"
+ },
+ {
+  "id": "o084-03",
+  "file": "o084-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 84,
+  "genus": "Navicula"
+ },
+ {
+  "id": "o084-04",
+  "file": "o084-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 84,
+  "genus": "Navicula"
+ },
+ {
+  "id": "o084-05",
+  "file": "o084-05-line.webp",
+  "w": 633,
+  "h": 633,
+  "score": 0,
+  "plate": 84,
+  "genus": "Navicula"
+ },
+ {
+  "id": "o084-06",
+  "file": "o084-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 84,
+  "genus": "Navicula"
+ },
+ {
+  "id": "o084-07",
+  "file": "o084-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 84,
+  "genus": "Navicula"
+ },
+ {
+  "id": "o084-08",
+  "file": "o084-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 84,
+  "genus": "Navicula"
+ },
+ {
+  "id": "o086-01",
+  "file": "o086-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 86,
+  "genus": "Parthenope"
+ },
+ {
+  "id": "o086-02",
+  "file": "o086-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 86,
+  "genus": "Parthenope"
+ },
+ {
+  "id": "o086-03",
+  "file": "o086-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 86,
+  "genus": "Parthenope"
+ },
+ {
+  "id": "o086-04",
+  "file": "o086-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 86,
+  "genus": "Parthenope"
+ },
+ {
+  "id": "o086-05",
+  "file": "o086-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 86,
+  "genus": "Parthenope"
+ },
+ {
+  "id": "o086-06",
+  "file": "o086-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 86,
+  "genus": "Parthenope"
+ },
+ {
+  "id": "o086-07",
+  "file": "o086-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 86,
+  "genus": "Parthenope"
+ },
+ {
+  "id": "o086-08",
+  "file": "o086-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 86,
+  "genus": "Parthenope"
+ },
+ {
+  "id": "o086-09",
+  "file": "o086-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 86,
+  "genus": "Parthenope"
+ },
+ {
+  "id": "o086-10",
+  "file": "o086-10-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 86,
+  "genus": "Parthenope"
+ },
+ {
+  "id": "o087-01",
+  "file": "o087-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 87,
+  "genus": "Pegasus"
+ },
+ {
+  "id": "o087-02",
+  "file": "o087-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 87,
+  "genus": "Pegasus"
+ },
+ {
+  "id": "o087-03",
+  "file": "o087-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 87,
+  "genus": "Pegasus"
+ },
+ {
+  "id": "o087-04",
+  "file": "o087-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 87,
+  "genus": "Pegasus"
  },
  {
   "id": "o087-05",
   "file": "o087-05-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 87,
   "genus": "Pegasus"
  },
  {
-  "id": "o087-15",
-  "file": "o087-15-line.webp",
+  "id": "o087-06",
+  "file": "o087-06-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 87,
   "genus": "Pegasus"
  },
  {
-  "id": "o088-11",
-  "file": "o088-11-line.webp",
+  "id": "o088-01",
+  "file": "o088-01-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
   "plate": 88,
   "genus": "Pilema"
  },
  {
-  "id": "o100-15",
-  "file": "o100-15-line.webp",
+  "id": "o088-02",
+  "file": "o088-02-line.webp",
   "w": 640,
   "h": 640,
-  "score": 1,
+  "score": 0,
+  "plate": 88,
+  "genus": "Pilema"
+ },
+ {
+  "id": "o088-03",
+  "file": "o088-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 88,
+  "genus": "Pilema"
+ },
+ {
+  "id": "o088-04",
+  "file": "o088-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 88,
+  "genus": "Pilema"
+ },
+ {
+  "id": "o088-05",
+  "file": "o088-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 88,
+  "genus": "Pilema"
+ },
+ {
+  "id": "o088-06",
+  "file": "o088-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 88,
+  "genus": "Pilema"
+ },
+ {
+  "id": "o088-07",
+  "file": "o088-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 88,
+  "genus": "Pilema"
+ },
+ {
+  "id": "o100-01",
+  "file": "o100-01-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 100,
+  "genus": "Antilope"
+ },
+ {
+  "id": "o100-02",
+  "file": "o100-02-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 100,
+  "genus": "Antilope"
+ },
+ {
+  "id": "o100-03",
+  "file": "o100-03-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 100,
+  "genus": "Antilope"
+ },
+ {
+  "id": "o100-04",
+  "file": "o100-04-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 100,
+  "genus": "Antilope"
+ },
+ {
+  "id": "o100-05",
+  "file": "o100-05-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 100,
+  "genus": "Antilope"
+ },
+ {
+  "id": "o100-06",
+  "file": "o100-06-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 100,
+  "genus": "Antilope"
+ },
+ {
+  "id": "o100-07",
+  "file": "o100-07-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 100,
+  "genus": "Antilope"
+ },
+ {
+  "id": "o100-08",
+  "file": "o100-08-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
+  "plate": 100,
+  "genus": "Antilope"
+ },
+ {
+  "id": "o100-09",
+  "file": "o100-09-line.webp",
+  "w": 640,
+  "h": 640,
+  "score": 0,
   "plate": 100,
   "genus": "Antilope"
  }
