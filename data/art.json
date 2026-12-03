@@ -6,7 +6,11 @@
   "h": 640,
   "score": 0,
   "plate": 1,
-  "genus": "Circogonia"
+  "genus": "Circogonia",
+  "caption": [
+   "Circogonia icosahedra (Haeckel)  (Fig. 1)",
+   "Radiolarian \u00b7 icosahedral silica shell, 0.7 mm, twelve hollow spines"
+  ]
  },
  {
   "id": "o001-02",
@@ -15,7 +19,11 @@
   "h": 640,
   "score": 0,
   "plate": 1,
-  "genus": "Circogonia"
+  "genus": "Circogonia",
+  "caption": [
+   "Circostephanus coronarius (Haeckel)  (Fig. 2)",
+   "Radiolarian \u00b7 many-sided shell, 0.5 mm, with twisted spines"
+  ]
  },
  {
   "id": "o001-03",
@@ -24,7 +32,11 @@
   "h": 640,
   "score": 0,
   "plate": 1,
-  "genus": "Circogonia"
+  "genus": "Circogonia",
+  "caption": [
+   "Haeckeliana porcellana (John Murray)  (Fig. 3)",
+   "Radiolarian \u00b7 porcelain-like ball, 0.4 mm, with needle spines"
+  ]
  },
  {
   "id": "o001-04",
@@ -33,7 +45,11 @@
   "h": 612,
   "score": 0,
   "plate": 1,
-  "genus": "Circogonia"
+  "genus": "Circogonia",
+  "caption": [
+   "Circogonia icosahedra (Haeckel)  (Fig. 1a)",
+   "Radiolarian \u00b7 mouth of the shell, more enlarged"
+  ]
  },
  {
   "id": "o001-05",
@@ -42,7 +58,11 @@
   "h": 572,
   "score": 0,
   "plate": 1,
-  "genus": "Circogonia"
+  "genus": "Circogonia",
+  "caption": [
+   "Haeckeliana porcellana (John Murray)  (Fig. 3a)",
+   "Radiolarian \u00b7 one ring of pores of the shell, enlarged"
+  ]
  },
  {
   "id": "o001-06",
@@ -51,7 +71,11 @@
   "h": 640,
   "score": 0,
   "plate": 1,
-  "genus": "Circogonia"
+  "genus": "Circogonia",
+  "caption": [
+   "Cortinetta tripodiscus (Haeckel)  (Fig. 4)",
+   "Radiolarian \u00b7 bell-shaped shell on three curved feet"
+  ]
  },
  {
   "id": "o001-07",
@@ -60,7 +84,11 @@
   "h": 640,
   "score": 0,
   "plate": 1,
-  "genus": "Circogonia"
+  "genus": "Circogonia",
+  "caption": [
+   "Medusetta tetranema (Haeckel)  (Fig. 5)",
+   "Radiolarian \u00b7 bell shell under 0.1 mm, with four curved feet"
+  ]
  },
  {
   "id": "o001-08",
@@ -69,7 +97,11 @@
   "h": 640,
   "score": 0,
   "plate": 1,
-  "genus": "Circogonia"
+  "genus": "Circogonia",
+  "caption": [
+   "Challengeria murrayi (Haeckel)  (Fig. 6)",
+   "Radiolarian \u00b7 lens-shaped lattice shell, 0.15 mm, collared mouth"
+  ]
  },
  {
   "id": "o002-01",
@@ -78,7 +110,11 @@
   "h": 640,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Cristellaria echinata (d'Orbigny)  (Fig. 4)",
+   "Foraminiferan \u00b7 lens-shaped shell, 2 mm, with spines at the edge"
+  ]
  },
  {
   "id": "o002-02",
@@ -87,7 +123,11 @@
   "h": 640,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Thalamophora (foraminifera)",
+   "Plate 2 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o002-03",
@@ -96,7 +136,11 @@
   "h": 640,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Nodosaria spinicosta (d'Orbigny)  (Fig. 1)",
+   "Foraminiferan \u00b7 cone-shaped shell of six chambers in a row, 1 mm"
+  ]
  },
  {
   "id": "o002-04",
@@ -105,7 +149,11 @@
   "h": 640,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Bolivina alata (Seguenza)  (Fig. 3)",
+   "Foraminiferan \u00b7 braid-like shell of 17 winged chambers, 1 mm"
+  ]
  },
  {
   "id": "o002-05",
@@ -114,7 +162,11 @@
   "h": 640,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Polystomella aculeata (d'Orbigny)  (Fig. 7)",
+   "Foraminiferan \u00b7 lens shell like a nautilus, toothed edge, 1 mm"
+  ]
  },
  {
   "id": "o002-06",
@@ -123,7 +175,11 @@
   "h": 640,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Cristellaria echinata (d'Orbigny)  (Fig. 4a)",
+   "Foraminiferan \u00b7 the same shell seen from the edge"
+  ]
  },
  {
   "id": "o002-07",
@@ -132,7 +188,11 @@
   "h": 640,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Thalamophora (foraminifera)",
+   "Plate 2 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o002-08",
@@ -141,7 +201,11 @@
   "h": 640,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Thalamophora (foraminifera)",
+   "Plate 2 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o002-09",
@@ -150,7 +214,11 @@
   "h": 425,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Thalamophora (foraminifera)",
+   "Plate 2 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o002-10",
@@ -159,7 +227,11 @@
   "h": 453,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Thalamophora (foraminifera)",
+   "Plate 2 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o002-11",
@@ -168,7 +240,11 @@
   "h": 640,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Thalamophora (foraminifera)",
+   "Plate 2 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o002-12",
@@ -177,7 +253,11 @@
   "h": 640,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Thalamophora (foraminifera)",
+   "Plate 2 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o002-13",
@@ -186,7 +266,11 @@
   "h": 640,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Polystomella venusta (Max Schultze)  (Fig. 8)",
+   "Foraminiferan \u00b7 the soft body that lives in the shell of Fig. 7"
+  ]
  },
  {
   "id": "o002-14",
@@ -195,7 +279,11 @@
   "h": 640,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Pavonina flabelliformis (d'Orbigny)  (Fig. 11)",
+   "Foraminiferan \u00b7 fan-shaped shell of two rows of chambers, 1 mm"
+  ]
  },
  {
   "id": "o002-15",
@@ -204,7 +292,11 @@
   "h": 640,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Bulimina inflata (Seguenza)  (Fig. 12)",
+   "Foraminiferan \u00b7 cone of chambers in a spiral, spiny edges"
+  ]
  },
  {
   "id": "o002-16",
@@ -213,7 +305,11 @@
   "h": 640,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Thalamophora (foraminifera)",
+   "Plate 2 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o002-17",
@@ -222,7 +318,11 @@
   "h": 640,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Calcarina clavigera (d'Orbigny)  (Fig. 14)",
+   "Foraminiferan \u00b7 lens shell like a spur wheel, 1\u20132 mm"
+  ]
  },
  {
   "id": "o002-18",
@@ -231,7 +331,11 @@
   "h": 640,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Thalamophora (foraminifera)",
+   "Plate 2 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o002-19",
@@ -240,7 +344,11 @@
   "h": 640,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Thalamophora (foraminifera)",
+   "Plate 2 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o002-20",
@@ -249,7 +357,11 @@
   "h": 640,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Lagena interrupta (Williamson)  (Fig. 18)",
+   "Foraminiferan \u00b7 shell like a liqueur bottle with 16 toothed ribs"
+  ]
  },
  {
   "id": "o002-21",
@@ -258,7 +370,11 @@
   "h": 365,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Thalamophora (foraminifera)",
+   "Plate 2 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o002-22",
@@ -267,7 +383,11 @@
   "h": 486,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Thalamophora (foraminifera)",
+   "Plate 2 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o002-23",
@@ -276,7 +396,11 @@
   "h": 310,
   "score": 0,
   "plate": 2,
-  "genus": "Globigerina"
+  "genus": "Globigerina",
+  "caption": [
+   "Thalamophora (foraminifera)",
+   "Plate 2 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o003-01",
@@ -285,7 +409,11 @@
   "h": 640,
   "score": 0,
   "plate": 3,
-  "genus": "Stentor"
+  "genus": "Stentor",
+  "caption": [
+   "Stentor polymorphus (Ehrenberg)  (Fig. 7)",
+   "Ciliate \u00b7 trumpet animalcule, attached, with a spiral of cilia"
+  ]
  },
  {
   "id": "o003-02",
@@ -294,7 +422,11 @@
   "h": 640,
   "score": 0,
   "plate": 3,
-  "genus": "Stentor"
+  "genus": "Stentor",
+  "caption": [
+   "Tintinnopsis campanula (Clapar\u00e8de)  (Fig. 4)",
+   "Ciliate \u00b7 slender bell-shaped shell covered with grains of silica"
+  ]
  },
  {
   "id": "o003-03",
@@ -303,7 +435,11 @@
   "h": 640,
   "score": 0,
   "plate": 3,
-  "genus": "Stentor"
+  "genus": "Stentor",
+  "caption": [
+   "Codonella campanella (Haeckel)  (Fig. 1)",
+   "Ciliate \u00b7 bell-shaped shell, cell body with two rings of cilia"
+  ]
  },
  {
   "id": "o003-04",
@@ -312,7 +448,11 @@
   "h": 640,
   "score": 0,
   "plate": 3,
-  "genus": "Stentor"
+  "genus": "Stentor",
+  "caption": [
+   "Ciliata (ciliates)",
+   "Plate 3 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o003-05",
@@ -321,7 +461,11 @@
   "h": 640,
   "score": 0,
   "plate": 3,
-  "genus": "Stentor"
+  "genus": "Stentor",
+  "caption": [
+   "Freia ampulla (Clapar\u00e8de)  (Fig. 9)",
+   "Ciliate \u00b7 split body with spirals of cilia over a horny case"
+  ]
  },
  {
   "id": "o003-06",
@@ -330,7 +474,11 @@
   "h": 640,
   "score": 0,
   "plate": 3,
-  "genus": "Stentor"
+  "genus": "Stentor",
+  "caption": [
+   "Dictyocysta templum (Haeckel)  (Fig. 3)",
+   "Ciliate \u00b7 shell like a temple: a lattice dome on seven columns"
+  ]
  },
  {
   "id": "o003-07",
@@ -339,7 +487,11 @@
   "h": 640,
   "score": 0,
   "plate": 3,
-  "genus": "Stentor"
+  "genus": "Stentor",
+  "caption": [
+   "Petalotricha galea (Haeckel)  (Fig. 6)",
+   "Ciliate \u00b7 egg-shaped panelled shell, funnel-shaped mouth"
+  ]
  },
  {
   "id": "o003-08",
@@ -348,7 +500,11 @@
   "h": 369,
   "score": 0,
   "plate": 3,
-  "genus": "Stentor"
+  "genus": "Stentor",
+  "caption": [
+   "Cyttarocylis cistellula (Fol)  (Fig. 5)",
+   "Ciliate \u00b7 shell with a round head on a funnel-shaped neck"
+  ]
  },
  {
   "id": "o003-09",
@@ -357,7 +513,11 @@
   "h": 640,
   "score": 0,
   "plate": 3,
-  "genus": "Stentor"
+  "genus": "Stentor",
+  "caption": [
+   "Epistylis flavicans (Ehrenberg)  (Fig. 13)",
+   "Ciliate \u00b7 a tree-like colony on rigid stalks with no muscle"
+  ]
  },
  {
   "id": "o003-10",
@@ -366,7 +526,11 @@
   "h": 640,
   "score": 0,
   "plate": 3,
-  "genus": "Stentor"
+  "genus": "Stentor",
+  "caption": [
+   "Carchesium polypinum (Ehrenberg)  (Fig. 11)",
+   "Ciliate \u00b7 a tree-like colony of bell cells, stalks extended"
+  ]
  },
  {
   "id": "o003-11",
@@ -375,7 +539,11 @@
   "h": 640,
   "score": 0,
   "plate": 3,
-  "genus": "Stentor"
+  "genus": "Stentor",
+  "caption": [
+   "Zoothamnium arbuscula (Ehrenberg)  (Fig. 15)",
+   "Ciliate \u00b7 the same species, an older animal"
+  ]
  },
  {
   "id": "o003-12",
@@ -384,7 +552,11 @@
   "h": 640,
   "score": 0,
   "plate": 3,
-  "genus": "Stentor"
+  "genus": "Stentor",
+  "caption": [
+   "Carchesium polypinum (Ehrenberg)  (Fig. 12)",
+   "Ciliate \u00b7 the same colony, all stalks contracted at once"
+  ]
  },
  {
   "id": "o003-13",
@@ -393,7 +565,11 @@
   "h": 640,
   "score": 0,
   "plate": 3,
-  "genus": "Stentor"
+  "genus": "Stentor",
+  "caption": [
+   "Zoothamnium arbuscula (Ehrenberg)  (Fig. 14)",
+   "Ciliate \u00b7 a tree-like colony with a main stem, young animal"
+  ]
  },
  {
   "id": "o003-14",
@@ -402,7 +578,11 @@
   "h": 640,
   "score": 0,
   "plate": 3,
-  "genus": "Stentor"
+  "genus": "Stentor",
+  "caption": [
+   "Stentor polymorphus (Ehrenberg)  (Fig. 8)",
+   "Ciliate \u00b7 a group of seven trumpet animalcules, some contracted"
+  ]
  },
  {
   "id": "o003-15",
@@ -411,7 +591,11 @@
   "h": 640,
   "score": 0,
   "plate": 3,
-  "genus": "Stentor"
+  "genus": "Stentor",
+  "caption": [
+   "Vorticella convallaria (Ehrenberg)  (Fig. 10)",
+   "Ciliate \u00b7 bell animalcules on contractile stalks, some coiled"
+  ]
  },
  {
   "id": "o003-16",
@@ -420,7 +604,11 @@
   "h": 480,
   "score": 0,
   "plate": 3,
-  "genus": "Stentor"
+  "genus": "Stentor",
+  "caption": [
+   "Ciliata (ciliates)",
+   "Plate 3 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o004-01",
@@ -429,7 +617,11 @@
   "h": 640,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Triceratium digitale (Brun)  (Fig. 1)",
+   "Diatom \u00b7 a three-rayed silica shell from above"
+  ]
  },
  {
   "id": "o004-02",
@@ -438,7 +630,11 @@
   "h": 640,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Navicula lyra (Ehrenberg)  (Fig. 2)",
+   "Diatom \u00b7 a two-sided boat-shaped shell from above"
+  ]
  },
  {
   "id": "o004-03",
@@ -447,7 +643,11 @@
   "h": 640,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Diatomea (diatoms)",
+   "Plate 4 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o004-04",
@@ -456,7 +656,11 @@
   "h": 523,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Navicula excavata (Greville)  (Fig. 3)",
+   "Diatom \u00b7 a two-sided boat-shaped shell from above"
+  ]
  },
  {
   "id": "o004-05",
@@ -465,7 +669,11 @@
   "h": 640,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Triceratium mirificum (Brun)  (Fig. 4)",
+   "Diatom \u00b7 a three-rayed silica shell from above"
+  ]
  },
  {
   "id": "o004-06",
@@ -474,7 +682,11 @@
   "h": 640,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Actinoptychus constellatus (Brun)  (Fig. 6)",
+   "Diatom \u00b7 a round shell with sculptured sectors"
+  ]
  },
  {
   "id": "o004-07",
@@ -483,7 +695,11 @@
   "h": 640,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Aulacodiscus mammosus (Greville)  (Fig. 7)",
+   "Diatom \u00b7 a round four-rayed shell from above"
+  ]
  },
  {
   "id": "o004-08",
@@ -492,7 +708,11 @@
   "h": 640,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Navicula wrightii (Meara)  (Fig. 8)",
+   "Diatom \u00b7 a boat-shaped shell from above"
+  ]
  },
  {
   "id": "o004-09",
@@ -501,7 +721,11 @@
   "h": 640,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Auliscus mirabilis (Greville)  (Fig. 12)",
+   "Diatom \u00b7 a round sculptured shell from above"
+  ]
  },
  {
   "id": "o004-10",
@@ -510,7 +734,11 @@
   "h": 451,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Auliscus crucifer (Brun)  (Fig. 9)",
+   "Diatom \u00b7 a round four-rayed shell with a cross pattern"
+  ]
  },
  {
   "id": "o004-11",
@@ -519,7 +747,11 @@
   "h": 640,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Biddulphia pulchella (Gray)  (Fig. 10)",
+   "Diatom \u00b7 a two-sided shell from above"
+  ]
  },
  {
   "id": "o004-12",
@@ -528,7 +760,11 @@
   "h": 484,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Auliscus craterifer (Brun)  (Fig. 11)",
+   "Diatom \u00b7 a round four-rayed shell from above"
+  ]
  },
  {
   "id": "o004-13",
@@ -537,7 +773,11 @@
   "h": 640,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Aulacodiscus grevilleanus (Norman)  (Fig. 13)",
+   "Diatom \u00b7 a round shell with raised knobs"
+  ]
  },
  {
   "id": "o004-14",
@@ -546,7 +786,11 @@
   "h": 640,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Surirella macraeana (Greville)  (Fig. 14)",
+   "Diatom \u00b7 an oval ribbed shell from above"
+  ]
  },
  {
   "id": "o004-15",
@@ -555,7 +799,11 @@
   "h": 640,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Denticella regia (Max Schultze)  (Fig. 15)",
+   "Diatom \u00b7 the living cell body inside its shell"
+  ]
  },
  {
   "id": "o004-16",
@@ -564,7 +812,11 @@
   "h": 640,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Plagiogramma barbadense (Brun)  (Fig. 18)",
+   "Diatom \u00b7 a long shell with cross bands"
+  ]
  },
  {
   "id": "o004-17",
@@ -573,7 +825,11 @@
   "h": 640,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Asterolampra eximia (Greville)  (Fig. 16)",
+   "Diatom \u00b7 a round many-rayed shell like a star"
+  ]
  },
  {
   "id": "o004-18",
@@ -582,7 +838,11 @@
   "h": 640,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Actinoptychus heliopelta (Brun)  (Fig. 17)",
+   "Diatom \u00b7 a round shell like a sun shield"
+  ]
  },
  {
   "id": "o004-19",
@@ -591,7 +851,11 @@
   "h": 640,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Pinnularia muelleri (Haeckel)  (Fig. 19)",
+   "Diatom \u00b7 a long shell with fine ribs"
+  ]
  },
  {
   "id": "o004-20",
@@ -600,7 +864,11 @@
   "h": 640,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Diatomea (diatoms)",
+   "Plate 4 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o004-21",
@@ -609,7 +877,11 @@
   "h": 640,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Biddulphia granulata (Smith)  (Fig. 20)",
+   "Diatom \u00b7 the shell seen from the girdle side"
+  ]
  },
  {
   "id": "o004-22",
@@ -618,7 +890,11 @@
   "h": 616,
   "score": 0,
   "plate": 4,
-  "genus": "Triceratium"
+  "genus": "Triceratium",
+  "caption": [
+   "Triceratium pentacrinus (Wallich)  (Fig. 21)",
+   "Diatom \u00b7 the shell of Fig. 5 seen from the girdle side"
+  ]
  },
  {
   "id": "o005-01",
@@ -627,7 +903,11 @@
   "h": 640,
   "score": 0,
   "plate": 5,
-  "genus": "Ascandra"
+  "genus": "Ascandra",
+  "caption": [
+   "Calcispongiae (calcareous sponges)",
+   "Plate 5 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o005-02",
@@ -636,7 +916,11 @@
   "h": 640,
   "score": 0,
   "plate": 5,
-  "genus": "Ascandra"
+  "genus": "Ascandra",
+  "caption": [
+   "Calcispongiae (calcareous sponges)",
+   "Plate 5 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o005-03",
@@ -645,7 +929,11 @@
   "h": 640,
   "score": 0,
   "plate": 5,
-  "genus": "Ascandra"
+  "genus": "Ascandra",
+  "caption": [
+   "Calcispongiae (calcareous sponges)",
+   "Plate 5 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o005-04",
@@ -654,7 +942,11 @@
   "h": 640,
   "score": 0,
   "plate": 5,
-  "genus": "Ascandra"
+  "genus": "Ascandra",
+  "caption": [
+   "Calcispongiae (calcareous sponges)",
+   "Plate 5 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o005-05",
@@ -663,7 +955,11 @@
   "h": 640,
   "score": 0,
   "plate": 5,
-  "genus": "Ascandra"
+  "genus": "Ascandra",
+  "caption": [
+   "Sycodendron ampulla (Haeckel)  (Fig. 7)",
+   "Calcareous sponge \u00b7 a grape-like colony of a dozen stalked sycons"
+  ]
  },
  {
   "id": "o005-06",
@@ -672,7 +968,11 @@
   "h": 640,
   "score": 0,
   "plate": 5,
-  "genus": "Ascandra"
+  "genus": "Ascandra",
+  "caption": [
+   "Ascandra sertularia (Haeckel)  (Fig. 2)",
+   "Calcareous sponge \u00b7 a flat colony like a twice-feathered leaf"
+  ]
  },
  {
   "id": "o005-07",
@@ -681,7 +981,11 @@
   "h": 640,
   "score": 0,
   "plate": 5,
-  "genus": "Ascandra"
+  "genus": "Ascandra",
+  "caption": [
+   "Sycurus primitivus (Haeckel)  (Fig. 6)",
+   "Calcareous sponge \u00b7 a club-shaped sycon, a piece of the wall cut out"
+  ]
  },
  {
   "id": "o005-08",
@@ -690,7 +994,11 @@
   "h": 640,
   "score": 0,
   "plate": 5,
-  "genus": "Ascandra"
+  "genus": "Ascandra",
+  "caption": [
+   "Calcispongiae (calcareous sponges)",
+   "Plate 5 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o005-09",
@@ -699,7 +1007,11 @@
   "h": 640,
   "score": 0,
   "plate": 5,
-  "genus": "Ascandra"
+  "genus": "Ascandra",
+  "caption": [
+   "Sycandra compressa (Haeckel)  (Fig. 10)",
+   "Calcareous sponge \u00b7 one radial tube with its three-rayed spicules"
+  ]
  },
  {
   "id": "o005-10",
@@ -708,7 +1020,11 @@
   "h": 640,
   "score": 0,
   "plate": 5,
-  "genus": "Ascandra"
+  "genus": "Ascandra",
+  "caption": [
+   "Calcispongiae (calcareous sponges)",
+   "Plate 5 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o005-11",
@@ -717,7 +1033,11 @@
   "h": 640,
   "score": 0,
   "plate": 5,
-  "genus": "Ascandra"
+  "genus": "Ascandra",
+  "caption": [
+   "Sycarium elegans (Haeckel)  (Fig. 11)",
+   "Calcareous sponge \u00b7 cross-section of an eight-sided radial tube"
+  ]
  },
  {
   "id": "o005-12",
@@ -726,7 +1046,11 @@
   "h": 640,
   "score": 0,
   "plate": 5,
-  "genus": "Ascandra"
+  "genus": "Ascandra",
+  "caption": [
+   "Calcispongiae (calcareous sponges)",
+   "Plate 5 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o005-13",
@@ -735,7 +1059,11 @@
   "h": 640,
   "score": 0,
   "plate": 5,
-  "genus": "Ascandra"
+  "genus": "Ascandra",
+  "caption": [
+   "Calcispongiae (calcareous sponges)",
+   "Plate 5 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o006-01",
@@ -744,7 +1072,11 @@
   "h": 640,
   "score": 0,
   "plate": 6,
-  "genus": "Tubuletta"
+  "genus": "Tubuletta",
+  "caption": [
+   "Thamnocnidia coronata (L. Agassiz)  (Fig. 5)",
+   "Hydrozoan \u00b7 the polyp from above, gonads around the mouth"
+  ]
  },
  {
   "id": "o006-02",
@@ -753,7 +1085,11 @@
   "h": 640,
   "score": 0,
   "plate": 6,
-  "genus": "Tubuletta"
+  "genus": "Tubuletta",
+  "caption": [
+   "Sarsia tubulosa (Lesson)  (Fig. 3)",
+   "Hydrozoan \u00b7 jellyfish with a long stomach tube that bears the eggs"
+  ]
  },
  {
   "id": "o006-03",
@@ -762,7 +1098,11 @@
   "h": 640,
   "score": 0,
   "plate": 6,
-  "genus": "Tubuletta"
+  "genus": "Tubuletta",
+  "caption": [
+   "Codonium codonophorum (Haeckel)  (Fig. 1)",
+   "Hydrozoan \u00b7 bell jellyfish that buds small medusae on its tentacles"
+  ]
  },
  {
   "id": "o006-04",
@@ -771,7 +1111,11 @@
   "h": 640,
   "score": 0,
   "plate": 6,
-  "genus": "Tubuletta"
+  "genus": "Tubuletta",
+  "caption": [
+   "Tubulariae (tubularian hydroids)",
+   "Plate 6 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o006-05",
@@ -780,7 +1124,11 @@
   "h": 626,
   "score": 0,
   "plate": 6,
-  "genus": "Tubuletta"
+  "genus": "Tubuletta",
+  "caption": [
+   "Sarsia tubulosa (Lesson)  (Fig. 4)",
+   "Hydrozoan \u00b7 the same jellyfish from below, strongly contracted"
+  ]
  },
  {
   "id": "o006-06",
@@ -789,7 +1137,11 @@
   "h": 640,
   "score": 0,
   "plate": 6,
-  "genus": "Tubuletta"
+  "genus": "Tubuletta",
+  "caption": [
+   "Tubulariae (tubularian hydroids)",
+   "Plate 6 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o006-07",
@@ -798,7 +1150,11 @@
   "h": 561,
   "score": 0,
   "plate": 6,
-  "genus": "Tubuletta"
+  "genus": "Tubuletta",
+  "caption": [
+   "Thamnocnidia coronata (L. Agassiz)  (Fig. 6)",
+   "Hydrozoan \u00b7 young free-swimming larva of the polyp"
+  ]
  },
  {
   "id": "o006-08",
@@ -807,7 +1163,11 @@
   "h": 640,
   "score": 0,
   "plate": 6,
-  "genus": "Tubuletta"
+  "genus": "Tubuletta",
+  "caption": [
+   "Monocaulus pendulus (Allman); Corymorpha nutans (Sars)  (Fig. 8, 9)",
+   "Hydrozoan \u00b7 several figures"
+  ]
  },
  {
   "id": "o006-09",
@@ -816,7 +1176,11 @@
   "h": 640,
   "score": 0,
   "plate": 6,
-  "genus": "Tubuletta"
+  "genus": "Tubuletta",
+  "caption": [
+   "Tubulariae (tubularian hydroids)",
+   "Plate 6 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o006-10",
@@ -825,7 +1189,11 @@
   "h": 640,
   "score": 0,
   "plate": 6,
-  "genus": "Tubuletta"
+  "genus": "Tubuletta",
+  "caption": [
+   "Tubulariae (tubularian hydroids)",
+   "Plate 6 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o006-11",
@@ -834,7 +1202,11 @@
   "h": 640,
   "score": 0,
   "plate": 6,
-  "genus": "Tubuletta"
+  "genus": "Tubuletta",
+  "caption": [
+   "Tubulariae (tubularian hydroids)",
+   "Plate 6 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o006-12",
@@ -843,7 +1215,11 @@
   "h": 640,
   "score": 0,
   "plate": 6,
-  "genus": "Tubuletta"
+  "genus": "Tubuletta",
+  "caption": [
+   "Myriothela phrygia (Fabricius)  (Fig. 12)",
+   "Hydrozoan \u00b7 large polyp with a swan-neck stomach and gonophores"
+  ]
  },
  {
   "id": "o006-13",
@@ -852,7 +1228,11 @@
   "h": 640,
   "score": 0,
   "plate": 6,
-  "genus": "Tubuletta"
+  "genus": "Tubuletta",
+  "caption": [
+   "Syncoryne pulchella (Allman)  (Fig. 11)",
+   "Hydrozoan \u00b7 five club polyps on a creeping root, medusa buds"
+  ]
  },
  {
   "id": "o006-14",
@@ -861,7 +1241,11 @@
   "h": 640,
   "score": 0,
   "plate": 6,
-  "genus": "Tubuletta"
+  "genus": "Tubuletta",
+  "caption": [
+   "Tubuletta splendida (Haeckel)  (Fig. 10)",
+   "Hydrozoan \u00b7 polyp like a fruit bowl with red grape-like gonophores"
+  ]
  },
  {
   "id": "o007-01",
@@ -870,7 +1254,11 @@
   "h": 640,
   "score": 0,
   "plate": 7,
-  "genus": "Epibulia"
+  "genus": "Epibulia",
+  "caption": [
+   "Salacia polygastrica (Haeckel)  (Fig. 3)",
+   "Siphonophore \u00b7 a long stem with a float and groups of persons"
+  ]
  },
  {
   "id": "o007-02",
@@ -879,7 +1267,11 @@
   "h": 580,
   "score": 0,
   "plate": 7,
-  "genus": "Epibulia"
+  "genus": "Epibulia",
+  "caption": [
+   "Siphonophorae (siphonophores)",
+   "Plate 7 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o007-03",
@@ -888,7 +1280,11 @@
   "h": 585,
   "score": 0,
   "plate": 7,
-  "genus": "Epibulia"
+  "genus": "Epibulia",
+  "caption": [
+   "Siphonophorae (siphonophores)",
+   "Plate 7 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o007-04",
@@ -897,7 +1293,11 @@
   "h": 640,
   "score": 0,
   "plate": 7,
-  "genus": "Epibulia"
+  "genus": "Epibulia",
+  "caption": [
+   "Siphonophorae (siphonophores)",
+   "Plate 7 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o007-05",
@@ -906,7 +1306,11 @@
   "h": 640,
   "score": 0,
   "plate": 7,
-  "genus": "Epibulia"
+  "genus": "Epibulia",
+  "caption": [
+   "Siphonophorae (siphonophores)",
+   "Plate 7 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o007-06",
@@ -915,7 +1319,11 @@
   "h": 640,
   "score": 0,
   "plate": 7,
-  "genus": "Epibulia"
+  "genus": "Epibulia",
+  "caption": [
+   "Siphonophorae (siphonophores)",
+   "Plate 7 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o007-07",
@@ -924,7 +1332,11 @@
   "h": 640,
   "score": 0,
   "plate": 7,
-  "genus": "Epibulia"
+  "genus": "Epibulia",
+  "caption": [
+   "Siphonophorae (siphonophores)",
+   "Plate 7 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o007-08",
@@ -933,7 +1345,11 @@
   "h": 640,
   "score": 0,
   "plate": 7,
-  "genus": "Epibulia"
+  "genus": "Epibulia",
+  "caption": [
+   "Siphonophorae (siphonophores)",
+   "Plate 7 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o007-09",
@@ -942,7 +1358,11 @@
   "h": 640,
   "score": 0,
   "plate": 7,
-  "genus": "Epibulia"
+  "genus": "Epibulia",
+  "caption": [
+   "Salacia polygastrica (Haeckel)  (Fig. 6)",
+   "Siphonophore \u00b7 one group of persons: two siphons, gonads and feelers"
+  ]
  },
  {
   "id": "o007-10",
@@ -951,7 +1371,11 @@
   "h": 640,
   "score": 0,
   "plate": 7,
-  "genus": "Epibulia"
+  "genus": "Epibulia",
+  "caption": [
+   "Cystalia monogastrica (Haeckel)  (Fig. 2)",
+   "Siphonophore \u00b7 small colony with a single siphon, enlarged 8\u00d7"
+  ]
  },
  {
   "id": "o007-11",
@@ -960,7 +1384,11 @@
   "h": 640,
   "score": 0,
   "plate": 7,
-  "genus": "Epibulia"
+  "genus": "Epibulia",
+  "caption": [
+   "Siphonophorae (siphonophores)",
+   "Plate 7 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o009-01",
@@ -969,7 +1397,11 @@
   "h": 640,
   "score": 0,
   "plate": 9,
-  "genus": "Macandrina"
+  "genus": "Macandrina",
+  "caption": [
+   "Hexacoralla (stony corals)",
+   "Plate 9 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o009-02",
@@ -978,7 +1410,11 @@
   "h": 640,
   "score": 0,
   "plate": 9,
-  "genus": "Macandrina"
+  "genus": "Macandrina",
+  "caption": [
+   "Lophohelia prolifera (Pallas)  (Fig. 1)",
+   "Stony coral \u00b7 a tree-like coral colony from Norway"
+  ]
  },
  {
   "id": "o009-03",
@@ -987,7 +1423,11 @@
   "h": 640,
   "score": 0,
   "plate": 9,
-  "genus": "Macandrina"
+  "genus": "Macandrina",
+  "caption": [
+   "Cyathina cylindrica (Milne-Edwards)  (Fig. 3)",
+   "Stony coral \u00b7 a fossil single coral from the Cretaceous of Belgium"
+  ]
  },
  {
   "id": "o009-04",
@@ -996,7 +1436,11 @@
   "h": 640,
   "score": 0,
   "plate": 9,
-  "genus": "Macandrina"
+  "genus": "Macandrina",
+  "caption": [
+   "Hexacoralla (stony corals)",
+   "Plate 9 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o009-05",
@@ -1005,7 +1449,11 @@
   "h": 640,
   "score": 0,
   "plate": 9,
-  "genus": "Macandrina"
+  "genus": "Macandrina",
+  "caption": [
+   "Rhizotrochus fragilis (Pourtal\u00e8s)  (Fig. 5)",
+   "Stony coral \u00b7 a lily-shaped deep-sea coral from Florida"
+  ]
  },
  {
   "id": "o009-06",
@@ -1014,7 +1462,11 @@
   "h": 640,
   "score": 0,
   "plate": 9,
-  "genus": "Macandrina"
+  "genus": "Macandrina",
+  "caption": [
+   "Hexacoralla (stony corals)",
+   "Plate 9 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o009-07",
@@ -1023,7 +1475,11 @@
   "h": 640,
   "score": 0,
   "plate": 9,
-  "genus": "Macandrina"
+  "genus": "Macandrina",
+  "caption": [
+   "Hexacoralla (stony corals)",
+   "Plate 9 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o009-08",
@@ -1032,7 +1488,11 @@
   "h": 640,
   "score": 0,
   "plate": 9,
-  "genus": "Macandrina"
+  "genus": "Macandrina",
+  "caption": [
+   "Maeandrina filograna (Lamarck)  (Fig. 8)",
+   "Stony coral \u00b7 a brain coral: cups merged into winding valleys"
+  ]
  },
  {
   "id": "o009-09",
@@ -1041,7 +1501,11 @@
   "h": 640,
   "score": 0,
   "plate": 9,
-  "genus": "Macandrina"
+  "genus": "Macandrina",
+  "caption": [
+   "Hexacoralla (stony corals)",
+   "Plate 9 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o009-10",
@@ -1050,7 +1514,11 @@
   "h": 640,
   "score": 0,
   "plate": 9,
-  "genus": "Macandrina"
+  "genus": "Macandrina",
+  "caption": [
+   "Hexacoralla (stony corals)",
+   "Plate 9 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o009-11",
@@ -1059,7 +1527,11 @@
   "h": 640,
   "score": 0,
   "plate": 9,
-  "genus": "Macandrina"
+  "genus": "Macandrina",
+  "caption": [
+   "Hexacoralla (stony corals)",
+   "Plate 9 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o009-12",
@@ -1068,7 +1540,11 @@
   "h": 640,
   "score": 0,
   "plate": 9,
-  "genus": "Macandrina"
+  "genus": "Macandrina",
+  "caption": [
+   "Thamnastraea arachnoides (Milne-Edwards)  (Fig. 12)",
+   "Stony coral \u00b7 one six-rayed polyp cup with its neighbours"
+  ]
  },
  {
   "id": "o009-13",
@@ -1077,7 +1553,11 @@
   "h": 640,
   "score": 0,
   "plate": 9,
-  "genus": "Macandrina"
+  "genus": "Macandrina",
+  "caption": [
+   "Hexacoralla (stony corals)",
+   "Plate 9 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o009-14",
@@ -1086,7 +1566,11 @@
   "h": 640,
   "score": 0,
   "plate": 9,
-  "genus": "Macandrina"
+  "genus": "Macandrina",
+  "caption": [
+   "Flabellum alabastrum (Moseley)  (Fig. 11)",
+   "Stony coral \u00b7 a deep-sea cup coral with a long mouth slit"
+  ]
  },
  {
   "id": "o009-15",
@@ -1095,7 +1579,11 @@
   "h": 640,
   "score": 0,
   "plate": 9,
-  "genus": "Macandrina"
+  "genus": "Macandrina",
+  "caption": [
+   "Hexacoralla (stony corals)",
+   "Plate 9 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o009-16",
@@ -1104,7 +1592,11 @@
   "h": 640,
   "score": 0,
   "plate": 9,
-  "genus": "Macandrina"
+  "genus": "Macandrina",
+  "caption": [
+   "Hexacoralla (stony corals)",
+   "Plate 9 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o009-17",
@@ -1113,7 +1605,11 @@
   "h": 640,
   "score": 0,
   "plate": 9,
-  "genus": "Macandrina"
+  "genus": "Macandrina",
+  "caption": [
+   "Hexacoralla (stony corals)",
+   "Plate 9 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o012-01",
@@ -1122,7 +1618,11 @@
   "h": 640,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Thalamophora, Miliolida (porcelain foraminifera)",
+   "Plate 12 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o012-02",
@@ -1131,7 +1631,11 @@
   "h": 640,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Cornuspira planorbis (Max Schultze)  (Fig. 4)",
+   "Foraminiferan \u00b7 one flat tube rolled in a spiral, 3\u20134 mm"
+  ]
  },
  {
   "id": "o012-03",
@@ -1140,7 +1644,11 @@
   "h": 640,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Miliola parkeri (Brady)  (Fig. 1)",
+   "Foraminiferan \u00b7 porcelain shell of 3\u20135 chambers with cross ridges, 1 mm"
+  ]
  },
  {
   "id": "o012-04",
@@ -1149,7 +1657,11 @@
   "h": 640,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Thalamophora, Miliolida (porcelain foraminifera)",
+   "Plate 12 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o012-05",
@@ -1158,7 +1670,11 @@
   "h": 640,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Miliola reticulata (Lamarck)  (Fig. 2)",
+   "Foraminiferan \u00b7 shell of 3\u20135 chambers with a fine net on the surface"
+  ]
  },
  {
   "id": "o012-06",
@@ -1167,7 +1683,11 @@
   "h": 640,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Spiroloculina nitida (d'Orbigny)  (Fig. 6)",
+   "Foraminiferan \u00b7 flat shell of nine chambers in a flat spiral"
+  ]
  },
  {
   "id": "o012-07",
@@ -1176,7 +1696,11 @@
   "h": 540,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Thalamophora, Miliolida (porcelain foraminifera)",
+   "Plate 12 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o012-08",
@@ -1185,7 +1709,11 @@
   "h": 640,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Miliola striolata (Reuss)  (Fig. 3)",
+   "Foraminiferan \u00b7 shell of 3\u20135 chambers with fine parallel ribs"
+  ]
  },
  {
   "id": "o012-09",
@@ -1194,7 +1722,11 @@
   "h": 640,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Peneroplis planata (Montfort)  (Fig. 8)",
+   "Foraminiferan \u00b7 fan-shaped ribbed shell with branched threads of plasma"
+  ]
  },
  {
   "id": "o012-10",
@@ -1203,7 +1735,11 @@
   "h": 640,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Alveolina melo (d'Orbigny)  (Fig. 7)",
+   "Foraminiferan \u00b7 melon-shaped shell in cross-section, 1 mm"
+  ]
  },
  {
   "id": "o012-11",
@@ -1212,7 +1748,11 @@
   "h": 640,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Hauerina circinata (Brady)  (Fig. 9)",
+   "Foraminiferan \u00b7 flat ribbed disc of chambers in a spiral, 1 mm"
+  ]
  },
  {
   "id": "o012-12",
@@ -1221,7 +1761,11 @@
   "h": 640,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Vertebralina insignis (Brady)  (Fig. 12)",
+   "Foraminiferan \u00b7 pitted shell, young chambers enclose the old ones"
+  ]
  },
  {
   "id": "o012-13",
@@ -1230,7 +1774,11 @@
   "h": 640,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Vertebralina catena (Haeckel)  (Fig. 13)",
+   "Foraminiferan \u00b7 a spiral start, then a chain of chambers, 2 mm"
+  ]
  },
  {
   "id": "o012-14",
@@ -1239,7 +1787,11 @@
   "h": 640,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Hauerina ornatissima (Karrer)  (Fig. 10)",
+   "Foraminiferan \u00b7 lens-shaped shell with cross ridges and fine ribs"
+  ]
  },
  {
   "id": "o012-15",
@@ -1248,7 +1800,11 @@
   "h": 640,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Orbitolites laciniata (Brady)  (Fig. 17)",
+   "Foraminiferan \u00b7 a thick disc with a wavy edge, 25\u201330 mm, rings of chambers"
+  ]
  },
  {
   "id": "o012-16",
@@ -1257,7 +1813,11 @@
   "h": 640,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Vertebralina furcata (Haeckel)  (Fig. 14)",
+   "Foraminiferan \u00b7 a chain of chambers that forks in two rows"
+  ]
  },
  {
   "id": "o012-17",
@@ -1266,7 +1826,11 @@
   "h": 640,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Thalamophora, Miliolida (porcelain foraminifera)",
+   "Plate 12 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o012-18",
@@ -1275,7 +1839,11 @@
   "h": 640,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Thalamophora, Miliolida (porcelain foraminifera)",
+   "Plate 12 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o012-19",
@@ -1284,7 +1852,11 @@
   "h": 640,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Thalamophora, Miliolida (porcelain foraminifera)",
+   "Plate 12 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o012-20",
@@ -1293,7 +1865,11 @@
   "h": 640,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Thalamophora, Miliolida (porcelain foraminifera)",
+   "Plate 12 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o012-21",
@@ -1302,7 +1878,11 @@
   "h": 610,
   "score": 0,
   "plate": 12,
-  "genus": "Miliola"
+  "genus": "Miliola",
+  "caption": [
+   "Thalamophora, Miliolida (porcelain foraminifera)",
+   "Plate 12 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o014-01",
@@ -1311,7 +1891,11 @@
   "h": 640,
   "score": 0,
   "plate": 14,
-  "genus": "Peridinium"
+  "genus": "Peridinium",
+  "caption": [
+   "Ornithocercus magnificus (Stein)  (Fig. 2)",
+   "Dinoflagellate \u00b7 shell like a knight's helmet with a five-pointed wing"
+  ]
  },
  {
   "id": "o014-02",
@@ -1320,7 +1904,11 @@
   "h": 640,
   "score": 0,
   "plate": 14,
-  "genus": "Peridinium"
+  "genus": "Peridinium",
+  "caption": [
+   "Ceratium tripos (Nitzsch)  (Fig. 1)",
+   "Dinoflagellate \u00b7 panelled shell with two long curved horns and one straight"
+  ]
  },
  {
   "id": "o014-03",
@@ -1329,7 +1917,11 @@
   "h": 640,
   "score": 0,
   "plate": 14,
-  "genus": "Peridinium"
+  "genus": "Peridinium",
+  "caption": [
+   "Ceratocorys horrida (Stein)  (Fig. 3)",
+   "Dinoflagellate \u00b7 shell like a hat with six feathers on top"
+  ]
  },
  {
   "id": "o014-04",
@@ -1338,7 +1930,11 @@
   "h": 640,
   "score": 0,
   "plate": 14,
-  "genus": "Peridinium"
+  "genus": "Peridinium",
+  "caption": [
+   "Peridinea (dinoflagellates)",
+   "Plate 14 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o014-05",
@@ -1347,7 +1943,11 @@
   "h": 640,
   "score": 0,
   "plate": 14,
-  "genus": "Peridinium"
+  "genus": "Peridinium",
+  "caption": [
+   "Ceratium cornutum (Clapar\u00e8de)  (Fig. 7)",
+   "Dinoflagellate \u00b7 panelled shell from the left, a brow horn and two foot horns"
+  ]
  },
  {
   "id": "o014-06",
@@ -1356,7 +1956,11 @@
   "h": 640,
   "score": 0,
   "plate": 14,
-  "genus": "Peridinium"
+  "genus": "Peridinium",
+  "caption": [
+   "Ceratium macroceros (Schrank)  (Fig. 8)",
+   "Dinoflagellate \u00b7 panelled shell from the right, long horns"
+  ]
  },
  {
   "id": "o014-07",
@@ -1365,7 +1969,11 @@
   "h": 640,
   "score": 0,
   "plate": 14,
-  "genus": "Peridinium"
+  "genus": "Peridinium",
+  "caption": [
+   "Dinophysis sphaerica (Stein)  (Fig. 6)",
+   "Dinoflagellate \u00b7 round shell with two collars and a net-veined wing"
+  ]
  },
  {
   "id": "o014-08",
@@ -1374,7 +1982,11 @@
   "h": 640,
   "score": 0,
   "plate": 14,
-  "genus": "Peridinium"
+  "genus": "Peridinium",
+  "caption": [
+   "Peridinea (dinoflagellates)",
+   "Plate 14 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o014-09",
@@ -1383,7 +1995,11 @@
   "h": 640,
   "score": 0,
   "plate": 14,
-  "genus": "Peridinium"
+  "genus": "Peridinium",
+  "caption": [
+   "Dinophysis homunculus (Stein)  (Fig. 5)",
+   "Dinoflagellate \u00b7 shell like a chamberlain in a tailcoat, no head"
+  ]
  },
  {
   "id": "o014-10",
@@ -1392,7 +2008,11 @@
   "h": 640,
   "score": 0,
   "plate": 14,
-  "genus": "Peridinium"
+  "genus": "Peridinium",
+  "caption": [
+   "Peridinium divergens (Ehrenberg)  (Fig. 10)",
+   "Dinoflagellate \u00b7 shell like a low kettle on two legs, a knob on the lid"
+  ]
  },
  {
   "id": "o014-11",
@@ -1401,7 +2021,11 @@
   "h": 640,
   "score": 0,
   "plate": 14,
-  "genus": "Peridinium"
+  "genus": "Peridinium",
+  "caption": [
+   "Histioneis remora (Stein)  (Fig. 11)",
+   "Dinoflagellate \u00b7 shell with a tall head funnel and a long foot wing"
+  ]
  },
  {
   "id": "o014-12",
@@ -1410,7 +2034,11 @@
   "h": 640,
   "score": 0,
   "plate": 14,
-  "genus": "Peridinium"
+  "genus": "Peridinium",
+  "caption": [
+   "Pyrgidium pyriforme (Haeckel)  (Fig. 9)",
+   "Dinoflagellate \u00b7 egg-shaped granular shell like a fruit on a short stalk"
+  ]
  },
  {
   "id": "o015-01",
@@ -1419,7 +2047,11 @@
   "h": 640,
   "score": 0,
   "plate": 15,
-  "genus": "Zonaria"
+  "genus": "Zonaria",
+  "caption": [
+   "Fucoideae (brown seaweeds)",
+   "Plate 15 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o015-02",
@@ -1428,7 +2060,11 @@
   "h": 640,
   "score": 0,
   "plate": 15,
-  "genus": "Zonaria"
+  "genus": "Zonaria",
+  "caption": [
+   "Cutleria multifida (Grey)  (Fig. 2)",
+   "Brown seaweed \u00b7 a fan of forked, wavy, partly twisted blades"
+  ]
  },
  {
   "id": "o015-03",
@@ -1437,7 +2073,11 @@
   "h": 640,
   "score": 0,
   "plate": 15,
-  "genus": "Zonaria"
+  "genus": "Zonaria",
+  "caption": [
+   "Fucoideae (brown seaweeds)",
+   "Plate 15 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o015-04",
@@ -1446,7 +2086,11 @@
   "h": 640,
   "score": 0,
   "plate": 15,
-  "genus": "Zonaria"
+  "genus": "Zonaria",
+  "caption": [
+   "Cystosira erica (Naccari)  (Fig. 3)",
+   "Brown seaweed \u00b7 thread-like branches densely set with thorns"
+  ]
  },
  {
   "id": "o015-05",
@@ -1455,7 +2099,11 @@
   "h": 640,
   "score": 0,
   "plate": 15,
-  "genus": "Zonaria"
+  "genus": "Zonaria",
+  "caption": [
+   "Fucoideae (brown seaweeds)",
+   "Plate 15 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o015-06",
@@ -1464,7 +2112,11 @@
   "h": 640,
   "score": 0,
   "plate": 15,
-  "genus": "Zonaria"
+  "genus": "Zonaria",
+  "caption": [
+   "Fucoideae (brown seaweeds)",
+   "Plate 15 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o015-07",
@@ -1473,7 +2125,11 @@
   "h": 640,
   "score": 0,
   "plate": 15,
-  "genus": "Zonaria"
+  "genus": "Zonaria",
+  "caption": [
+   "Fucoideae (brown seaweeds)",
+   "Plate 15 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o015-08",
@@ -1482,7 +2138,11 @@
   "h": 640,
   "score": 0,
   "plate": 15,
-  "genus": "Zonaria"
+  "genus": "Zonaria",
+  "caption": [
+   "Nereocystis luetkeana (Mertens)  (Fig. 1)",
+   "Brown seaweed \u00b7 a thin stem over 100 m with a float and long blades"
+  ]
  },
  {
   "id": "o015-09",
@@ -1491,7 +2151,11 @@
   "h": 640,
   "score": 0,
   "plate": 15,
-  "genus": "Zonaria"
+  "genus": "Zonaria",
+  "caption": [
+   "Fucoideae (brown seaweeds)",
+   "Plate 15 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o015-10",
@@ -1500,7 +2164,11 @@
   "h": 640,
   "score": 0,
   "plate": 15,
-  "genus": "Zonaria"
+  "genus": "Zonaria",
+  "caption": [
+   "Thalassophyllum clathrus (Postels)  (Fig. 4)",
+   "Brown seaweed \u00b7 broad blades rolled like cones and perforated like a grid"
+  ]
  },
  {
   "id": "o015-11",
@@ -1509,7 +2177,11 @@
   "h": 640,
   "score": 0,
   "plate": 15,
-  "genus": "Zonaria"
+  "genus": "Zonaria",
+  "caption": [
+   "Turbinaria gracilis (Sonder)  (Fig. 7)",
+   "Brown seaweed \u00b7 a bushy thallus with star-toothed shields on air-filled stalks"
+  ]
  },
  {
   "id": "o015-12",
@@ -1518,7 +2190,11 @@
   "h": 640,
   "score": 0,
   "plate": 15,
-  "genus": "Zonaria"
+  "genus": "Zonaria",
+  "caption": [
+   "Fucoideae (brown seaweeds)",
+   "Plate 15 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o015-13",
@@ -1527,7 +2203,11 @@
   "h": 533,
   "score": 0,
   "plate": 15,
-  "genus": "Zonaria"
+  "genus": "Zonaria",
+  "caption": [
+   "Zonaria pavonia (Agardh)  (Fig. 6)",
+   "Brown seaweed \u00b7 a fan-shaped thallus with dark concentric bands"
+  ]
  },
  {
   "id": "o015-14",
@@ -1536,7 +2216,11 @@
   "h": 640,
   "score": 0,
   "plate": 15,
-  "genus": "Zonaria"
+  "genus": "Zonaria",
+  "caption": [
+   "Fucoideae (brown seaweeds)",
+   "Plate 15 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o016-01",
@@ -1545,7 +2229,11 @@
   "h": 640,
   "score": 0,
   "plate": 16,
-  "genus": "Pegantha"
+  "genus": "Pegantha",
+  "caption": [
+   "Aeginura myosura (Haeckel)  (Fig. 3)",
+   "Jellyfish \u00b7 view from below: cross-shaped mouth, eight coiled tentacles"
+  ]
  },
  {
   "id": "o016-02",
@@ -1554,7 +2242,11 @@
   "h": 640,
   "score": 0,
   "plate": 16,
-  "genus": "Pegantha"
+  "genus": "Pegantha",
+  "caption": [
+   "Cunarcha aeginoides (Haeckel)  (Fig. 7)",
+   "Jellyfish \u00b7 one sense club (statocyst), strongly enlarged"
+  ]
  },
  {
   "id": "o016-03",
@@ -1563,7 +2255,11 @@
   "h": 640,
   "score": 0,
   "plate": 16,
-  "genus": "Pegantha"
+  "genus": "Pegantha",
+  "caption": [
+   "Solmaris godeffroyi (Haeckel)  (Fig. 4)",
+   "Jellyfish \u00b7 view from below: a ring of 24 gonads, 36 sense clubs"
+  ]
  },
  {
   "id": "o016-04",
@@ -1572,7 +2268,11 @@
   "h": 640,
   "score": 0,
   "plate": 16,
-  "genus": "Pegantha"
+  "genus": "Pegantha",
+  "caption": [
+   "Pegantha pantheon (Haeckel)  (Fig. 1)",
+   "Jellyfish \u00b7 side view: a diadem with 16 tentacles bent upward"
+  ]
  },
  {
   "id": "o016-05",
@@ -1581,7 +2281,11 @@
   "h": 640,
   "score": 0,
   "plate": 16,
-  "genus": "Pegantha"
+  "genus": "Pegantha",
+  "caption": [
+   "Cunarcha aeginoides (Haeckel)  (Fig. 5)",
+   "Jellyfish \u00b7 side view while it swims, a long stomach tube"
+  ]
  },
  {
   "id": "o016-06",
@@ -1590,7 +2294,11 @@
   "h": 640,
   "score": 0,
   "plate": 16,
-  "genus": "Pegantha"
+  "genus": "Pegantha",
+  "caption": [
+   "Cunantha primigenia (Haeckel)  (Fig. 8)",
+   "Jellyfish \u00b7 side view, four egg-shaped lobes, one sense club each"
+  ]
  },
  {
   "id": "o016-07",
@@ -1599,7 +2307,11 @@
   "h": 581,
   "score": 0,
   "plate": 16,
-  "genus": "Pegantha"
+  "genus": "Pegantha",
+  "caption": [
+   "Narcomedusae (narcomedusae jellyfish)",
+   "Plate 16 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o016-08",
@@ -1608,7 +2320,11 @@
   "h": 640,
   "score": 0,
   "plate": 16,
-  "genus": "Pegantha"
+  "genus": "Pegantha",
+  "caption": [
+   "Cunarcha aeginoides (Haeckel)  (Fig. 6)",
+   "Jellyfish \u00b7 the same jellyfish from above"
+  ]
  },
  {
   "id": "o016-09",
@@ -1617,7 +2333,11 @@
   "h": 469,
   "score": 0,
   "plate": 16,
-  "genus": "Pegantha"
+  "genus": "Pegantha",
+  "caption": [
+   "Narcomedusae (narcomedusae jellyfish)",
+   "Plate 16 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o016-10",
@@ -1626,7 +2346,11 @@
   "h": 640,
   "score": 0,
   "plate": 16,
-  "genus": "Pegantha"
+  "genus": "Pegantha",
+  "caption": [
+   "Cunoctantha discoidalis (Haeckel)  (Fig. 9)",
+   "Jellyfish \u00b7 view from above: a blue eight-rayed stomach rosette"
+  ]
  },
  {
   "id": "o016-11",
@@ -1635,7 +2359,11 @@
   "h": 640,
   "score": 0,
   "plate": 16,
-  "genus": "Pegantha"
+  "genus": "Pegantha",
+  "caption": [
+   "Pegantha pantheon (Haeckel)  (Fig. 2)",
+   "Jellyfish \u00b7 one lobe of the umbrella, enlarged"
+  ]
  },
  {
   "id": "o018-01",
@@ -1644,7 +2372,11 @@
   "h": 640,
   "score": 0,
   "plate": 18,
-  "genus": "Linantha"
+  "genus": "Linantha",
+  "caption": [
+   "Palephyra primigenia (Haeckel)  (Fig. 3)",
+   "Jellyfish \u00b7 swimming, with the mouth tube stretched out"
+  ]
  },
  {
   "id": "o018-02",
@@ -1653,7 +2385,11 @@
   "h": 640,
   "score": 0,
   "plate": 18,
-  "genus": "Linantha"
+  "genus": "Linantha",
+  "caption": [
+   "Strobila monodisca (Haeckel)  (Fig. 7)",
+   "Jellyfish \u00b7 young stage: a polyp (scyphostoma) budding a medusa (ephyra)"
+  ]
  },
  {
   "id": "o018-03",
@@ -1662,7 +2398,11 @@
   "h": 640,
   "score": 0,
   "plate": 18,
-  "genus": "Linantha"
+  "genus": "Linantha",
+  "caption": [
+   "Zonephyra zonaria (Haeckel)  (Fig. 6)",
+   "Jellyfish \u00b7 swimming, 16 lobes, eight tentacles, a square mouth"
+  ]
  },
  {
   "id": "o018-04",
@@ -1671,7 +2411,11 @@
   "h": 640,
   "score": 0,
   "plate": 18,
-  "genus": "Linantha"
+  "genus": "Linantha",
+  "caption": [
+   "Linantha lunulata (Haeckel)  (Fig. 1)",
+   "Jellyfish \u00b7 view from below, tentacles spread, four frilled mouth lobes"
+  ]
  },
  {
   "id": "o018-05",
@@ -1680,7 +2424,11 @@
   "h": 557,
   "score": 0,
   "plate": 18,
-  "genus": "Linantha"
+  "genus": "Linantha",
+  "caption": [
+   "Discomedusae (disc jellyfish)",
+   "Plate 18 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o018-06",
@@ -1689,7 +2437,11 @@
   "h": 640,
   "score": 0,
   "plate": 18,
-  "genus": "Linantha"
+  "genus": "Linantha",
+  "caption": [
+   "Palephyra primigenia (Haeckel)  (Fig. 4)",
+   "Jellyfish \u00b7 slowly sinking, mouth lobes turned back"
+  ]
  },
  {
   "id": "o018-07",
@@ -1698,7 +2450,11 @@
   "h": 640,
   "score": 0,
   "plate": 18,
-  "genus": "Linantha"
+  "genus": "Linantha",
+  "caption": [
+   "Linantha lunulata (Haeckel)  (Fig. 2)",
+   "Jellyfish \u00b7 the same jellyfish from the side, hanging mouth tube"
+  ]
  },
  {
   "id": "o018-08",
@@ -1707,7 +2463,11 @@
   "h": 640,
   "score": 0,
   "plate": 18,
-  "genus": "Linantha"
+  "genus": "Linantha",
+  "caption": [
+   "Palephyra primigenia (Haeckel)  (Fig. 5)",
+   "Jellyfish \u00b7 resting on the bottom on its four mouth lobes"
+  ]
  },
  {
   "id": "o018-09",
@@ -1716,7 +2476,11 @@
   "h": 640,
   "score": 0,
   "plate": 18,
-  "genus": "Linantha"
+  "genus": "Linantha",
+  "caption": [
+   "Nauphanta challengeri (Haeckel)  (Fig. 8)",
+   "Jellyfish \u00b7 view from above, a deep ring furrow, 16 fields"
+  ]
  },
  {
   "id": "o018-10",
@@ -1725,7 +2489,11 @@
   "h": 640,
   "score": 0,
   "plate": 18,
-  "genus": "Linantha"
+  "genus": "Linantha",
+  "caption": [
+   "Atolla wyvillei (Haeckel)  (Fig. 9)",
+   "Jellyfish \u00b7 view from below, eight round gonads, thin tentacles"
+  ]
  },
  {
   "id": "o019-01",
@@ -1734,7 +2502,11 @@
   "h": 640,
   "score": 0,
   "plate": 19,
-  "genus": "Pennatula"
+  "genus": "Pennatula",
+  "caption": [
+   "Renilla reniformis (Pallas)  (Fig. 5)",
+   "Sea pen \u00b7 the first polyp, grown from the egg"
+  ]
  },
  {
   "id": "o019-02",
@@ -1743,7 +2515,11 @@
   "h": 640,
   "score": 0,
   "plate": 19,
-  "genus": "Pennatula"
+  "genus": "Pennatula",
+  "caption": [
+   "Stylatula finmarchica (Sars)  (Fig. 2)",
+   "Sea pen \u00b7 a very long feathered rod-like colony"
+  ]
  },
  {
   "id": "o019-03",
@@ -1752,7 +2528,11 @@
   "h": 640,
   "score": 0,
   "plate": 19,
-  "genus": "Pennatula"
+  "genus": "Pennatula",
+  "caption": [
+   "Renilla reniformis (Pallas)  (Fig. 6)",
+   "Sea pen \u00b7 a young colony budding round the first polyp"
+  ]
  },
  {
   "id": "o019-04",
@@ -1761,7 +2541,11 @@
   "h": 640,
   "score": 0,
   "plate": 19,
-  "genus": "Pennatula"
+  "genus": "Pennatula",
+  "caption": [
+   "Umbellula encrinus (Linn\u00e9)  (Fig. 1)",
+   "Sea pen \u00b7 an umbrella of polyps with feathered tentacles on a long stalk"
+  ]
  },
  {
   "id": "o019-05",
@@ -1770,7 +2554,11 @@
   "h": 640,
   "score": 0,
   "plate": 19,
-  "genus": "Pennatula"
+  "genus": "Pennatula",
+  "caption": [
+   "Pennatulida (sea pens)",
+   "Plate 19 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o019-06",
@@ -1779,7 +2567,11 @@
   "h": 565,
   "score": 0,
   "plate": 19,
-  "genus": "Pennatula"
+  "genus": "Pennatula",
+  "caption": [
+   "Stylatula kinbergii (K\u00f6lliker)  (Fig. 8)",
+   "Sea pen \u00b7 a piece of the feather of a rod coral"
+  ]
  },
  {
   "id": "o019-07",
@@ -1788,7 +2580,11 @@
   "h": 640,
   "score": 0,
   "plate": 19,
-  "genus": "Pennatula"
+  "genus": "Pennatula",
+  "caption": [
+   "Pennatulida (sea pens)",
+   "Plate 19 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o019-08",
@@ -1797,7 +2593,11 @@
   "h": 640,
   "score": 0,
   "plate": 19,
-  "genus": "Pennatula"
+  "genus": "Pennatula",
+  "caption": [
+   "Umbellula encrinus (Linn\u00e9)  (Fig. 1a)",
+   "Sea pen \u00b7 the whole colony, strongly reduced"
+  ]
  },
  {
   "id": "o019-09",
@@ -1806,7 +2606,11 @@
   "h": 640,
   "score": 0,
   "plate": 19,
-  "genus": "Pennatula"
+  "genus": "Pennatula",
+  "caption": [
+   "Pennatula spinosa (Ellis)  (Fig. 12)",
+   "Sea pen \u00b7 a whole sea pen, polyps in rows on spiny side branches"
+  ]
  },
  {
   "id": "o019-10",
@@ -1815,7 +2619,11 @@
   "h": 577,
   "score": 0,
   "plate": 19,
-  "genus": "Pennatula"
+  "genus": "Pennatula",
+  "caption": [
+   "Virgularia glacialis (Sars)  (Fig. 9)",
+   "Sea pen \u00b7 a piece of the feather of a rod coral"
+  ]
  },
  {
   "id": "o019-11",
@@ -1824,7 +2632,11 @@
   "h": 640,
   "score": 0,
   "plate": 19,
-  "genus": "Pennatula"
+  "genus": "Pennatula",
+  "caption": [
+   "Virgularia rumphii (K\u00f6lliker)  (Fig. 10)",
+   "Sea pen \u00b7 a piece of the feather of a rod coral"
+  ]
  },
  {
   "id": "o019-12",
@@ -1833,7 +2645,11 @@
   "h": 640,
   "score": 0,
   "plate": 19,
-  "genus": "Pennatula"
+  "genus": "Pennatula",
+  "caption": [
+   "Virgularia mirabilis (Lamarck)  (Fig. 11)",
+   "Sea pen \u00b7 a piece of the feather of a rod coral"
+  ]
  },
  {
   "id": "o019-13",
@@ -1842,7 +2658,11 @@
   "h": 640,
   "score": 0,
   "plate": 19,
-  "genus": "Pennatula"
+  "genus": "Pennatula",
+  "caption": [
+   "Renilla reniformis (Pallas)  (Fig. 4)",
+   "Sea pen \u00b7 a kidney-shaped colony with two kinds of polyps"
+  ]
  },
  {
   "id": "o019-14",
@@ -1851,7 +2671,11 @@
   "h": 640,
   "score": 0,
   "plate": 19,
-  "genus": "Pennatula"
+  "genus": "Pennatula",
+  "caption": [
+   "Pennatulida (sea pens)",
+   "Plate 19 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o019-15",
@@ -1860,7 +2684,11 @@
   "h": 640,
   "score": 0,
   "plate": 19,
-  "genus": "Pennatula"
+  "genus": "Pennatula",
+  "caption": [
+   "Virgularia leuckarti (Richiardi)  (Fig. 3)",
+   "Sea pen \u00b7 one side branch with six polyps"
+  ]
  },
  {
   "id": "o021-01",
@@ -1869,7 +2697,11 @@
   "h": 640,
   "score": 0,
   "plate": 21,
-  "genus": "Xiphacantha"
+  "genus": "Xiphacantha",
+  "caption": [
+   "Stauracantha quadrifurca (Haeckel)  (Fig. 3)",
+   "Radiolarian \u00b7 20 spines, each with a cross of forked processes"
+  ]
  },
  {
   "id": "o021-02",
@@ -1878,7 +2710,11 @@
   "h": 640,
   "score": 0,
   "plate": 21,
-  "genus": "Xiphacantha"
+  "genus": "Xiphacantha",
+  "caption": [
+   "Xiphacantha spinulosa (Haeckel)  (Fig. 2)",
+   "Radiolarian \u00b7 20 spines, each with four crosses of thorny processes"
+  ]
  },
  {
   "id": "o021-03",
@@ -1887,7 +2723,11 @@
   "h": 640,
   "score": 0,
   "plate": 21,
-  "genus": "Xiphacantha"
+  "genus": "Xiphacantha",
+  "caption": [
+   "Xiphacantha ciliata (Haeckel)  (Fig. 1)",
+   "Radiolarian \u00b7 seen from a pole: a yellow central capsule, latticed crosses"
+  ]
  },
  {
   "id": "o021-04",
@@ -1896,7 +2736,11 @@
   "h": 640,
   "score": 0,
   "plate": 21,
-  "genus": "Xiphacantha"
+  "genus": "Xiphacantha",
+  "caption": [
+   "Acantholonche favosa (Haeckel)  (Fig. 7)",
+   "Radiolarian \u00b7 two huge cone-shaped spines with pitted surfaces"
+  ]
  },
  {
   "id": "o021-05",
@@ -1905,7 +2749,11 @@
   "h": 640,
   "score": 0,
   "plate": 21,
-  "genus": "Xiphacantha"
+  "genus": "Xiphacantha",
+  "caption": [
+   "Acantholonche peripolaris (Haeckel)  (Fig. 6)",
+   "Radiolarian \u00b7 two huge spines with four wings, curved horn spines"
+  ]
  },
  {
   "id": "o021-06",
@@ -1914,7 +2762,11 @@
   "h": 640,
   "score": 0,
   "plate": 21,
-  "genus": "Xiphacantha"
+  "genus": "Xiphacantha",
+  "caption": [
+   "Lithoptera dodecaptera (Haeckel)  (Fig. 5)",
+   "Radiolarian \u00b7 four large spines with lattice wings like windmill sails"
+  ]
  },
  {
   "id": "o021-07",
@@ -1923,7 +2775,11 @@
   "h": 640,
   "score": 0,
   "plate": 21,
-  "genus": "Xiphacantha"
+  "genus": "Xiphacantha",
+  "caption": [
+   "Pristacantha polyodon (Haeckel)  (Fig. 4)",
+   "Radiolarian \u00b7 eight radial spines with toothed blades at the base"
+  ]
  },
  {
   "id": "o022-01",
@@ -1932,7 +2788,11 @@
   "h": 622,
   "score": 0,
   "plate": 22,
-  "genus": "Elaphospyris"
+  "genus": "Elaphospyris",
+  "caption": [
+   "Anthospyris mammillata (Haeckel)  (Fig. 4)",
+   "Radiolarian \u00b7 three horns on top, a ring of leaf-shaped feet"
+  ]
  },
  {
   "id": "o022-02",
@@ -1941,7 +2801,11 @@
   "h": 640,
   "score": 0,
   "plate": 22,
-  "genus": "Elaphospyris"
+  "genus": "Elaphospyris",
+  "caption": [
+   "Sepalospyris pagoda (Haeckel)  (Fig. 6)",
+   "Radiolarian \u00b7 a helmet and horn on top, a ring of leaf-shaped feet"
+  ]
  },
  {
   "id": "o022-03",
@@ -1950,7 +2814,11 @@
   "h": 640,
   "score": 0,
   "plate": 22,
-  "genus": "Elaphospyris"
+  "genus": "Elaphospyris",
+  "caption": [
+   "Clathrospyris pyramidalis (Haeckel)  (Fig. 2)",
+   "Radiolarian \u00b7 lattice shell with one apical horn, five feet"
+  ]
  },
  {
   "id": "o022-04",
@@ -1959,7 +2827,11 @@
   "h": 640,
   "score": 0,
   "plate": 22,
-  "genus": "Elaphospyris"
+  "genus": "Elaphospyris",
+  "caption": [
+   "Triceraspyris gazella (Haeckel)  (Fig. 1)",
+   "Radiolarian \u00b7 lattice shell with three horns on top, three feet below"
+  ]
  },
  {
   "id": "o022-05",
@@ -1968,7 +2840,11 @@
   "h": 640,
   "score": 0,
   "plate": 22,
-  "genus": "Elaphospyris"
+  "genus": "Elaphospyris",
+  "caption": [
+   "Spyroidea (radiolarians with twin-chambered shells)",
+   "Plate 22 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o022-06",
@@ -1977,7 +2853,11 @@
   "h": 640,
   "score": 0,
   "plate": 22,
-  "genus": "Elaphospyris"
+  "genus": "Elaphospyris",
+  "caption": [
+   "Tholospyris cupola (Haeckel)  (Fig. 8)",
+   "Radiolarian \u00b7 one apical horn, three antler-like feet"
+  ]
  },
  {
   "id": "o022-07",
@@ -1986,7 +2866,11 @@
   "h": 640,
   "score": 0,
   "plate": 22,
-  "genus": "Elaphospyris"
+  "genus": "Elaphospyris",
+  "caption": [
+   "Dendrospyris polyrrhiza (Haeckel)  (Fig. 5)",
+   "Radiolarian \u00b7 one apical horn, two curved feet"
+  ]
  },
  {
   "id": "o022-08",
@@ -1995,7 +2879,11 @@
   "h": 640,
   "score": 0,
   "plate": 22,
-  "genus": "Elaphospyris"
+  "genus": "Elaphospyris",
+  "caption": [
+   "Elaphospyris cervicornis (Haeckel)  (Fig. 7)",
+   "Radiolarian \u00b7 three horns, two pairs of feet like antlers"
+  ]
  },
  {
   "id": "o022-09",
@@ -2004,7 +2892,11 @@
   "h": 640,
   "score": 0,
   "plate": 22,
-  "genus": "Elaphospyris"
+  "genus": "Elaphospyris",
+  "caption": [
+   "Spyroidea (radiolarians with twin-chambered shells)",
+   "Plate 22 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o022-10",
@@ -2013,7 +2905,11 @@
   "h": 640,
   "score": 0,
   "plate": 22,
-  "genus": "Elaphospyris"
+  "genus": "Elaphospyris",
+  "caption": [
+   "Dictyospyris stalactites (Haeckel)  (Fig. 9)",
+   "Radiolarian \u00b7 no horns or feet, covered with small knobs"
+  ]
  },
  {
   "id": "o022-11",
@@ -2022,7 +2918,11 @@
   "h": 640,
   "score": 0,
   "plate": 22,
-  "genus": "Elaphospyris"
+  "genus": "Elaphospyris",
+  "caption": [
+   "Dorcadospyris dinoceras (Haeckel)  (Fig. 11)",
+   "Radiolarian \u00b7 one apical horn, two huge curved spiny feet"
+  ]
  },
  {
   "id": "o022-12",
@@ -2031,7 +2931,11 @@
   "h": 627,
   "score": 0,
   "plate": 22,
-  "genus": "Elaphospyris"
+  "genus": "Elaphospyris",
+  "caption": [
+   "Spyroidea (radiolarians with twin-chambered shells)",
+   "Plate 22 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o022-13",
@@ -2040,7 +2944,11 @@
   "h": 640,
   "score": 0,
   "plate": 22,
-  "genus": "Elaphospyris"
+  "genus": "Elaphospyris",
+  "caption": [
+   "Spyroidea (radiolarians with twin-chambered shells)",
+   "Plate 22 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o022-14",
@@ -2049,7 +2957,11 @@
   "h": 640,
   "score": 0,
   "plate": 22,
-  "genus": "Elaphospyris"
+  "genus": "Elaphospyris",
+  "caption": [
+   "Spyroidea (radiolarians with twin-chambered shells)",
+   "Plate 22 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o022-15",
@@ -2058,7 +2970,11 @@
   "h": 640,
   "score": 0,
   "plate": 22,
-  "genus": "Elaphospyris"
+  "genus": "Elaphospyris",
+  "caption": [
+   "Ceratospyris strasburgeri (Haeckel)  (Fig. 13)",
+   "Radiolarian \u00b7 a spiny shell with many winged horns and feet"
+  ]
  },
  {
   "id": "o024-01",
@@ -2067,7 +2983,11 @@
   "h": 640,
   "score": 0,
   "plate": 24,
-  "genus": "Staurastrum"
+  "genus": "Staurastrum",
+  "caption": [
+   "Staurastrum furcatum (Br\u00e9bisson)  (Fig. 1)",
+   "Desmid \u00b7 a three-cornered cell with forked spines"
+  ]
  },
  {
   "id": "o024-02",
@@ -2076,7 +2996,11 @@
   "h": 640,
   "score": 0,
   "plate": 24,
-  "genus": "Staurastrum"
+  "genus": "Staurastrum",
+  "caption": [
+   "Spirotaenia condensata (Br\u00e9bisson)  (Fig. 9)",
+   "Desmid \u00b7 a cylinder cell with a spiral chlorophyll band"
+  ]
  },
  {
   "id": "o024-03",
@@ -2085,7 +3009,11 @@
   "h": 640,
   "score": 0,
   "plate": 24,
-  "genus": "Staurastrum"
+  "genus": "Staurastrum",
+  "caption": [
+   "Euastrum agalma (Haeckel)  (Fig. 12)",
+   "Desmid \u00b7 a long oval disc with eight pairs of split lobes"
+  ]
  },
  {
   "id": "o024-04",
@@ -2094,7 +3022,11 @@
   "h": 640,
   "score": 0,
   "plate": 24,
-  "genus": "Staurastrum"
+  "genus": "Staurastrum",
+  "caption": [
+   "Closterium costatum (Corda)  (Fig. 10)",
+   "Desmid \u00b7 a crescent-shaped cell with three chlorophyll bands"
+  ]
  },
  {
   "id": "o024-05",
@@ -2103,7 +3035,11 @@
   "h": 640,
   "score": 0,
   "plate": 24,
-  "genus": "Staurastrum"
+  "genus": "Staurastrum",
+  "caption": [
+   "Staurastrum vestitum (Br\u00e9bisson)  (Fig. 2)",
+   "Desmid \u00b7 two three-cornered cells laid together to mate"
+  ]
  },
  {
   "id": "o024-06",
@@ -2112,7 +3048,11 @@
   "h": 640,
   "score": 0,
   "plate": 24,
-  "genus": "Staurastrum"
+  "genus": "Staurastrum",
+  "caption": [
+   "Euastrum pecten (Ehrenberg)  (Fig. 11)",
+   "Desmid \u00b7 a comb-shaped cell with six pairs of blunt lobes"
+  ]
  },
  {
   "id": "o024-07",
@@ -2121,7 +3061,11 @@
   "h": 640,
   "score": 0,
   "plate": 24,
-  "genus": "Staurastrum"
+  "genus": "Staurastrum",
+  "caption": [
+   "Micrasterias denticulata (Br\u00e9bisson)  (Fig. 6)",
+   "Desmid \u00b7 a round lens-shaped cell that divides"
+  ]
  },
  {
   "id": "o024-08",
@@ -2130,7 +3074,11 @@
   "h": 640,
   "score": 0,
   "plate": 24,
-  "genus": "Staurastrum"
+  "genus": "Staurastrum",
+  "caption": [
+   "Micrasterias trigemina (Haeckel)  (Fig. 7)",
+   "Desmid \u00b7 a lens-shaped cell with three pairs of forked arms"
+  ]
  },
  {
   "id": "o024-09",
@@ -2139,7 +3087,11 @@
   "h": 640,
   "score": 0,
   "plate": 24,
-  "genus": "Staurastrum"
+  "genus": "Staurastrum",
+  "caption": [
+   "Staurastrum spinosum (Br\u00e9bisson)  (Fig. 5)",
+   "Desmid \u00b7 after mating: a spiny zygospore between the empty halves"
+  ]
  },
  {
   "id": "o024-10",
@@ -2148,7 +3100,11 @@
   "h": 640,
   "score": 0,
   "plate": 24,
-  "genus": "Staurastrum"
+  "genus": "Staurastrum",
+  "caption": [
+   "Micrasterias melitensis (Ehrenberg)  (Fig. 8)",
+   "Desmid \u00b7 a cell shaped like a Maltese cross"
+  ]
  },
  {
   "id": "o024-11",
@@ -2157,7 +3113,11 @@
   "h": 552,
   "score": 0,
   "plate": 24,
-  "genus": "Staurastrum"
+  "genus": "Staurastrum",
+  "caption": [
+   "Desmidiea (desmids)",
+   "Plate 24 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o024-12",
@@ -2166,7 +3126,11 @@
   "h": 640,
   "score": 0,
   "plate": 24,
-  "genus": "Staurastrum"
+  "genus": "Staurastrum",
+  "caption": [
+   "Staurastrum paradoxum (Meyen)  (Fig. 4a)",
+   "Desmid \u00b7 front view: two cells laid together to mate"
+  ]
  },
  {
   "id": "o024-13",
@@ -2175,7 +3139,11 @@
   "h": 640,
   "score": 0,
   "plate": 24,
-  "genus": "Staurastrum"
+  "genus": "Staurastrum",
+  "caption": [
+   "Staurastrum aculeatum (Ehrenberg)  (Fig. 3a)",
+   "Desmid \u00b7 front view: two cells laid together to mate"
+  ]
  },
  {
   "id": "o024-14",
@@ -2184,7 +3152,11 @@
   "h": 640,
   "score": 0,
   "plate": 24,
-  "genus": "Staurastrum"
+  "genus": "Staurastrum",
+  "caption": [
+   "Euastrum apiculatum (Ehrenberg)  (Fig. 13)",
+   "Desmid \u00b7 a wide oval disc with twelve pairs of split lobes"
+  ]
  },
  {
   "id": "o024-15",
@@ -2193,7 +3165,11 @@
   "h": 640,
   "score": 0,
   "plate": 24,
-  "genus": "Staurastrum"
+  "genus": "Staurastrum",
+  "caption": [
+   "Staurastrum aculeatum (Ehrenberg)  (Fig. 3b)",
+   "Desmid \u00b7 end view, the nucleus in the middle"
+  ]
  },
  {
   "id": "o024-16",
@@ -2202,7 +3178,11 @@
   "h": 640,
   "score": 0,
   "plate": 24,
-  "genus": "Staurastrum"
+  "genus": "Staurastrum",
+  "caption": [
+   "Staurastrum paradoxum (Meyen)  (Fig. 4b)",
+   "Desmid \u00b7 end view: the same pair, crossed"
+  ]
  },
  {
   "id": "o026-01",
@@ -2211,7 +3191,11 @@
   "h": 640,
   "score": 0,
   "plate": 26,
-  "genus": "Carmaris"
+  "genus": "Carmaris",
+  "caption": [
+   "Carmaris giltschi (Haeckel)  (Fig. 2)",
+   "Jellyfish \u00b7 swimming, seen from the side, with a long stomach stalk"
+  ]
  },
  {
   "id": "o026-02",
@@ -2220,7 +3204,11 @@
   "h": 640,
   "score": 0,
   "plate": 26,
-  "genus": "Carmaris"
+  "genus": "Carmaris",
+  "caption": [
+   "Carmarina hastata (Haeckel)  (Fig. 5)",
+   "Jellyfish \u00b7 a young larva with twelve short tentacles"
+  ]
  },
  {
   "id": "o026-03",
@@ -2229,7 +3217,11 @@
   "h": 640,
   "score": 0,
   "plate": 26,
-  "genus": "Carmaris"
+  "genus": "Carmaris",
+  "caption": [
+   "Carmarina hastata (Haeckel)  (Fig. 4)",
+   "Jellyfish \u00b7 an adult swimming, mouth open, six long tentacles"
+  ]
  },
  {
   "id": "o026-04",
@@ -2238,7 +3230,11 @@
   "h": 640,
   "score": 0,
   "plate": 26,
-  "genus": "Carmaris"
+  "genus": "Carmaris",
+  "caption": [
+   "Carmaris giltschi (Haeckel)  (Fig. 1)",
+   "Jellyfish \u00b7 from below: six red gonads in a rosette, natural size"
+  ]
  },
  {
   "id": "o026-05",
@@ -2247,7 +3243,11 @@
   "h": 640,
   "score": 0,
   "plate": 26,
-  "genus": "Carmaris"
+  "genus": "Carmaris",
+  "caption": [
+   "Trachomedusae, Geryonidae (trachyline jellyfish)",
+   "Plate 26 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o026-06",
@@ -2256,7 +3256,11 @@
   "h": 640,
   "score": 0,
   "plate": 26,
-  "genus": "Carmaris"
+  "genus": "Carmaris",
+  "caption": [
+   "Trachomedusae, Geryonidae (trachyline jellyfish)",
+   "Plate 26 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o026-07",
@@ -2265,7 +3269,11 @@
   "h": 640,
   "score": 0,
   "plate": 26,
-  "genus": "Carmaris"
+  "genus": "Carmaris",
+  "caption": [
+   "Trachomedusae, Geryonidae (trachyline jellyfish)",
+   "Plate 26 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o026-08",
@@ -2274,7 +3282,11 @@
   "h": 640,
   "score": 0,
   "plate": 26,
-  "genus": "Carmaris"
+  "genus": "Carmaris",
+  "caption": [
+   "Carmarina hastata (Haeckel)  (Fig. 6)",
+   "Jellyfish \u00b7 an older larva with 18 tentacles"
+  ]
  },
  {
   "id": "o026-09",
@@ -2283,7 +3295,11 @@
   "h": 640,
   "score": 0,
   "plate": 26,
-  "genus": "Carmaris"
+  "genus": "Carmaris",
+  "caption": [
+   "Geryones elephas (Haeckel)  (Fig. 7)",
+   "Jellyfish \u00b7 from the side, a long spiral stomach stalk"
+  ]
  },
  {
   "id": "o026-10",
@@ -2292,7 +3308,11 @@
   "h": 640,
   "score": 0,
   "plate": 26,
-  "genus": "Carmaris"
+  "genus": "Carmaris",
+  "caption": [
+   "Carmaris giltschi (Haeckel)  (Fig. 3)",
+   "Jellyfish \u00b7 the gonad rosette and the mouth from below"
+  ]
  },
  {
   "id": "o026-11",
@@ -2301,7 +3321,11 @@
   "h": 640,
   "score": 0,
   "plate": 26,
-  "genus": "Carmaris"
+  "genus": "Carmaris",
+  "caption": [
+   "Trachomedusae, Geryonidae (trachyline jellyfish)",
+   "Plate 26 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o027-01",
@@ -2310,7 +3334,11 @@
   "h": 640,
   "score": 0,
   "plate": 27,
-  "genus": "Hormiphora"
+  "genus": "Hormiphora",
+  "caption": [
+   "Ctenophorae (comb jellies)",
+   "Plate 27 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o027-02",
@@ -2319,7 +3347,11 @@
   "h": 640,
   "score": 0,
   "plate": 27,
-  "genus": "Hormiphora"
+  "genus": "Hormiphora",
+  "caption": [
+   "Haeckelia rubra (K\u00f6lliker)  (Fig. 1)",
+   "Comb jelly \u00b7 from above, two simple tentacles and eight comb rows"
+  ]
  },
  {
   "id": "o027-03",
@@ -2328,7 +3360,11 @@
   "h": 640,
   "score": 0,
   "plate": 27,
-  "genus": "Hormiphora"
+  "genus": "Hormiphora",
+  "caption": [
+   "Haeckelia rubra (K\u00f6lliker)  (Fig. 2)",
+   "Comb jelly \u00b7 from the broad side, emerald-green sheen"
+  ]
  },
  {
   "id": "o027-04",
@@ -2337,7 +3373,11 @@
   "h": 640,
   "score": 0,
   "plate": 27,
-  "genus": "Hormiphora"
+  "genus": "Hormiphora",
+  "caption": [
+   "Callianira bialata (Delle Chiaje)  (Fig. 4)",
+   "Comb jelly \u00b7 from the broad side, large tentacle pockets"
+  ]
  },
  {
   "id": "o027-05",
@@ -2346,7 +3386,11 @@
   "h": 640,
   "score": 0,
   "plate": 27,
-  "genus": "Hormiphora"
+  "genus": "Hormiphora",
+  "caption": [
+   "Hormiphora foliosa (Haeckel)  (Fig. 3)",
+   "Comb jelly \u00b7 tentacles with leaf-like side branches, enlarged 8\u00d7"
+  ]
  },
  {
   "id": "o027-06",
@@ -2355,7 +3399,11 @@
   "h": 640,
   "score": 0,
   "plate": 27,
-  "genus": "Hormiphora"
+  "genus": "Hormiphora",
+  "caption": [
+   "Ctenophorae (comb jellies)",
+   "Plate 27 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o027-07",
@@ -2364,7 +3412,11 @@
   "h": 640,
   "score": 0,
   "plate": 27,
-  "genus": "Hormiphora"
+  "genus": "Hormiphora",
+  "caption": [
+   "Ctenophorae (comb jellies)",
+   "Plate 27 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o027-08",
@@ -2373,7 +3425,11 @@
   "h": 640,
   "score": 0,
   "plate": 27,
-  "genus": "Hormiphora"
+  "genus": "Hormiphora",
+  "caption": [
+   "Ctenophorae (comb jellies)",
+   "Plate 27 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o027-09",
@@ -2382,7 +3438,11 @@
   "h": 640,
   "score": 0,
   "plate": 27,
-  "genus": "Hormiphora"
+  "genus": "Hormiphora",
+  "caption": [
+   "Ctenophorae (comb jellies)",
+   "Plate 27 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o027-10",
@@ -2391,7 +3451,11 @@
   "h": 640,
   "score": 0,
   "plate": 27,
-  "genus": "Hormiphora"
+  "genus": "Hormiphora",
+  "caption": [
+   "Tinerfe cyanea (Chun)  (Fig. 5)",
+   "Comb jelly \u00b7 a tiny steel-blue comb jelly, 4 mm, narrow side"
+  ]
  },
  {
   "id": "o027-11",
@@ -2400,7 +3464,11 @@
   "h": 640,
   "score": 0,
   "plate": 27,
-  "genus": "Hormiphora"
+  "genus": "Hormiphora",
+  "caption": [
+   "Ctenophorae (comb jellies)",
+   "Plate 27 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o027-12",
@@ -2409,7 +3477,11 @@
   "h": 640,
   "score": 0,
   "plate": 27,
-  "genus": "Hormiphora"
+  "genus": "Hormiphora",
+  "caption": [
+   "Ctenophorae (comb jellies)",
+   "Plate 27 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o027-13",
@@ -2418,7 +3490,11 @@
   "h": 640,
   "score": 0,
   "plate": 27,
-  "genus": "Hormiphora"
+  "genus": "Hormiphora",
+  "caption": [
+   "Ctenophorae (comb jellies)",
+   "Plate 27 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o027-14",
@@ -2427,7 +3503,11 @@
   "h": 640,
   "score": 0,
   "plate": 27,
-  "genus": "Hormiphora"
+  "genus": "Hormiphora",
+  "caption": [
+   "Ctenophorae (comb jellies)",
+   "Plate 27 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o027-15",
@@ -2436,7 +3516,11 @@
   "h": 640,
   "score": 0,
   "plate": 27,
-  "genus": "Hormiphora"
+  "genus": "Hormiphora",
+  "caption": [
+   "Ctenophorae (comb jellies)",
+   "Plate 27 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o027-16",
@@ -2445,7 +3529,11 @@
   "h": 640,
   "score": 0,
   "plate": 27,
-  "genus": "Hormiphora"
+  "genus": "Hormiphora",
+  "caption": [
+   "Lampetia pancerina (Chun)  (Fig. 6)",
+   "Comb jelly \u00b7 bell-shaped, hanging from its flat mouth"
+  ]
  },
  {
   "id": "o028-01",
@@ -2454,7 +3542,11 @@
   "h": 640,
   "score": 0,
   "plate": 28,
-  "genus": "Toreuma"
+  "genus": "Toreuma",
+  "caption": [
+   "Discomedusae, Rhizostomae (root-mouthed jellyfish)",
+   "Plate 28 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o028-02",
@@ -2463,7 +3555,11 @@
   "h": 640,
   "score": 0,
   "plate": 28,
-  "genus": "Toreuma"
+  "genus": "Toreuma",
+  "caption": [
+   "Discomedusae, Rhizostomae (root-mouthed jellyfish)",
+   "Plate 28 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o028-03",
@@ -2472,7 +3568,11 @@
   "h": 640,
   "score": 0,
   "plate": 28,
-  "genus": "Toreuma"
+  "genus": "Toreuma",
+  "caption": [
+   "Discomedusae, Rhizostomae (root-mouthed jellyfish)",
+   "Plate 28 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o028-04",
@@ -2481,7 +3581,11 @@
   "h": 640,
   "score": 0,
   "plate": 28,
-  "genus": "Toreuma"
+  "genus": "Toreuma",
+  "caption": [
+   "Discomedusae, Rhizostomae (root-mouthed jellyfish)",
+   "Plate 28 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o028-05",
@@ -2490,7 +3594,11 @@
   "h": 640,
   "score": 0,
   "plate": 28,
-  "genus": "Toreuma"
+  "genus": "Toreuma",
+  "caption": [
+   "Discomedusae, Rhizostomae (root-mouthed jellyfish)",
+   "Plate 28 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o030-01",
@@ -2499,7 +3607,11 @@
   "h": 640,
   "score": 0,
   "plate": 30,
-  "genus": "Clypeaster"
+  "genus": "Clypeaster",
+  "caption": [
+   "Encope emarginata (Leske)  (Fig. 3)",
+   "Sea urchin \u00b7 a flat notched shell from above, natural size"
+  ]
  },
  {
   "id": "o030-02",
@@ -2508,7 +3620,11 @@
   "h": 640,
   "score": 0,
   "plate": 30,
-  "genus": "Clypeaster"
+  "genus": "Clypeaster",
+  "caption": [
+   "Echinidea, Clypeastronia (sand dollars and sea biscuits)",
+   "Plate 30 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o030-03",
@@ -2517,7 +3633,11 @@
   "h": 640,
   "score": 0,
   "plate": 30,
-  "genus": "Clypeaster"
+  "genus": "Clypeaster",
+  "caption": [
+   "Echinidea, Clypeastronia (sand dollars and sea biscuits)",
+   "Plate 30 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o030-04",
@@ -2526,7 +3646,11 @@
   "h": 640,
   "score": 0,
   "plate": 30,
-  "genus": "Clypeaster"
+  "genus": "Clypeaster",
+  "caption": [
+   "Echinidea, Clypeastronia (sand dollars and sea biscuits)",
+   "Plate 30 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o030-05",
@@ -2535,7 +3659,11 @@
   "h": 640,
   "score": 0,
   "plate": 30,
-  "genus": "Clypeaster"
+  "genus": "Clypeaster",
+  "caption": [
+   "Echinidea, Clypeastronia (sand dollars and sea biscuits)",
+   "Plate 30 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o030-06",
@@ -2544,7 +3672,11 @@
   "h": 640,
   "score": 0,
   "plate": 30,
-  "genus": "Clypeaster"
+  "genus": "Clypeaster",
+  "caption": [
+   "Echinidea, Clypeastronia (sand dollars and sea biscuits)",
+   "Plate 30 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o030-07",
@@ -2553,7 +3685,11 @@
   "h": 640,
   "score": 0,
   "plate": 30,
-  "genus": "Clypeaster"
+  "genus": "Clypeaster",
+  "caption": [
+   "Clypeaster rosaceus (Lamarck)  (Fig. 1)",
+   "Sea urchin \u00b7 the shell from above, five petal-shaped ambulacra"
+  ]
  },
  {
   "id": "o030-08",
@@ -2562,7 +3698,11 @@
   "h": 640,
   "score": 0,
   "plate": 30,
-  "genus": "Clypeaster"
+  "genus": "Clypeaster",
+  "caption": [
+   "Echinidea, Clypeastronia (sand dollars and sea biscuits)",
+   "Plate 30 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o030-09",
@@ -2571,7 +3711,11 @@
   "h": 640,
   "score": 0,
   "plate": 30,
-  "genus": "Clypeaster"
+  "genus": "Clypeaster",
+  "caption": [
+   "Echinocyamus pusillus (M\u00fcller)  (Fig. 5)",
+   "Sea urchin \u00b7 a young larva (pluteus), 48 hours old"
+  ]
  },
  {
   "id": "o032-01",
@@ -2580,7 +3724,11 @@
   "h": 640,
   "score": 0,
   "plate": 32,
-  "genus": "Pedalion"
+  "genus": "Pedalion",
+  "caption": [
+   "Pedalion mirum (Hudson)  (Fig. 1)",
+   "Rotifer \u00b7 from the back, six bristly leg-like jumping limbs"
+  ]
  },
  {
   "id": "o032-02",
@@ -2589,7 +3737,11 @@
   "h": 640,
   "score": 0,
   "plate": 32,
-  "genus": "Pedalion"
+  "genus": "Pedalion",
+  "caption": [
+   "Lacinularia socialis (Ehrenberg)  (Fig. 2)",
+   "Rotifer \u00b7 a ball-shaped colony of rotifers on a plant stem"
+  ]
  },
  {
   "id": "o032-03",
@@ -2598,7 +3750,11 @@
   "h": 640,
   "score": 0,
   "plate": 32,
-  "genus": "Pedalion"
+  "genus": "Pedalion",
+  "caption": [
+   "Rotatoria (rotifers)",
+   "Plate 32 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o032-04",
@@ -2607,7 +3763,11 @@
   "h": 640,
   "score": 0,
   "plate": 32,
-  "genus": "Pedalion"
+  "genus": "Pedalion",
+  "caption": [
+   "Stephanoceros eichhornii (Ehrenberg)  (Fig. 5)",
+   "Rotifer \u00b7 a wheel organ of five slender curved arms"
+  ]
  },
  {
   "id": "o032-05",
@@ -2616,7 +3776,11 @@
   "h": 640,
   "score": 0,
   "plate": 32,
-  "genus": "Pedalion"
+  "genus": "Pedalion",
+  "caption": [
+   "Euchlanis dilatata (Leydig)  (Fig. 6)",
+   "Rotifer \u00b7 a lens-shaped body in a two-valved shell"
+  ]
  },
  {
   "id": "o032-06",
@@ -2625,7 +3789,11 @@
   "h": 640,
   "score": 0,
   "plate": 32,
-  "genus": "Pedalion"
+  "genus": "Pedalion",
+  "caption": [
+   "Pterodina patina (Ehrenberg)  (Fig. 4)",
+   "Rotifer \u00b7 a lens-shaped body in a flat round shell"
+  ]
  },
  {
   "id": "o032-07",
@@ -2634,7 +3802,11 @@
   "h": 640,
   "score": 0,
   "plate": 32,
-  "genus": "Pedalion"
+  "genus": "Pedalion",
+  "caption": [
+   "Noteus leydigii (Haeckel)  (Fig. 7)",
+   "Rotifer \u00b7 a flat body in a shell, a large lobed wheel organ"
+  ]
  },
  {
   "id": "o032-08",
@@ -2643,7 +3815,11 @@
   "h": 640,
   "score": 0,
   "plate": 32,
-  "genus": "Pedalion"
+  "genus": "Pedalion",
+  "caption": [
+   "Brachionus bakeri (Ehrenberg)  (Fig. 8)",
+   "Rotifer \u00b7 an armour with three pairs of front spines"
+  ]
  },
  {
   "id": "o033-01",
@@ -2652,7 +3828,11 @@
   "h": 640,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Lepralia spinifera (Johnston)  (Fig. 1)",
+   "Bryozoan \u00b7 seven neighbouring chambers of the colony"
+  ]
  },
  {
   "id": "o033-02",
@@ -2661,7 +3841,11 @@
   "h": 640,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Cribrilina punctata (Hassall)  (Fig. 2)",
+   "Bryozoan \u00b7 one single chamber, strongly enlarged"
+  ]
  },
  {
   "id": "o033-03",
@@ -2670,7 +3854,11 @@
   "h": 640,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Bryozoa, Cheilostomata (moss animals)",
+   "Plate 33 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o033-04",
@@ -2679,7 +3867,11 @@
   "h": 640,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Cribrilina radiata (Smitt)  (Fig. 4)",
+   "Bryozoan \u00b7 one single chamber, strongly enlarged"
+  ]
  },
  {
   "id": "o033-05",
@@ -2688,7 +3880,11 @@
   "h": 640,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Lepralia alata (Busk)  (Fig. 5)",
+   "Bryozoan \u00b7 six neighbouring chambers"
+  ]
  },
  {
   "id": "o033-06",
@@ -2697,7 +3893,11 @@
   "h": 640,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Cupularia stellata (Busk)  (Fig. 7)",
+   "Bryozoan \u00b7 a young disc-shaped colony of chambers in a star"
+  ]
  },
  {
   "id": "o033-07",
@@ -2706,7 +3906,11 @@
   "h": 640,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Bugula flabellata (Busk)  (Fig. 6)",
+   "Bryozoan \u00b7 six neighbouring chambers, with bird-head avicularia"
+  ]
  },
  {
   "id": "o033-08",
@@ -2715,7 +3919,11 @@
   "h": 640,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Farciminaria aculeata (Busk)  (Fig. 8)",
+   "Bryozoan \u00b7 a group of chambers"
+  ]
  },
  {
   "id": "o033-09",
@@ -2724,7 +3932,11 @@
   "h": 524,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Umbonula reticulata (Hincks)  (Fig. 9)",
+   "Bryozoan \u00b7 one single chamber"
+  ]
  },
  {
   "id": "o033-10",
@@ -2733,7 +3945,11 @@
   "h": 434,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Lepralia annulata (Johnston)  (Fig. 13)",
+   "Bryozoan \u00b7 one single chamber"
+  ]
  },
  {
   "id": "o033-11",
@@ -2742,7 +3958,11 @@
   "h": 640,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Cribrilina costata (Busk)  (Fig. 10)",
+   "Bryozoan \u00b7 one single chamber"
+  ]
  },
  {
   "id": "o033-12",
@@ -2751,7 +3971,11 @@
   "h": 640,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Smittia landsborovii (Hincks)  (Fig. 11)",
+   "Bryozoan \u00b7 one single chamber"
+  ]
  },
  {
   "id": "o033-13",
@@ -2760,7 +3984,11 @@
   "h": 640,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Smittia reticulata (Hincks)  (Fig. 12)",
+   "Bryozoan \u00b7 one single chamber"
+  ]
  },
  {
   "id": "o033-14",
@@ -2769,7 +3997,11 @@
   "h": 640,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Diachoris magellanica (Busk)  (Fig. 14)",
+   "Bryozoan \u00b7 six neighbouring chambers"
+  ]
  },
  {
   "id": "o033-15",
@@ -2778,7 +4010,11 @@
   "h": 640,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Diachoris crotali (Busk)  (Fig. 15)",
+   "Bryozoan \u00b7 eight neighbouring chambers"
+  ]
  },
  {
   "id": "o033-16",
@@ -2787,7 +4023,11 @@
   "h": 640,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Flustra gayi (Savigny)  (Fig. 16)",
+   "Bryozoan \u00b7 a whole leaf-like colony, enlarged 2\u00d7"
+  ]
  },
  {
   "id": "o033-17",
@@ -2796,7 +4036,11 @@
   "h": 640,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Flustra gayi (Savigny)  (Fig. 17)",
+   "Bryozoan \u00b7 thirteen chambers of the colony of Fig. 16"
+  ]
  },
  {
   "id": "o033-18",
@@ -2805,7 +4049,11 @@
   "h": 640,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Flustra aragoi (Savigny)  (Fig. 21)",
+   "Bryozoan \u00b7 a group of 17 chambers"
+  ]
  },
  {
   "id": "o033-19",
@@ -2814,7 +4062,11 @@
   "h": 640,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Schizoporella hyalina (Hincks)  (Fig. 18)",
+   "Bryozoan \u00b7 three neighbouring chambers"
+  ]
  },
  {
   "id": "o033-20",
@@ -2823,7 +4075,11 @@
   "h": 640,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Lepralia variolosa (Johnston)  (Fig. 19)",
+   "Bryozoan \u00b7 one single chamber"
+  ]
  },
  {
   "id": "o033-21",
@@ -2832,7 +4088,11 @@
   "h": 640,
   "score": 0,
   "plate": 33,
-  "genus": "Flustra"
+  "genus": "Flustra",
+  "caption": [
+   "Chorizopora brongniartii (Audouin)  (Fig. 20)",
+   "Bryozoan \u00b7 three neighbouring chambers"
+  ]
  },
  {
   "id": "o034-01",
@@ -2841,7 +4101,11 @@
   "h": 386,
   "score": 0,
   "plate": 34,
-  "genus": "Pediastrum"
+  "genus": "Pediastrum",
+  "caption": [
+   "Pediastrum tetras (Ehrenberg)  (Fig. 1)",
+   "Green alga \u00b7 a disc of four three-cornered cells in a cross"
+  ]
  },
  {
   "id": "o034-02",
@@ -2850,7 +4114,11 @@
   "h": 482,
   "score": 0,
   "plate": 34,
-  "genus": "Pediastrum"
+  "genus": "Pediastrum",
+  "caption": [
+   "Pediastrum rotula (K\u00fctzing)  (Fig. 2)",
+   "Green alga \u00b7 a disc of eight two-lobed cells"
+  ]
  },
  {
   "id": "o034-03",
@@ -2859,7 +4127,11 @@
   "h": 640,
   "score": 0,
   "plate": 34,
-  "genus": "Pediastrum"
+  "genus": "Pediastrum",
+  "caption": [
+   "Pediastrum granulatum (K\u00fctzing)  (Fig. 3)",
+   "Green alga \u00b7 a disc of eight cells with rough club-shaped lobes"
+  ]
  },
  {
   "id": "o034-04",
@@ -2868,7 +4140,11 @@
   "h": 444,
   "score": 0,
   "plate": 34,
-  "genus": "Pediastrum"
+  "genus": "Pediastrum",
+  "caption": [
+   "Pediastrum octonum (Haeckel)  (Fig. 4)",
+   "Green alga \u00b7 eight flask-shaped cells in a regular star"
+  ]
  },
  {
   "id": "o034-05",
@@ -2877,7 +4153,11 @@
   "h": 375,
   "score": 0,
   "plate": 34,
-  "genus": "Pediastrum"
+  "genus": "Pediastrum",
+  "caption": [
+   "Pediastrum cruciatum (Haeckel)  (Fig. 5)",
+   "Green alga \u00b7 four two-lobed cells in a cross, fine points"
+  ]
  },
  {
   "id": "o034-06",
@@ -2886,7 +4166,11 @@
   "h": 640,
   "score": 0,
   "plate": 34,
-  "genus": "Pediastrum"
+  "genus": "Pediastrum",
+  "caption": [
+   "Pediastrum selenaea (K\u00fctzing)  (Fig. 6)",
+   "Green alga \u00b7 a disc of 16 cells in rings of 1, 5 and 10"
+  ]
  },
  {
   "id": "o034-07",
@@ -2895,7 +4179,11 @@
   "h": 640,
   "score": 0,
   "plate": 34,
-  "genus": "Pediastrum"
+  "genus": "Pediastrum",
+  "caption": [
+   "Pediastrum pertusum (K\u00fctzing)  (Fig. 7)",
+   "Green alga \u00b7 16 cells with gaps between, toothed lobes"
+  ]
  },
  {
   "id": "o034-08",
@@ -2904,7 +4192,11 @@
   "h": 640,
   "score": 0,
   "plate": 34,
-  "genus": "Pediastrum"
+  "genus": "Pediastrum",
+  "caption": [
+   "Pediastrum elegans (Haeckel)  (Fig. 8)",
+   "Green alga \u00b7 32 cells; daughter discs leave the edge cells"
+  ]
  },
  {
   "id": "o034-09",
@@ -2913,7 +4205,11 @@
   "h": 640,
   "score": 0,
   "plate": 34,
-  "genus": "Pediastrum"
+  "genus": "Pediastrum",
+  "caption": [
+   "Pediastrum lunatum (Haeckel)  (Fig. 9)",
+   "Green alga \u00b7 eight cells, crescent-shaped edge cells"
+  ]
  },
  {
   "id": "o034-10",
@@ -2922,7 +4218,11 @@
   "h": 640,
   "score": 0,
   "plate": 34,
-  "genus": "Pediastrum"
+  "genus": "Pediastrum",
+  "caption": [
+   "Pediastrum furcatum (Haeckel)  (Fig. 10)",
+   "Green alga \u00b7 eight cells, forked edge cells"
+  ]
  },
  {
   "id": "o034-11",
@@ -2931,7 +4231,11 @@
   "h": 640,
   "score": 0,
   "plate": 34,
-  "genus": "Pediastrum"
+  "genus": "Pediastrum",
+  "caption": [
+   "Pediastrum braunii (Haeckel)  (Fig. 11)",
+   "Green alga \u00b7 an oval disc of eight notched cells"
+  ]
  },
  {
   "id": "o034-12",
@@ -2940,7 +4244,11 @@
   "h": 640,
   "score": 0,
   "plate": 34,
-  "genus": "Pediastrum"
+  "genus": "Pediastrum",
+  "caption": [
+   "Pediastrum ellipticum (Ehrenberg)  (Fig. 12)",
+   "Green alga \u00b7 an oval disc of 16 cells"
+  ]
  },
  {
   "id": "o034-13",
@@ -2949,7 +4257,11 @@
   "h": 640,
   "score": 0,
   "plate": 34,
-  "genus": "Pediastrum"
+  "genus": "Pediastrum",
+  "caption": [
+   "Pediastrum trochiscus (Haeckel)  (Fig. 14)",
+   "Green alga \u00b7 a disc like a gear wheel, 32 cells"
+  ]
  },
  {
   "id": "o034-14",
@@ -2958,7 +4270,11 @@
   "h": 640,
   "score": 0,
   "plate": 34,
-  "genus": "Pediastrum"
+  "genus": "Pediastrum",
+  "caption": [
+   "Pediastrum solare (Haeckel)  (Fig. 15)",
+   "Green alga \u00b7 a disc of 64 cells in four rings"
+  ]
  },
  {
   "id": "o034-15",
@@ -2967,7 +4283,11 @@
   "h": 640,
   "score": 0,
   "plate": 34,
-  "genus": "Pediastrum"
+  "genus": "Pediastrum",
+  "caption": [
+   "Pediastrum darwinii (Haeckel)  (Fig. 13)",
+   "Green alga \u00b7 a pear-shaped two-sided disc of eight cells"
+  ]
  },
  {
   "id": "o036-01",
@@ -2976,7 +4296,11 @@
   "h": 640,
   "score": 0,
   "plate": 36,
-  "genus": "Aequorea"
+  "genus": "Aequorea",
+  "caption": [
+   "Aequorea discus (Haeckel)  (Fig. 1)",
+   "Jellyfish \u00b7 from below, 32 radial canals with gonads, natural size"
+  ]
  },
  {
   "id": "o036-02",
@@ -2985,7 +4309,11 @@
   "h": 640,
   "score": 0,
   "plate": 36,
-  "genus": "Aequorea"
+  "genus": "Aequorea",
+  "caption": [
+   "Zygocanna diploconus (Haeckel)  (Fig. 2)",
+   "Jellyfish \u00b7 from the side, a crystal-like disc with 16 tentacles"
+  ]
  },
  {
   "id": "o036-03",
@@ -2994,7 +4322,11 @@
   "h": 640,
   "score": 0,
   "plate": 36,
-  "genus": "Aequorea"
+  "genus": "Aequorea",
+  "caption": [
+   "Zygocannula diploconus (Haeckel)  (Fig. 5)",
+   "Jellyfish \u00b7 a high glass-bell umbrella with many long tentacles"
+  ]
  },
  {
   "id": "o036-04",
@@ -3003,7 +4335,11 @@
   "h": 640,
   "score": 0,
   "plate": 36,
-  "genus": "Aequorea"
+  "genus": "Aequorea",
+  "caption": [
+   "Polycanna germanica (Haeckel); Orchistoma elegans (Haeckel)  (Fig. 4, 6)",
+   "Jellyfish \u00b7 several figures"
+  ]
  },
  {
   "id": "o036-05",
@@ -3012,7 +4348,11 @@
   "h": 640,
   "score": 0,
   "plate": 36,
-  "genus": "Aequorea"
+  "genus": "Aequorea",
+  "caption": [
+   "Zygocanna diploconus (Haeckel)  (Fig. 3)",
+   "Jellyfish \u00b7 from below, a round mouth with 16 frilled lobes"
+  ]
  },
  {
   "id": "o037-01",
@@ -3021,7 +4361,11 @@
   "h": 640,
   "score": 0,
   "plate": 37,
-  "genus": "Discolabe"
+  "genus": "Discolabe",
+  "caption": [
+   "Siphonophorae, Physonectae (siphonophores)",
+   "Plate 37 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o037-02",
@@ -3030,7 +4374,11 @@
   "h": 640,
   "score": 0,
   "plate": 37,
-  "genus": "Discolabe"
+  "genus": "Discolabe",
+  "caption": [
+   "Discolabe quadrigata (Haeckel)  (Fig. 2)",
+   "Siphonophore \u00b7 the swimming column from above, float and four rows of bells"
+  ]
  },
  {
   "id": "o037-03",
@@ -3039,7 +4387,11 @@
   "h": 640,
   "score": 0,
   "plate": 37,
-  "genus": "Discolabe"
+  "genus": "Discolabe",
+  "caption": [
+   "Siphonophorae, Physonectae (siphonophores)",
+   "Plate 37 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o037-04",
@@ -3048,7 +4400,11 @@
   "h": 640,
   "score": 0,
   "plate": 37,
-  "genus": "Discolabe"
+  "genus": "Discolabe",
+  "caption": [
+   "Discolabe quadrigata (Haeckel)  (Fig. 4)",
+   "Siphonophore \u00b7 the stem from below, with the sexual clusters"
+  ]
  },
  {
   "id": "o037-05",
@@ -3057,7 +4413,11 @@
   "h": 640,
   "score": 0,
   "plate": 37,
-  "genus": "Discolabe"
+  "genus": "Discolabe",
+  "caption": [
+   "Siphonophorae, Physonectae (siphonophores)",
+   "Plate 37 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o037-06",
@@ -3066,7 +4426,11 @@
   "h": 640,
   "score": 0,
   "plate": 37,
-  "genus": "Discolabe"
+  "genus": "Discolabe",
+  "caption": [
+   "Siphonophorae, Physonectae (siphonophores)",
+   "Plate 37 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o040-01",
@@ -3075,7 +4439,11 @@
   "h": 640,
   "score": 0,
   "plate": 40,
-  "genus": "Asterias"
+  "genus": "Asterias",
+  "caption": [
+   "(sea star larva)  (Fig. 6)",
+   "Sea star \u00b7 an older larva from below, with the sucker arms"
+  ]
  },
  {
   "id": "o040-02",
@@ -3084,7 +4452,11 @@
   "h": 640,
   "score": 0,
   "plate": 40,
-  "genus": "Asterias"
+  "genus": "Asterias",
+  "caption": [
+   "(sea star larva)  (Fig. 5)",
+   "Sea star \u00b7 an older larva from the back, the young star appears"
+  ]
  },
  {
   "id": "o040-03",
@@ -3093,7 +4465,11 @@
   "h": 640,
   "score": 0,
   "plate": 40,
-  "genus": "Asterias"
+  "genus": "Asterias",
+  "caption": [
+   "(sea star larva)  (Fig. 3)",
+   "Sea star \u00b7 an older larva (bipinnaria) with five pairs of arms"
+  ]
  },
  {
   "id": "o040-04",
@@ -3102,7 +4478,11 @@
   "h": 640,
   "score": 0,
   "plate": 40,
-  "genus": "Asterias"
+  "genus": "Asterias",
+  "caption": [
+   "Asteridea (sea stars)",
+   "Plate 40 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o040-05",
@@ -3111,7 +4491,11 @@
   "h": 640,
   "score": 0,
   "plate": 40,
-  "genus": "Asterias"
+  "genus": "Asterias",
+  "caption": [
+   "Asterias rubens (Linn\u00e9)  (Fig. 1)",
+   "Sea star \u00b7 the common red sea star from above, still young"
+  ]
  },
  {
   "id": "o040-06",
@@ -3120,7 +4504,11 @@
   "h": 640,
   "score": 0,
   "plate": 40,
-  "genus": "Asterias"
+  "genus": "Asterias",
+  "caption": [
+   "(sea star larva)  (Fig. 7)",
+   "Sea star \u00b7 the young sea star (pentapalmar stage) from below"
+  ]
  },
  {
   "id": "o040-07",
@@ -3129,7 +4517,11 @@
   "h": 640,
   "score": 0,
   "plate": 40,
-  "genus": "Asterias"
+  "genus": "Asterias",
+  "caption": [
+   "(sea star larva)  (Fig. 8)",
+   "Sea star \u00b7 the young sea star (pentapalmar stage) from above"
+  ]
  },
  {
   "id": "o040-08",
@@ -3138,7 +4530,11 @@
   "h": 640,
   "score": 0,
   "plate": 40,
-  "genus": "Asterias"
+  "genus": "Asterias",
+  "caption": [
+   "Hymenaster echinulatus (Percy Sladen)  (Fig. 11)",
+   "Sea star \u00b7 the whole animal: back with a brood pouch, and belly"
+  ]
  },
  {
   "id": "o040-09",
@@ -3147,7 +4543,11 @@
   "h": 392,
   "score": 0,
   "plate": 40,
-  "genus": "Asterias"
+  "genus": "Asterias",
+  "caption": [
+   "Hymenaster echinulatus (Percy Sladen)  (Fig. 9)",
+   "Sea star \u00b7 the mouth field, from 12,000 feet deep"
+  ]
  },
  {
   "id": "o040-10",
@@ -3156,7 +4556,11 @@
   "h": 640,
   "score": 0,
   "plate": 40,
-  "genus": "Asterias"
+  "genus": "Asterias",
+  "caption": [
+   "Pteraster stellifer (Percy Sladen)  (Fig. 12)",
+   "Sea star \u00b7 the whole animal: back covered with little stars, and belly"
+  ]
  },
  {
   "id": "o040-11",
@@ -3165,7 +4569,11 @@
   "h": 368,
   "score": 0,
   "plate": 40,
-  "genus": "Asterias"
+  "genus": "Asterias",
+  "caption": [
+   "Pteraster stellifer (Percy Sladen)  (Fig. 10)",
+   "Sea star \u00b7 the mouth field, from 1,200 feet deep"
+  ]
  },
  {
   "id": "o040-12",
@@ -3174,7 +4582,11 @@
   "h": 640,
   "score": 0,
   "plate": 40,
-  "genus": "Asterias"
+  "genus": "Asterias",
+  "caption": [
+   "(sea star larva)  (Fig. 2)",
+   "Sea star \u00b7 the young two-sided larva (scaphularia)"
+  ]
  },
  {
   "id": "o041-01",
@@ -3183,7 +4595,11 @@
   "h": 640,
   "score": 0,
   "plate": 41,
-  "genus": "Dorataspis"
+  "genus": "Dorataspis",
+  "caption": [
+   "Lychnaspis polyancistra (Haeckel)  (Fig. 4)",
+   "Radiolarian \u00b7 one of the 20 main spines, four round pores"
+  ]
  },
  {
   "id": "o041-02",
@@ -3192,7 +4608,11 @@
   "h": 640,
   "score": 0,
   "plate": 41,
-  "genus": "Dorataspis"
+  "genus": "Dorataspis",
+  "caption": [
+   "Dorataspis typica (Haeckel)  (Fig. 1)",
+   "Radiolarian \u00b7 a round lattice shell seen from the pole"
+  ]
  },
  {
   "id": "o041-03",
@@ -3201,7 +4621,11 @@
   "h": 640,
   "score": 0,
   "plate": 41,
-  "genus": "Dorataspis"
+  "genus": "Dorataspis",
+  "caption": [
+   "Diporaspis nephropora (Haeckel)  (Fig. 2)",
+   "Radiolarian \u00b7 a round shell with kidney-shaped pores, forked spines"
+  ]
  },
  {
   "id": "o041-04",
@@ -3210,7 +4634,11 @@
   "h": 640,
   "score": 0,
   "plate": 41,
-  "genus": "Dorataspis"
+  "genus": "Dorataspis",
+  "caption": [
+   "Acanthophracta (armoured acantharian radiolarians)",
+   "Plate 41 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o041-05",
@@ -3219,7 +4647,11 @@
   "h": 640,
   "score": 0,
   "plate": 41,
-  "genus": "Dorataspis"
+  "genus": "Dorataspis",
+  "caption": [
+   "Diploconus hexaphyllus (Haeckel)  (Fig. 7)",
+   "Radiolarian \u00b7 two large spines joined by six wings to a cone collar"
+  ]
  },
  {
   "id": "o041-06",
@@ -3228,7 +4660,11 @@
   "h": 640,
   "score": 0,
   "plate": 41,
-  "genus": "Dorataspis"
+  "genus": "Dorataspis",
+  "caption": [
+   "Diplocolpus costatatus (Haeckel)  (Fig. 6)",
+   "Radiolarian \u00b7 two huge opposite spines in toothed bell collars"
+  ]
  },
  {
   "id": "o041-07",
@@ -3237,7 +4673,11 @@
   "h": 640,
   "score": 0,
   "plate": 41,
-  "genus": "Dorataspis"
+  "genus": "Dorataspis",
+  "caption": [
+   "Lychnaspis miranda (Haeckel)  (Fig. 3)",
+   "Radiolarian \u00b7 a round shell with zigzag side spines, Corsica 1899"
+  ]
  },
  {
   "id": "o041-08",
@@ -3246,7 +4686,11 @@
   "h": 640,
   "score": 0,
   "plate": 41,
-  "genus": "Dorataspis"
+  "genus": "Dorataspis",
+  "caption": [
+   "Hexacolpus nivalis (Haeckel)  (Fig. 10)",
+   "Radiolarian \u00b7 a lens-shaped shell, six spines in ribbed sheaths"
+  ]
  },
  {
   "id": "o041-09",
@@ -3255,7 +4699,11 @@
   "h": 640,
   "score": 0,
   "plate": 41,
-  "genus": "Dorataspis"
+  "genus": "Dorataspis",
+  "caption": [
+   "Hexaconus serratus (Haeckel)  (Fig. 9)",
+   "Radiolarian \u00b7 a lens-shaped shell, six spines in toothed sheaths"
+  ]
  },
  {
   "id": "o041-10",
@@ -3264,7 +4712,11 @@
   "h": 640,
   "score": 0,
   "plate": 41,
-  "genus": "Dorataspis"
+  "genus": "Dorataspis",
+  "caption": [
+   "Icosaspis elegans (Haeckel)  (Fig. 8)",
+   "Radiolarian \u00b7 one single plate of the 20-plate lattice"
+  ]
  },
  {
   "id": "o042-01",
@@ -3273,7 +4725,11 @@
   "h": 640,
   "score": 0,
   "plate": 42,
-  "genus": "Ostracion"
+  "genus": "Ostracion",
+  "caption": [
+   "Ostracion auritus (Shaw)  (Fig. 9)",
+   "Boxfish \u00b7 the eared boxfish from the right, many horns"
+  ]
  },
  {
   "id": "o042-02",
@@ -3282,7 +4738,11 @@
   "h": 640,
   "score": 0,
   "plate": 42,
-  "genus": "Ostracion"
+  "genus": "Ostracion",
+  "caption": [
+   "Ostracion cornutus (Linn\u00e9)  (Fig. 1)",
+   "Boxfish \u00b7 the horned boxfish from above, natural size"
+  ]
  },
  {
   "id": "o042-03",
@@ -3291,7 +4751,11 @@
   "h": 640,
   "score": 0,
   "plate": 42,
-  "genus": "Ostracion"
+  "genus": "Ostracion",
+  "caption": [
+   "Ostracion quadricornis (Linn\u00e9)  (Fig. 6)",
+   "Boxfish \u00b7 the four-horned boxfish from the left side"
+  ]
  },
  {
   "id": "o042-04",
@@ -3300,7 +4764,11 @@
   "h": 640,
   "score": 0,
   "plate": 42,
-  "genus": "Ostracion"
+  "genus": "Ostracion",
+  "caption": [
+   "Ostracion quadricornis (Linn\u00e9)  (Fig. 7)",
+   "Boxfish \u00b7 one bone plate with rows of pearly knobs"
+  ]
  },
  {
   "id": "o042-05",
@@ -3309,7 +4777,11 @@
   "h": 640,
   "score": 0,
   "plate": 42,
-  "genus": "Ostracion"
+  "genus": "Ostracion",
+  "caption": [
+   "Ostracion cornutus (Linn\u00e9)  (Fig. 5)",
+   "Boxfish \u00b7 one six-sided bone plate of the armour"
+  ]
  },
  {
   "id": "o042-06",
@@ -3318,7 +4790,11 @@
   "h": 640,
   "score": 0,
   "plate": 42,
-  "genus": "Ostracion"
+  "genus": "Ostracion",
+  "caption": [
+   "Ostracion cornutus (Linn\u00e9)  (Fig. 4)",
+   "Boxfish \u00b7 the same fish from the right side"
+  ]
  },
  {
   "id": "o042-07",
@@ -3327,7 +4803,11 @@
   "h": 640,
   "score": 0,
   "plate": 42,
-  "genus": "Ostracion"
+  "genus": "Ostracion",
+  "caption": [
+   "Ostracion quadricornis (Linn\u00e9)  (Fig. 8)",
+   "Boxfish \u00b7 another bone plate of the armour"
+  ]
  },
  {
   "id": "o042-08",
@@ -3336,7 +4816,11 @@
   "h": 640,
   "score": 0,
   "plate": 42,
-  "genus": "Ostracion"
+  "genus": "Ostracion",
+  "caption": [
+   "Ostracion turritus (Swainson)  (Fig. 10)",
+   "Boxfish \u00b7 the turreted boxfish with a spiked hump"
+  ]
  },
  {
   "id": "o042-09",
@@ -3345,7 +4829,11 @@
   "h": 640,
   "score": 0,
   "plate": 42,
-  "genus": "Ostracion"
+  "genus": "Ostracion",
+  "caption": [
+   "Ostracion cornutus (Linn\u00e9)  (Fig. 3)",
+   "Boxfish \u00b7 the open mouth from the front, enlarged"
+  ]
  },
  {
   "id": "o042-10",
@@ -3354,7 +4842,11 @@
   "h": 640,
   "score": 0,
   "plate": 42,
-  "genus": "Ostracion"
+  "genus": "Ostracion",
+  "caption": [
+   "Ostracion cornutus (Linn\u00e9)  (Fig. 2)",
+   "Boxfish \u00b7 the same fish from the front"
+  ]
  },
  {
   "id": "o043-01",
@@ -3363,7 +4855,11 @@
   "h": 640,
   "score": 0,
   "plate": 43,
-  "genus": "Aeolis"
+  "genus": "Aeolis",
+  "caption": [
+   "Nudibranchia (sea slugs)",
+   "Plate 43 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o043-02",
@@ -3372,7 +4868,11 @@
   "h": 640,
   "score": 0,
   "plate": 43,
-  "genus": "Aeolis"
+  "genus": "Aeolis",
+  "caption": [
+   "Aeolis coronata (Forbes)  (Fig. 2)",
+   "Sea slug \u00b7 many red thread-like gills in tufts on the back"
+  ]
  },
  {
   "id": "o043-03",
@@ -3381,7 +4881,11 @@
   "h": 640,
   "score": 0,
   "plate": 43,
-  "genus": "Aeolis"
+  "genus": "Aeolis",
+  "caption": [
+   "Dendronotus arborescens (Alder)  (Fig. 3)",
+   "Sea slug \u00b7 two rows of tree-like gills, branched head feelers"
+  ]
  },
  {
   "id": "o043-04",
@@ -3390,7 +4894,11 @@
   "h": 478,
   "score": 0,
   "plate": 43,
-  "genus": "Aeolis"
+  "genus": "Aeolis",
+  "caption": [
+   "Nudibranchia (sea slugs)",
+   "Plate 43 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o043-05",
@@ -3399,7 +4907,11 @@
   "h": 640,
   "score": 0,
   "plate": 43,
-  "genus": "Aeolis"
+  "genus": "Aeolis",
+  "caption": [
+   "Idalia elegans (Leuckart)  (Fig. 4)",
+   "Sea slug \u00b7 rows of mantle threads, a crown of 18 feathered gills"
+  ]
  },
  {
   "id": "o043-06",
@@ -3408,7 +4920,11 @@
   "h": 640,
   "score": 0,
   "plate": 43,
-  "genus": "Aeolis"
+  "genus": "Aeolis",
+  "caption": [
+   "Nudibranchia (sea slugs)",
+   "Plate 43 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o043-07",
@@ -3417,7 +4933,11 @@
   "h": 640,
   "score": 0,
   "plate": 43,
-  "genus": "Aeolis"
+  "genus": "Aeolis",
+  "caption": [
+   "Nudibranchia (sea slugs)",
+   "Plate 43 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o043-08",
@@ -3426,7 +4946,11 @@
   "h": 640,
   "score": 0,
   "plate": 43,
-  "genus": "Aeolis"
+  "genus": "Aeolis",
+  "caption": [
+   "Tritonia hombergii (Cuvier)  (Fig. 6)",
+   "Sea slug \u00b7 two rows of feathered gills, toothed feelers"
+  ]
  },
  {
   "id": "o043-09",
@@ -3435,7 +4959,11 @@
   "h": 640,
   "score": 0,
   "plate": 43,
-  "genus": "Aeolis"
+  "genus": "Aeolis",
+  "caption": [
+   "Ancula cristata (Lov\u00e9n)  (Fig. 7)",
+   "Sea slug \u00b7 a crown of three feathered gills round the anus"
+  ]
  },
  {
   "id": "o048-01",
@@ -3444,7 +4972,11 @@
   "h": 640,
   "score": 0,
   "plate": 48,
-  "genus": "Lucernaria"
+  "genus": "Lucernaria",
+  "caption": [
+   "Haliclystus auricula (Clark)  (Fig. 4)",
+   "Stalked jellyfish \u00b7 from the side, fixed to a scallop shell by its stalk"
+  ]
  },
  {
   "id": "o048-02",
@@ -3453,7 +4985,11 @@
   "h": 640,
   "score": 0,
   "plate": 48,
-  "genus": "Lucernaria"
+  "genus": "Lucernaria",
+  "caption": [
+   "Haliclystus auricula (Clark)  (Fig. 3)",
+   "Stalked jellyfish \u00b7 turned inside out, the umbrella edge turned back"
+  ]
  },
  {
   "id": "o048-03",
@@ -3462,7 +4998,11 @@
   "h": 640,
   "score": 0,
   "plate": 48,
-  "genus": "Lucernaria"
+  "genus": "Lucernaria",
+  "caption": [
+   "Tesserantha connectens (Haeckel)  (Fig. 1)",
+   "Stalked jellyfish \u00b7 from the side while it swims, 16 tentacles turned up"
+  ]
  },
  {
   "id": "o048-04",
@@ -3471,7 +5011,11 @@
   "h": 640,
   "score": 0,
   "plate": 48,
-  "genus": "Lucernaria"
+  "genus": "Lucernaria",
+  "caption": [
+   "Lucernaria bathyphila (Haeckel)  (Fig. 6)",
+   "Stalked jellyfish \u00b7 a cross-section through the stalk"
+  ]
  },
  {
   "id": "o048-05",
@@ -3480,7 +5024,11 @@
   "h": 640,
   "score": 0,
   "plate": 48,
-  "genus": "Lucernaria"
+  "genus": "Lucernaria",
+  "caption": [
+   "Stauromedusae (stalked jellyfish)",
+   "Plate 48 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o048-06",
@@ -3489,7 +5037,11 @@
   "h": 640,
   "score": 0,
   "plate": 48,
-  "genus": "Lucernaria"
+  "genus": "Lucernaria",
+  "caption": [
+   "Lucernaria pyramidalis (Haeckel)  (Fig. 7)",
+   "Stalked jellyfish \u00b7 from below, eight lobes in pairs, no anchors"
+  ]
  },
  {
   "id": "o048-07",
@@ -3498,7 +5050,11 @@
   "h": 640,
   "score": 0,
   "plate": 48,
-  "genus": "Lucernaria"
+  "genus": "Lucernaria",
+  "caption": [
+   "Haliclystus auricula (Clark)  (Fig. 5)",
+   "Stalked jellyfish \u00b7 from below, the mouth cross and four pairs of gonads"
+  ]
  },
  {
   "id": "o050-01",
@@ -3507,7 +5063,11 @@
   "h": 640,
   "score": 0,
   "plate": 50,
-  "genus": "Sporadipus"
+  "genus": "Sporadipus",
+  "caption": [
+   "Synapta digitata (Montagu)  (Fig. 3)",
+   "Sea cucumber \u00b7 the two-sided larva (auricularia) from below"
+  ]
  },
  {
   "id": "o050-02",
@@ -3516,7 +5076,11 @@
   "h": 562,
   "score": 0,
   "plate": 50,
-  "genus": "Sporadipus"
+  "genus": "Sporadipus",
+  "caption": [
+   "Stichopus murrayi (Th\u00e9el)  (Fig. 8)",
+   "Sea cucumber \u00b7 a microscopic lime body of the skin"
+  ]
  },
  {
   "id": "o050-03",
@@ -3525,7 +5089,11 @@
   "h": 562,
   "score": 0,
   "plate": 50,
-  "genus": "Sporadipus"
+  "genus": "Sporadipus",
+  "caption": [
+   "Myriotrochus rinkii (Steenstrup)  (Fig. 9)",
+   "Sea cucumber \u00b7 six- and four-spoked lime wheels"
+  ]
  },
  {
   "id": "o050-04",
@@ -3534,7 +5102,11 @@
   "h": 537,
   "score": 0,
   "plate": 50,
-  "genus": "Sporadipus"
+  "genus": "Sporadipus",
+  "caption": [
+   "Caudina coriacea (Hutton)  (Fig. 10)",
+   "Sea cucumber \u00b7 a double wheel, four and eight spokes"
+  ]
  },
  {
   "id": "o050-05",
@@ -3543,7 +5115,11 @@
   "h": 594,
   "score": 0,
   "plate": 50,
-  "genus": "Sporadipus"
+  "genus": "Sporadipus",
+  "caption": [
+   "Thuroidea (sea cucumbers)",
+   "Plate 50 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o050-06",
@@ -3552,7 +5128,11 @@
   "h": 539,
   "score": 0,
   "plate": 50,
-  "genus": "Sporadipus"
+  "genus": "Sporadipus",
+  "caption": [
+   "Thuroidea (sea cucumbers)",
+   "Plate 50 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o050-07",
@@ -3561,7 +5141,11 @@
   "h": 640,
   "score": 0,
   "plate": 50,
-  "genus": "Sporadipus"
+  "genus": "Sporadipus",
+  "caption": [
+   "Phyllophorus urna (Grube); Sporadipus botellus (Selenka)  (Fig. 1, 2)",
+   "Sea cucumber \u00b7 several figures"
+  ]
  },
  {
   "id": "o050-08",
@@ -3570,7 +5154,11 @@
   "h": 521,
   "score": 0,
   "plate": 50,
-  "genus": "Sporadipus"
+  "genus": "Sporadipus",
+  "caption": [
+   "Thuroidea (sea cucumbers)",
+   "Plate 50 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o050-09",
@@ -3579,7 +5167,11 @@
   "h": 537,
   "score": 0,
   "plate": 50,
-  "genus": "Sporadipus"
+  "genus": "Sporadipus",
+  "caption": [
+   "Thuroidea (sea cucumbers)",
+   "Plate 50 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o050-10",
@@ -3588,7 +5180,11 @@
   "h": 430,
   "score": 0,
   "plate": 50,
-  "genus": "Sporadipus"
+  "genus": "Sporadipus",
+  "caption": [
+   "Thuroidea (sea cucumbers)",
+   "Plate 50 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o050-11",
@@ -3597,7 +5193,11 @@
   "h": 476,
   "score": 0,
   "plate": 50,
-  "genus": "Sporadipus"
+  "genus": "Sporadipus",
+  "caption": [
+   "Thuroidea (sea cucumbers)",
+   "Plate 50 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o050-12",
@@ -3606,7 +5206,11 @@
   "h": 591,
   "score": 0,
   "plate": 50,
-  "genus": "Sporadipus"
+  "genus": "Sporadipus",
+  "caption": [
+   "Chiridota venusta (Semon)  (Fig. 17)",
+   "Sea cucumber \u00b7 a lime wheel with six spokes"
+  ]
  },
  {
   "id": "o050-13",
@@ -3615,7 +5219,11 @@
   "h": 579,
   "score": 0,
   "plate": 50,
-  "genus": "Sporadipus"
+  "genus": "Sporadipus",
+  "caption": [
+   "Synapta aculeata (Th\u00e9el)  (Fig. 13)",
+   "Sea cucumber \u00b7 an anchor-shaped lime body"
+  ]
  },
  {
   "id": "o050-14",
@@ -3624,7 +5232,11 @@
   "h": 547,
   "score": 0,
   "plate": 50,
-  "genus": "Sporadipus"
+  "genus": "Sporadipus",
+  "caption": [
+   "Thuroidea (sea cucumbers)",
+   "Plate 50 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o050-15",
@@ -3633,7 +5245,11 @@
   "h": 640,
   "score": 0,
   "plate": 50,
-  "genus": "Sporadipus"
+  "genus": "Sporadipus",
+  "caption": [
+   "Thelenota atra (Jaeger)  (Fig. 20)",
+   "Sea cucumber \u00b7 a chair-shaped lime body"
+  ]
  },
  {
   "id": "o050-16",
@@ -3642,7 +5258,11 @@
   "h": 640,
   "score": 0,
   "plate": 50,
-  "genus": "Sporadipus"
+  "genus": "Sporadipus",
+  "caption": [
+   "Synapta digitata (Montagu); Arbacia pustulosa (Semon)  (Fig. 5, 21)",
+   "Sea cucumber \u00b7 several figures"
+  ]
  },
  {
   "id": "o050-17",
@@ -3651,7 +5271,11 @@
   "h": 640,
   "score": 0,
   "plate": 50,
-  "genus": "Sporadipus"
+  "genus": "Sporadipus",
+  "caption": [
+   "Synapta digitata (Montagu)  (Fig. 6)",
+   "Sea cucumber \u00b7 the barrel-shaped larva, a later stage"
+  ]
  },
  {
   "id": "o050-18",
@@ -3660,7 +5284,11 @@
   "h": 640,
   "score": 0,
   "plate": 50,
-  "genus": "Sporadipus"
+  "genus": "Sporadipus",
+  "caption": [
+   "Synapta digitata (Montagu)  (Fig. 7)",
+   "Sea cucumber \u00b7 a cross-section through the front of the larva"
+  ]
  },
  {
   "id": "o050-19",
@@ -3669,7 +5297,11 @@
   "h": 640,
   "score": 0,
   "plate": 50,
-  "genus": "Sporadipus"
+  "genus": "Sporadipus",
+  "caption": [
+   "Stichopus moebii (Semper)  (Fig. 22)",
+   "Sea cucumber \u00b7 a four-legged lime table"
+  ]
  },
  {
   "id": "o051-01",
@@ -3678,7 +5310,11 @@
   "h": 640,
   "score": 0,
   "plate": 51,
-  "genus": "Collosphaera"
+  "genus": "Collosphaera",
+  "caption": [
+   "Thalassoxanthium medusinum (Haeckel)  (Fig. 2)",
+   "Radiolarian \u00b7 one cell with a blue capsule and a crown of spines"
+  ]
  },
  {
   "id": "o051-02",
@@ -3687,7 +5323,11 @@
   "h": 416,
   "score": 0,
   "plate": 51,
-  "genus": "Collosphaera"
+  "genus": "Collosphaera",
+  "caption": [
+   "Collosphaera primordialis (Haeckel)  (Fig. 1)",
+   "Radiolarian \u00b7 a ring-shaped colony, natural size"
+  ]
  },
  {
   "id": "o051-03",
@@ -3696,7 +5336,11 @@
   "h": 640,
   "score": 0,
   "plate": 51,
-  "genus": "Collosphaera"
+  "genus": "Collosphaera",
+  "caption": [
+   "Sphaerozoum ovodimare (Haeckel)  (Fig. 3)",
+   "Radiolarian \u00b7 a round colony, cells at the surface"
+  ]
  },
  {
   "id": "o051-04",
@@ -3705,7 +5349,11 @@
   "h": 640,
   "score": 0,
   "plate": 51,
-  "genus": "Collosphaera"
+  "genus": "Collosphaera",
+  "caption": [
+   "Thalassoxanthium cervicorne (Haeckel)  (Fig. 4)",
+   "Radiolarian \u00b7 one three-rayed silica body, forked branches"
+  ]
  },
  {
   "id": "o051-05",
@@ -3714,7 +5362,11 @@
   "h": 640,
   "score": 0,
   "plate": 51,
-  "genus": "Collosphaera"
+  "genus": "Collosphaera",
+  "caption": [
+   "Coronosphaera diadema (Haeckel)  (Fig. 6)",
+   "Radiolarian \u00b7 a lattice shell with crown-shaped tops"
+  ]
  },
  {
   "id": "o051-06",
@@ -3723,7 +5375,11 @@
   "h": 640,
   "score": 0,
   "plate": 51,
-  "genus": "Collosphaera"
+  "genus": "Collosphaera",
+  "caption": [
+   "Solenosphaera familiaris (Haeckel)  (Fig. 12)",
+   "Radiolarian \u00b7 a round colony from the Sunda Sea"
+  ]
  },
  {
   "id": "o051-07",
@@ -3732,7 +5388,11 @@
   "h": 640,
   "score": 0,
   "plate": 51,
-  "genus": "Collosphaera"
+  "genus": "Collosphaera",
+  "caption": [
+   "Polycyttaria (colonial radiolarians)",
+   "Plate 51 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o051-08",
@@ -3741,7 +5401,11 @@
   "h": 640,
   "score": 0,
   "plate": 51,
-  "genus": "Collosphaera"
+  "genus": "Collosphaera",
+  "caption": [
+   "Acrosphaera inflata (Haeckel)  (Fig. 8)",
+   "Radiolarian \u00b7 a round shell with pyramid-shaped spiny knobs"
+  ]
  },
  {
   "id": "o051-09",
@@ -3750,7 +5414,11 @@
   "h": 640,
   "score": 0,
   "plate": 51,
-  "genus": "Collosphaera"
+  "genus": "Collosphaera",
+  "caption": [
+   "Mazosphaera lagotis (Haeckel)  (Fig. 9)",
+   "Radiolarian \u00b7 a shell with tubes shaped like a hare's ear"
+  ]
  },
  {
   "id": "o051-10",
@@ -3759,7 +5427,11 @@
   "h": 640,
   "score": 0,
   "plate": 51,
-  "genus": "Collosphaera"
+  "genus": "Collosphaera",
+  "caption": [
+   "Caminosphaera dendrophora (Haeckel)  (Fig. 10)",
+   "Radiolarian \u00b7 a shell with tree-like branched tubes"
+  ]
  },
  {
   "id": "o051-11",
@@ -3768,7 +5440,11 @@
   "h": 640,
   "score": 0,
   "plate": 51,
-  "genus": "Collosphaera"
+  "genus": "Collosphaera",
+  "caption": [
+   "Polycyttaria (colonial radiolarians)",
+   "Plate 51 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o051-12",
@@ -3777,7 +5453,11 @@
   "h": 640,
   "score": 0,
   "plate": 51,
-  "genus": "Collosphaera"
+  "genus": "Collosphaera",
+  "caption": [
+   "Coronosphaera calycina (Haeckel)  (Fig. 11)",
+   "Radiolarian \u00b7 a round shell with cup-shaped tubes"
+  ]
  },
  {
   "id": "o051-13",
@@ -3786,7 +5466,11 @@
   "h": 640,
   "score": 0,
   "plate": 51,
-  "genus": "Collosphaera"
+  "genus": "Collosphaera",
+  "caption": [
+   "(Sphaerozoum)  (Fig. 5)",
+   "Radiolarian \u00b7 one silica spicule with thorny whorls of branches"
+  ]
  },
  {
   "id": "o053-01",
@@ -3795,7 +5479,11 @@
   "h": 640,
   "score": 0,
   "plate": 53,
-  "genus": "Murex"
+  "genus": "Murex",
+  "caption": [
+   "Ctenobranchia (sea snails)",
+   "Plate 53 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o053-02",
@@ -3804,7 +5492,11 @@
   "h": 640,
   "score": 0,
   "plate": 53,
-  "genus": "Murex"
+  "genus": "Murex",
+  "caption": [
+   "Ctenobranchia (sea snails)",
+   "Plate 53 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o053-03",
@@ -3813,7 +5505,11 @@
   "h": 640,
   "score": 0,
   "plate": 53,
-  "genus": "Murex"
+  "genus": "Murex",
+  "caption": [
+   "Harpa ventricosa (Lamarck)  (Fig. 3)",
+   "Sea snail \u00b7 the harp shell, purple ribs with teeth"
+  ]
  },
  {
   "id": "o053-04",
@@ -3822,7 +5518,11 @@
   "h": 640,
   "score": 0,
   "plate": 53,
-  "genus": "Murex"
+  "genus": "Murex",
+  "caption": [
+   "Ctenobranchia (sea snails)",
+   "Plate 53 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o053-05",
@@ -3831,7 +5531,11 @@
   "h": 640,
   "score": 0,
   "plate": 53,
-  "genus": "Murex"
+  "genus": "Murex",
+  "caption": [
+   "Ctenobranchia (sea snails)",
+   "Plate 53 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o053-06",
@@ -3840,7 +5544,11 @@
   "h": 640,
   "score": 0,
   "plate": 53,
-  "genus": "Murex"
+  "genus": "Murex",
+  "caption": [
+   "Murex inflatus (Lamarck)  (Fig. 5)",
+   "Sea snail \u00b7 a swollen shell with three rows of curved thorns"
+  ]
  },
  {
   "id": "o053-07",
@@ -3849,7 +5557,11 @@
   "h": 640,
   "score": 0,
   "plate": 53,
-  "genus": "Murex"
+  "genus": "Murex",
+  "caption": [
+   "Ctenobranchia (sea snails)",
+   "Plate 53 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o053-08",
@@ -3858,7 +5570,11 @@
   "h": 640,
   "score": 0,
   "plate": 53,
-  "genus": "Murex"
+  "genus": "Murex",
+  "caption": [
+   "Ctenobranchia (sea snails)",
+   "Plate 53 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o054-01",
@@ -3867,7 +5583,11 @@
   "h": 640,
   "score": 0,
   "plate": 54,
-  "genus": "Octopus"
+  "genus": "Octopus",
+  "caption": [
+   "Histioteuthis rueppellii (V\u00e9rany)  (Fig. 2)",
+   "Cephalopod \u00b7 a squid with webbed arms and two long tentacles"
+  ]
  },
  {
   "id": "o054-02",
@@ -3876,7 +5596,11 @@
   "h": 640,
   "score": 0,
   "plate": 54,
-  "genus": "Octopus"
+  "genus": "Octopus",
+  "caption": [
+   "Chiroteuthis veranyi (F\u00e9russac)  (Fig. 1)",
+   "Cephalopod \u00b7 a squid with huge eyes and stalked suckers"
+  ]
  },
  {
   "id": "o054-03",
@@ -3885,7 +5609,11 @@
   "h": 640,
   "score": 0,
   "plate": 54,
-  "genus": "Octopus"
+  "genus": "Octopus",
+  "caption": [
+   "Gamochonia (octopuses and squids)",
+   "Plate 54 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o054-04",
@@ -3894,7 +5622,11 @@
   "h": 640,
   "score": 0,
   "plate": 54,
-  "genus": "Octopus"
+  "genus": "Octopus",
+  "caption": [
+   "Gamochonia (octopuses and squids)",
+   "Plate 54 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o054-05",
@@ -3903,7 +5635,11 @@
   "h": 640,
   "score": 0,
   "plate": 54,
-  "genus": "Octopus"
+  "genus": "Octopus",
+  "caption": [
+   "Gamochonia (octopuses and squids)",
+   "Plate 54 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o054-06",
@@ -3912,7 +5648,11 @@
   "h": 640,
   "score": 0,
   "plate": 54,
-  "genus": "Octopus"
+  "genus": "Octopus",
+  "caption": [
+   "Gamochonia (octopuses and squids)",
+   "Plate 54 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o054-07",
@@ -3921,7 +5661,11 @@
   "h": 640,
   "score": 0,
   "plate": 54,
-  "genus": "Octopus"
+  "genus": "Octopus",
+  "caption": [
+   "Octopus vulgaris (Lamarck)  (Fig. 4)",
+   "Cephalopod \u00b7 the common octopus, eight arms with two rows of suckers"
+  ]
  },
  {
   "id": "o054-08",
@@ -3930,7 +5674,11 @@
   "h": 640,
   "score": 0,
   "plate": 54,
-  "genus": "Octopus"
+  "genus": "Octopus",
+  "caption": [
+   "Octopus granulatus (Lamarck)  (Fig. 5)",
+   "Cephalopod \u00b7 an octopus from above the arm crown, granular body"
+  ]
  },
  {
   "id": "o057-01",
@@ -3939,7 +5687,11 @@
   "h": 640,
   "score": 0,
   "plate": 57,
-  "genus": "Lepas"
+  "genus": "Lepas",
+  "caption": [
+   "Scalpellum eximium (Hoek)  (Fig. 6)",
+   "Barnacle \u00b7 the same from the back"
+  ]
  },
  {
   "id": "o057-02",
@@ -3948,7 +5700,11 @@
   "h": 640,
   "score": 0,
   "plate": 57,
-  "genus": "Lepas"
+  "genus": "Lepas",
+  "caption": [
+   "Cirripedia (barnacles)",
+   "Plate 57 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o057-03",
@@ -3957,7 +5713,11 @@
   "h": 640,
   "score": 0,
   "plate": 57,
-  "genus": "Lepas"
+  "genus": "Lepas",
+  "caption": [
+   "Pentalasmis vitrea (Leach)  (Fig. 4)",
+   "Barnacle \u00b7 the animal out of its shell, from below"
+  ]
  },
  {
   "id": "o057-04",
@@ -3966,7 +5726,11 @@
   "h": 640,
   "score": 0,
   "plate": 57,
-  "genus": "Lepas"
+  "genus": "Lepas",
+  "caption": [
+   "Cirripedia (barnacles)",
+   "Plate 57 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o057-05",
@@ -3975,7 +5739,11 @@
   "h": 640,
   "score": 0,
   "plate": 57,
-  "genus": "Lepas"
+  "genus": "Lepas",
+  "caption": [
+   "Scalpellum vitreum (Hoek)  (Fig. 8)",
+   "Barnacle \u00b7 the same from the back"
+  ]
  },
  {
   "id": "o057-06",
@@ -3984,7 +5752,11 @@
   "h": 640,
   "score": 0,
   "plate": 57,
-  "genus": "Lepas"
+  "genus": "Lepas",
+  "caption": [
+   "Sacculina carcini (Thompson)  (Fig. 15)",
+   "Barnacle \u00b7 a parasite under the tail of a shore crab"
+  ]
  },
  {
   "id": "o057-07",
@@ -3993,7 +5765,11 @@
   "h": 640,
   "score": 0,
   "plate": 57,
-  "genus": "Lepas"
+  "genus": "Lepas",
+  "caption": [
+   "Coronula diadema (Lamarck)  (Fig. 9)",
+   "Barnacle \u00b7 the crown-shaped whale barnacle from above"
+  ]
  },
  {
   "id": "o057-08",
@@ -4002,7 +5778,11 @@
   "h": 640,
   "score": 0,
   "plate": 57,
-  "genus": "Lepas"
+  "genus": "Lepas",
+  "caption": [
+   "Coronula diadema (Lamarck)  (Fig. 10)",
+   "Barnacle \u00b7 the same shell from the side"
+  ]
  },
  {
   "id": "o057-09",
@@ -4011,7 +5791,11 @@
   "h": 640,
   "score": 0,
   "plate": 57,
-  "genus": "Lepas"
+  "genus": "Lepas",
+  "caption": [
+   "Lepas anatifera (Linn\u00e9)  (Fig. 1)",
+   "Barnacle \u00b7 a goose barnacle on its stalk, from the right"
+  ]
  },
  {
   "id": "o057-10",
@@ -4020,7 +5804,11 @@
   "h": 640,
   "score": 0,
   "plate": 57,
-  "genus": "Lepas"
+  "genus": "Lepas",
+  "caption": [
+   "Cirripedia (barnacles)",
+   "Plate 57 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o057-11",
@@ -4029,7 +5817,11 @@
   "h": 640,
   "score": 0,
   "plate": 57,
-  "genus": "Lepas"
+  "genus": "Lepas",
+  "caption": [
+   "Cirripedia (barnacles)",
+   "Plate 57 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o057-12",
@@ -4038,7 +5830,11 @@
   "h": 640,
   "score": 0,
   "plate": 57,
-  "genus": "Lepas"
+  "genus": "Lepas",
+  "caption": [
+   "Coronula reginae (Darwin)  (Fig. 11)",
+   "Barnacle \u00b7 a whale barnacle with broad fan-shaped ribs"
+  ]
  },
  {
   "id": "o057-13",
@@ -4047,7 +5843,11 @@
   "h": 640,
   "score": 0,
   "plate": 57,
-  "genus": "Lepas"
+  "genus": "Lepas",
+  "caption": [
+   "Chthamalus antennatus (Darwin)  (Fig. 12)",
+   "Barnacle \u00b7 a cone-shaped shell of six ribbed plates"
+  ]
  },
  {
   "id": "o057-14",
@@ -4056,7 +5856,11 @@
   "h": 640,
   "score": 0,
   "plate": 57,
-  "genus": "Lepas"
+  "genus": "Lepas",
+  "caption": [
+   "Catophragmus polymerus (Darwin)  (Fig. 13)",
+   "Barnacle \u00b7 an oval shell of many small scales"
+  ]
  },
  {
   "id": "o057-15",
@@ -4065,7 +5869,11 @@
   "h": 640,
   "score": 0,
   "plate": 57,
-  "genus": "Lepas"
+  "genus": "Lepas",
+  "caption": [
+   "Octomeris angulosa (Sowerby)  (Fig. 14)",
+   "Barnacle \u00b7 a shell of eight ribbed plates"
+  ]
  },
  {
   "id": "o065-01",
@@ -4074,7 +5882,11 @@
   "h": 640,
   "score": 0,
   "plate": 65,
-  "genus": "Delesseria"
+  "genus": "Delesseria",
+  "caption": [
+   "Amansia glomerata (Agardh)  (Fig. 2)",
+   "Red alga \u00b7 a flat ribbon with feathered side shoots"
+  ]
  },
  {
   "id": "o065-02",
@@ -4083,7 +5895,11 @@
   "h": 640,
   "score": 0,
   "plate": 65,
-  "genus": "Delesseria"
+  "genus": "Delesseria",
+  "caption": [
+   "Chondrus crispus (Linn\u00e9)  (Fig. 1)",
+   "Red alga \u00b7 Irish moss, forked branches, natural size"
+  ]
  },
  {
   "id": "o065-03",
@@ -4092,7 +5908,11 @@
   "h": 640,
   "score": 0,
   "plate": 65,
-  "genus": "Delesseria"
+  "genus": "Delesseria",
+  "caption": [
+   "Florideae (red algae)",
+   "Plate 65 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o065-04",
@@ -4101,7 +5921,11 @@
   "h": 512,
   "score": 0,
   "plate": 65,
-  "genus": "Delesseria"
+  "genus": "Delesseria",
+  "caption": [
+   "Florideae (red algae)",
+   "Plate 65 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o065-05",
@@ -4110,7 +5934,11 @@
   "h": 640,
   "score": 0,
   "plate": 65,
-  "genus": "Delesseria"
+  "genus": "Delesseria",
+  "caption": [
+   "Florideae (red algae)",
+   "Plate 65 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o065-06",
@@ -4119,7 +5947,11 @@
   "h": 640,
   "score": 0,
   "plate": 65,
-  "genus": "Delesseria"
+  "genus": "Delesseria",
+  "caption": [
+   "Florideae (red algae)",
+   "Plate 65 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o065-07",
@@ -4128,7 +5960,11 @@
   "h": 640,
   "score": 0,
   "plate": 65,
-  "genus": "Delesseria"
+  "genus": "Delesseria",
+  "caption": [
+   "Florideae (red algae)",
+   "Plate 65 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o065-08",
@@ -4137,7 +5973,11 @@
   "h": 623,
   "score": 0,
   "plate": 65,
-  "genus": "Delesseria"
+  "genus": "Delesseria",
+  "caption": [
+   "Florideae (red algae)",
+   "Plate 65 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o065-09",
@@ -4146,7 +5986,11 @@
   "h": 640,
   "score": 0,
   "plate": 65,
-  "genus": "Delesseria"
+  "genus": "Delesseria",
+  "caption": [
+   "Ptilota serrata (K\u00fctzing)  (Fig. 4)",
+   "Red alga \u00b7 a much-branched thallus with feather-like branches"
+  ]
  },
  {
   "id": "o065-10",
@@ -4155,7 +5999,11 @@
   "h": 640,
   "score": 0,
   "plate": 65,
-  "genus": "Delesseria"
+  "genus": "Delesseria",
+  "caption": [
+   "Ptilota densa (Agardh)  (Fig. 5)",
+   "Red alga \u00b7 a small part of a feathered branch, enlarged"
+  ]
  },
  {
   "id": "o065-11",
@@ -4164,7 +6012,11 @@
   "h": 640,
   "score": 0,
   "plate": 65,
-  "genus": "Delesseria"
+  "genus": "Delesseria",
+  "caption": [
+   "Florideae (red algae)",
+   "Plate 65 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o065-12",
@@ -4173,7 +6025,11 @@
   "h": 640,
   "score": 0,
   "plate": 65,
-  "genus": "Delesseria"
+  "genus": "Delesseria",
+  "caption": [
+   "Florideae (red algae)",
+   "Plate 65 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o065-13",
@@ -4182,7 +6038,11 @@
   "h": 640,
   "score": 0,
   "plate": 65,
-  "genus": "Delesseria"
+  "genus": "Delesseria",
+  "caption": [
+   "Nemastoma cervicorne (Agardh)  (Fig. 9)",
+   "Red alga \u00b7 a jelly-like, much-branched thallus"
+  ]
  },
  {
   "id": "o065-14",
@@ -4191,7 +6051,11 @@
   "h": 640,
   "score": 0,
   "plate": 65,
-  "genus": "Delesseria"
+  "genus": "Delesseria",
+  "caption": [
+   "Solieria chordalis (Agardh)  (Fig. 10)",
+   "Red alga \u00b7 a section through a fruit body, enlarged"
+  ]
  },
  {
   "id": "o065-15",
@@ -4200,7 +6064,11 @@
   "h": 640,
   "score": 0,
   "plate": 65,
-  "genus": "Delesseria"
+  "genus": "Delesseria",
+  "caption": [
+   "Binderella neglecta (Schmitz)  (Fig. 11)",
+   "Red alga \u00b7 a section through a fruit body with spores, enlarged"
+  ]
  },
  {
   "id": "o067-01",
@@ -4209,7 +6077,11 @@
   "h": 640,
   "score": 0,
   "plate": 67,
-  "genus": "Vampyrus"
+  "genus": "Vampyrus",
+  "caption": [
+   "Nyctophilus australis (Peters)  (Fig. 3)",
+   "Bat \u00b7 a bat with giant ears, Australia"
+  ]
  },
  {
   "id": "o067-02",
@@ -4218,7 +6090,11 @@
   "h": 640,
   "score": 0,
   "plate": 67,
-  "genus": "Vampyrus"
+  "genus": "Vampyrus",
+  "caption": [
+   "Plecotus auritus (Geoffroy)  (Fig. 2)",
+   "Bat \u00b7 the head from the front, slightly enlarged"
+  ]
  },
  {
   "id": "o067-03",
@@ -4227,7 +6103,11 @@
   "h": 640,
   "score": 0,
   "plate": 67,
-  "genus": "Vampyrus"
+  "genus": "Vampyrus",
+  "caption": [
+   "Plecotus auritus (Geoffroy)  (Fig. 1)",
+   "Bat \u00b7 the long-eared bat, ears almost as long as the body"
+  ]
  },
  {
   "id": "o067-04",
@@ -4236,7 +6116,11 @@
   "h": 640,
   "score": 0,
   "plate": 67,
-  "genus": "Vampyrus"
+  "genus": "Vampyrus",
+  "caption": [
+   "Megaderma trifolium (Geoffroy)  (Fig. 4)",
+   "Bat \u00b7 a false vampire bat with a three-leaf nose"
+  ]
  },
  {
   "id": "o067-05",
@@ -4245,7 +6129,11 @@
   "h": 622,
   "score": 0,
   "plate": 67,
-  "genus": "Vampyrus"
+  "genus": "Vampyrus",
+  "caption": [
+   "Vampyrus auritus (Peters)  (Fig. 5)",
+   "Bat \u00b7 a leaf-nosed bat with a horseshoe and a spear leaf"
+  ]
  },
  {
   "id": "o067-06",
@@ -4254,7 +6142,11 @@
   "h": 623,
   "score": 0,
   "plate": 67,
-  "genus": "Vampyrus"
+  "genus": "Vampyrus",
+  "caption": [
+   "Lonchorhina aurita (Tomes)  (Fig. 7)",
+   "Bat \u00b7 the head half from behind and from the left"
+  ]
  },
  {
   "id": "o067-07",
@@ -4263,7 +6155,11 @@
   "h": 640,
   "score": 0,
   "plate": 67,
-  "genus": "Vampyrus"
+  "genus": "Vampyrus",
+  "caption": [
+   "Lonchorhina aurita (Tomes)  (Fig. 6)",
+   "Bat \u00b7 the sword-nosed bat, a nose leaf longer than the head"
+  ]
  },
  {
   "id": "o067-08",
@@ -4272,7 +6168,11 @@
   "h": 640,
   "score": 0,
   "plate": 67,
-  "genus": "Vampyrus"
+  "genus": "Vampyrus",
+  "caption": [
+   "Mormops blainvillei (Peters)  (Fig. 9)",
+   "Bat \u00b7 the ghost-faced bat with warty skin plates"
+  ]
  },
  {
   "id": "o067-09",
@@ -4281,7 +6181,11 @@
   "h": 640,
   "score": 0,
   "plate": 67,
-  "genus": "Vampyrus"
+  "genus": "Vampyrus",
+  "caption": [
+   "Natalus stramineus (Gray)  (Fig. 8)",
+   "Bat \u00b7 the funnel-eared bat with a broad moustache"
+  ]
  },
  {
   "id": "o067-10",
@@ -4290,7 +6194,11 @@
   "h": 640,
   "score": 0,
   "plate": 67,
-  "genus": "Vampyrus"
+  "genus": "Vampyrus",
+  "caption": [
+   "Anthops ornatus (Thomas)  (Fig. 10)",
+   "Bat \u00b7 the flower-faced bat with a fan-shaped nose leaf"
+  ]
  },
  {
   "id": "o067-11",
@@ -4299,7 +6207,11 @@
   "h": 640,
   "score": 0,
   "plate": 67,
-  "genus": "Vampyrus"
+  "genus": "Vampyrus",
+  "caption": [
+   "Phyllostomus hastatus (Pallas)  (Fig. 11)",
+   "Bat \u00b7 the spear-nosed bat"
+  ]
  },
  {
   "id": "o067-12",
@@ -4308,7 +6220,11 @@
   "h": 640,
   "score": 0,
   "plate": 67,
-  "genus": "Vampyrus"
+  "genus": "Vampyrus",
+  "caption": [
+   "Furipterus coerulescens (Tomes)  (Fig. 12)",
+   "Bat \u00b7 the smoky bat, round ears"
+  ]
  },
  {
   "id": "o067-13",
@@ -4317,7 +6233,11 @@
   "h": 640,
   "score": 0,
   "plate": 67,
-  "genus": "Vampyrus"
+  "genus": "Vampyrus",
+  "caption": [
+   "Chiroptera (bats)",
+   "Plate 67 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o067-14",
@@ -4326,7 +6246,11 @@
   "h": 640,
   "score": 0,
   "plate": 67,
-  "genus": "Vampyrus"
+  "genus": "Vampyrus",
+  "caption": [
+   "Rhinolophus equinus (Schreber)  (Fig. 13)",
+   "Bat \u00b7 a horseshoe bat with ribbed ears"
+  ]
  },
  {
   "id": "o067-15",
@@ -4335,7 +6259,11 @@
   "h": 640,
   "score": 0,
   "plate": 67,
-  "genus": "Vampyrus"
+  "genus": "Vampyrus",
+  "caption": [
+   "Chiroptera (bats)",
+   "Plate 67 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o070-01",
@@ -4344,7 +6272,11 @@
   "h": 640,
   "score": 0,
   "plate": 70,
-  "genus": "Astrophyton"
+  "genus": "Astrophyton",
+  "caption": [
+   "Ophiodea, Euryalae (basket stars and brittle stars)",
+   "Plate 70 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o070-02",
@@ -4353,7 +6285,11 @@
   "h": 640,
   "score": 0,
   "plate": 70,
-  "genus": "Astrophyton"
+  "genus": "Astrophyton",
+  "caption": [
+   "Ophiodea, Euryalae (basket stars and brittle stars)",
+   "Plate 70 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o070-03",
@@ -4362,7 +6298,11 @@
   "h": 640,
   "score": 0,
   "plate": 70,
-  "genus": "Astrophyton"
+  "genus": "Astrophyton",
+  "caption": [
+   "Ophiodea, Euryalae (basket stars and brittle stars)",
+   "Plate 70 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o070-04",
@@ -4371,7 +6311,11 @@
   "h": 640,
   "score": 0,
   "plate": 70,
-  "genus": "Astrophyton"
+  "genus": "Astrophyton",
+  "caption": [
+   "Ophiodea, Euryalae (basket stars and brittle stars)",
+   "Plate 70 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o070-05",
@@ -4380,7 +6324,11 @@
   "h": 640,
   "score": 0,
   "plate": 70,
-  "genus": "Astrophyton"
+  "genus": "Astrophyton",
+  "caption": [
+   "Ophiodea, Euryalae (basket stars and brittle stars)",
+   "Plate 70 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o070-06",
@@ -4389,7 +6337,11 @@
   "h": 640,
   "score": 0,
   "plate": 70,
-  "genus": "Astrophyton"
+  "genus": "Astrophyton",
+  "caption": [
+   "Ophiodea, Euryalae (basket stars and brittle stars)",
+   "Plate 70 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o070-07",
@@ -4398,7 +6350,11 @@
   "h": 640,
   "score": 0,
   "plate": 70,
-  "genus": "Astrophyton"
+  "genus": "Astrophyton",
+  "caption": [
+   "Ophiodea, Euryalae (basket stars and brittle stars)",
+   "Plate 70 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o078-01",
@@ -4407,7 +6363,11 @@
   "h": 640,
   "score": 0,
   "plate": 78,
-  "genus": "Charybdea"
+  "genus": "Charybdea",
+  "caption": [
+   "Cubomedusae (box jellyfish)",
+   "Plate 78 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o078-02",
@@ -4416,7 +6376,11 @@
   "h": 640,
   "score": 0,
   "plate": 78,
-  "genus": "Charybdea"
+  "genus": "Charybdea",
+  "caption": [
+   "Cubomedusae (box jellyfish)",
+   "Plate 78 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o078-03",
@@ -4425,7 +6389,11 @@
   "h": 640,
   "score": 0,
   "plate": 78,
-  "genus": "Charybdea"
+  "genus": "Charybdea",
+  "caption": [
+   "Cubomedusae (box jellyfish)",
+   "Plate 78 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o078-04",
@@ -4434,7 +6402,11 @@
   "h": 640,
   "score": 0,
   "plate": 78,
-  "genus": "Charybdea"
+  "genus": "Charybdea",
+  "caption": [
+   "Cubomedusae (box jellyfish)",
+   "Plate 78 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o078-05",
@@ -4443,7 +6415,11 @@
   "h": 640,
   "score": 0,
   "plate": 78,
-  "genus": "Charybdea"
+  "genus": "Charybdea",
+  "caption": [
+   "Cubomedusae (box jellyfish)",
+   "Plate 78 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o078-06",
@@ -4452,7 +6428,11 @@
   "h": 640,
   "score": 0,
   "plate": 78,
-  "genus": "Charybdea"
+  "genus": "Charybdea",
+  "caption": [
+   "Cubomedusae (box jellyfish)",
+   "Plate 78 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o078-07",
@@ -4461,7 +6441,11 @@
   "h": 640,
   "score": 0,
   "plate": 78,
-  "genus": "Charybdea"
+  "genus": "Charybdea",
+  "caption": [
+   "Cubomedusae (box jellyfish)",
+   "Plate 78 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o078-08",
@@ -4470,7 +6454,11 @@
   "h": 640,
   "score": 0,
   "plate": 78,
-  "genus": "Charybdea"
+  "genus": "Charybdea",
+  "caption": [
+   "Cubomedusae (box jellyfish)",
+   "Plate 78 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o078-09",
@@ -4479,7 +6467,11 @@
   "h": 640,
   "score": 0,
   "plate": 78,
-  "genus": "Charybdea"
+  "genus": "Charybdea",
+  "caption": [
+   "Cubomedusae (box jellyfish)",
+   "Plate 78 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o078-10",
@@ -4488,7 +6480,11 @@
   "h": 640,
   "score": 0,
   "plate": 78,
-  "genus": "Charybdea"
+  "genus": "Charybdea",
+  "caption": [
+   "Cubomedusae (box jellyfish)",
+   "Plate 78 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o078-11",
@@ -4497,7 +6493,11 @@
   "h": 640,
   "score": 0,
   "plate": 78,
-  "genus": "Charybdea"
+  "genus": "Charybdea",
+  "caption": [
+   "Cubomedusae (box jellyfish)",
+   "Plate 78 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o084-01",
@@ -4506,7 +6506,11 @@
   "h": 640,
   "score": 0,
   "plate": 84,
-  "genus": "Navicula"
+  "genus": "Navicula",
+  "caption": [
+   "Diatomea (diatoms)",
+   "Plate 84 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o084-02",
@@ -4515,7 +6519,11 @@
   "h": 574,
   "score": 0,
   "plate": 84,
-  "genus": "Navicula"
+  "genus": "Navicula",
+  "caption": [
+   "Asteromphalus imbricatus (Wallich)  (Fig. 6)",
+   "Diatom \u00b7 a single cell, bilaterally symmetric"
+  ]
  },
  {
   "id": "o084-03",
@@ -4524,7 +6532,11 @@
   "h": 640,
   "score": 0,
   "plate": 84,
-  "genus": "Navicula"
+  "genus": "Navicula",
+  "caption": [
+   "Biddulphia pulchella (Gray)  (Fig. 9)",
+   "Diatom \u00b7 a chain colony of box-shaped cylindrical cells"
+  ]
  },
  {
   "id": "o084-04",
@@ -4533,7 +6545,11 @@
   "h": 640,
   "score": 0,
   "plate": 84,
-  "genus": "Navicula"
+  "genus": "Navicula",
+  "caption": [
+   "Navicula didyma (Gregory)  (Fig. 11)",
+   "Diatom \u00b7 a single violin-shaped cell"
+  ]
  },
  {
   "id": "o084-05",
@@ -4542,7 +6558,11 @@
   "h": 633,
   "score": 0,
   "plate": 84,
-  "genus": "Navicula"
+  "genus": "Navicula",
+  "caption": [
+   "Surirella pulcherrima (Meara)  (Fig. 13)",
+   "Diatom \u00b7 a single ribbed cell"
+  ]
  },
  {
   "id": "o084-06",
@@ -4551,7 +6571,11 @@
   "h": 640,
   "score": 0,
   "plate": 84,
-  "genus": "Navicula"
+  "genus": "Navicula",
+  "caption": [
+   "Triceratium Robertsianum (Greville)  (Fig. 15)",
+   "Diatom \u00b7 a single triangular cell with polygonal facets"
+  ]
  },
  {
   "id": "o084-07",
@@ -4560,7 +6584,11 @@
   "h": 640,
   "score": 0,
   "plate": 84,
-  "genus": "Navicula"
+  "genus": "Navicula",
+  "caption": [
+   "Amphitetras elegans (Greville)  (Fig. 17)",
+   "Diatom \u00b7 a single square cell"
+  ]
  },
  {
   "id": "o084-08",
@@ -4569,7 +6597,11 @@
   "h": 640,
   "score": 0,
   "plate": 84,
-  "genus": "Navicula"
+  "genus": "Navicula",
+  "caption": [
+   "Gephyria constricta (Greville)  (Fig. 16)",
+   "Diatom \u00b7 a long two-sided cell with a central waist"
+  ]
  },
  {
   "id": "o086-01",
@@ -4578,7 +6610,11 @@
   "h": 640,
   "score": 0,
   "plate": 86,
-  "genus": "Parthenope"
+  "genus": "Parthenope",
+  "caption": [
+   "Decapoda (crabs, shrimps and hermit crabs)",
+   "Plate 86 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o086-02",
@@ -4587,7 +6623,11 @@
   "h": 640,
   "score": 0,
   "plate": 86,
-  "genus": "Parthenope"
+  "genus": "Parthenope",
+  "caption": [
+   "Decapoda (crabs, shrimps and hermit crabs)",
+   "Plate 86 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o086-03",
@@ -4596,7 +6636,11 @@
   "h": 640,
   "score": 0,
   "plate": 86,
-  "genus": "Parthenope"
+  "genus": "Parthenope",
+  "caption": [
+   "Decapoda (crabs, shrimps and hermit crabs)",
+   "Plate 86 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o086-04",
@@ -4605,7 +6649,11 @@
   "h": 640,
   "score": 0,
   "plate": 86,
-  "genus": "Parthenope"
+  "genus": "Parthenope",
+  "caption": [
+   "Decapoda (crabs, shrimps and hermit crabs)",
+   "Plate 86 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o086-05",
@@ -4614,7 +6662,11 @@
   "h": 640,
   "score": 0,
   "plate": 86,
-  "genus": "Parthenope"
+  "genus": "Parthenope",
+  "caption": [
+   "Decapoda (crabs, shrimps and hermit crabs)",
+   "Plate 86 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o086-06",
@@ -4623,7 +6675,11 @@
   "h": 640,
   "score": 0,
   "plate": 86,
-  "genus": "Parthenope"
+  "genus": "Parthenope",
+  "caption": [
+   "Decapoda (crabs, shrimps and hermit crabs)",
+   "Plate 86 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o086-07",
@@ -4632,7 +6688,11 @@
   "h": 640,
   "score": 0,
   "plate": 86,
-  "genus": "Parthenope"
+  "genus": "Parthenope",
+  "caption": [
+   "Decapoda (crabs, shrimps and hermit crabs)",
+   "Plate 86 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o086-08",
@@ -4641,7 +6701,11 @@
   "h": 640,
   "score": 0,
   "plate": 86,
-  "genus": "Parthenope"
+  "genus": "Parthenope",
+  "caption": [
+   "Decapoda (crabs, shrimps and hermit crabs)",
+   "Plate 86 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o086-09",
@@ -4650,7 +6714,11 @@
   "h": 640,
   "score": 0,
   "plate": 86,
-  "genus": "Parthenope"
+  "genus": "Parthenope",
+  "caption": [
+   "Decapoda (crabs, shrimps and hermit crabs)",
+   "Plate 86 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o086-10",
@@ -4659,7 +6727,11 @@
   "h": 640,
   "score": 0,
   "plate": 86,
-  "genus": "Parthenope"
+  "genus": "Parthenope",
+  "caption": [
+   "Decapoda (crabs, shrimps and hermit crabs)",
+   "Plate 86 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o087-01",
@@ -4668,7 +6740,11 @@
   "h": 640,
   "score": 0,
   "plate": 87,
-  "genus": "Pegasus"
+  "genus": "Pegasus",
+  "caption": [
+   "Chrysophrys aurata (Cuvier)  (Fig. 5)",
+   "Fish \u00b7 a scale of the gilt-head bream"
+  ]
  },
  {
   "id": "o087-02",
@@ -4677,7 +6753,11 @@
   "h": 640,
   "score": 0,
   "plate": 87,
-  "genus": "Pegasus"
+  "genus": "Pegasus",
+  "caption": [
+   "Box vulgaris (Cuvier)  (Fig. 7)",
+   "Fish \u00b7 a scale of the bogue"
+  ]
  },
  {
   "id": "o087-03",
@@ -4686,7 +6766,11 @@
   "h": 640,
   "score": 0,
   "plate": 87,
-  "genus": "Pegasus"
+  "genus": "Pegasus",
+  "caption": [
+   "Solea vulgaris (Quensel)  (Fig. 13)",
+   "Fish \u00b7 a scale of the common sole"
+  ]
  },
  {
   "id": "o087-04",
@@ -4695,7 +6779,11 @@
   "h": 640,
   "score": 0,
   "plate": 87,
-  "genus": "Pegasus"
+  "genus": "Pegasus",
+  "caption": [
+   "Scarus enneacanthus (Bleeker)  (Fig. 14)",
+   "Fish \u00b7 a scale of a parrotfish"
+  ]
  },
  {
   "id": "o087-05",
@@ -4704,7 +6792,11 @@
   "h": 640,
   "score": 0,
   "plate": 87,
-  "genus": "Pegasus"
+  "genus": "Pegasus",
+  "caption": [
+   "Teleostei (bony fishes and fish scales)",
+   "Plate 87 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o087-06",
@@ -4713,7 +6805,11 @@
   "h": 640,
   "score": 0,
   "plate": 87,
-  "genus": "Pegasus"
+  "genus": "Pegasus",
+  "caption": [
+   "Haemulon elegans (Cuvier)  (Fig. 15)",
+   "Fish \u00b7 a scale of a grunt"
+  ]
  },
  {
   "id": "o088-01",
@@ -4722,7 +6818,11 @@
   "h": 640,
   "score": 0,
   "plate": 88,
-  "genus": "Pilema"
+  "genus": "Pilema",
+  "caption": [
+   "Discomedusae, Rhizostomae (root-mouthed jellyfish)",
+   "Plate 88 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o088-02",
@@ -4731,7 +6831,11 @@
   "h": 640,
   "score": 0,
   "plate": 88,
-  "genus": "Pilema"
+  "genus": "Pilema",
+  "caption": [
+   "Discomedusae, Rhizostomae (root-mouthed jellyfish)",
+   "Plate 88 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o088-03",
@@ -4740,7 +6844,11 @@
   "h": 640,
   "score": 0,
   "plate": 88,
-  "genus": "Pilema"
+  "genus": "Pilema",
+  "caption": [
+   "Discomedusae, Rhizostomae (root-mouthed jellyfish)",
+   "Plate 88 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o088-04",
@@ -4749,7 +6857,11 @@
   "h": 640,
   "score": 0,
   "plate": 88,
-  "genus": "Pilema"
+  "genus": "Pilema",
+  "caption": [
+   "Discomedusae, Rhizostomae (root-mouthed jellyfish)",
+   "Plate 88 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o088-05",
@@ -4758,7 +6870,11 @@
   "h": 640,
   "score": 0,
   "plate": 88,
-  "genus": "Pilema"
+  "genus": "Pilema",
+  "caption": [
+   "Discomedusae, Rhizostomae (root-mouthed jellyfish)",
+   "Plate 88 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o088-06",
@@ -4767,7 +6883,11 @@
   "h": 640,
   "score": 0,
   "plate": 88,
-  "genus": "Pilema"
+  "genus": "Pilema",
+  "caption": [
+   "Discomedusae, Rhizostomae (root-mouthed jellyfish)",
+   "Plate 88 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o088-07",
@@ -4776,7 +6896,11 @@
   "h": 640,
   "score": 0,
   "plate": 88,
-  "genus": "Pilema"
+  "genus": "Pilema",
+  "caption": [
+   "Discomedusae, Rhizostomae (root-mouthed jellyfish)",
+   "Plate 88 \u00b7 Kunstformen der Natur (Haeckel, 1904)"
+  ]
  },
  {
   "id": "o100-01",
@@ -4785,7 +6909,11 @@
   "h": 640,
   "score": 0,
   "plate": 100,
-  "genus": "Antilope"
+  "genus": "Antilope",
+  "caption": [
+   "Tetraceros quadricornis (Blainville)  (Fig. 1)",
+   "Antelope \u00b7 the four-horned antelope, India"
+  ]
  },
  {
   "id": "o100-02",
@@ -4794,7 +6922,11 @@
   "h": 640,
   "score": 0,
   "plate": 100,
-  "genus": "Antilope"
+  "genus": "Antilope",
+  "caption": [
+   "Catoblepas gnu (Sundevall)  (Fig. 2)",
+   "Antelope \u00b7 the wildebeest, southern Africa"
+  ]
  },
  {
   "id": "o100-03",
@@ -4803,7 +6935,11 @@
   "h": 640,
   "score": 0,
   "plate": 100,
-  "genus": "Antilope"
+  "genus": "Antilope",
+  "caption": [
+   "Tragelaphus gratus (Sclater)  (Fig. 3)",
+   "Antelope \u00b7 the sitatunga, a marsh antelope, West Africa"
+  ]
  },
  {
   "id": "o100-04",
@@ -4812,7 +6948,11 @@
   "h": 640,
   "score": 0,
   "plate": 100,
-  "genus": "Antilope"
+  "genus": "Antilope",
+  "caption": [
+   "Antilope ellipsiprymna (Gray)  (Fig. 5)",
+   "Antelope \u00b7 the waterbuck, southern Africa"
+  ]
  },
  {
   "id": "o100-05",
@@ -4821,7 +6961,11 @@
   "h": 640,
   "score": 0,
   "plate": 100,
-  "genus": "Antilope"
+  "genus": "Antilope",
+  "caption": [
+   "Antilocapra americana (Owen)  (Fig. 4)",
+   "Antelope \u00b7 the pronghorn, North America"
+  ]
  },
  {
   "id": "o100-06",
@@ -4830,7 +6974,11 @@
   "h": 640,
   "score": 0,
   "plate": 100,
-  "genus": "Antilope"
+  "genus": "Antilope",
+  "caption": [
+   "Hippotragus niger (Harris)  (Fig. 6)",
+   "Antelope \u00b7 the sable antelope, southern Africa"
+  ]
  },
  {
   "id": "o100-07",
@@ -4839,7 +6987,11 @@
   "h": 640,
   "score": 0,
   "plate": 100,
-  "genus": "Antilope"
+  "genus": "Antilope",
+  "caption": [
+   "Addax nasomaculatus (Gray)  (Fig. 7)",
+   "Antelope \u00b7 the addax, north-east Africa"
+  ]
  },
  {
   "id": "o100-08",
@@ -4848,7 +7000,11 @@
   "h": 640,
   "score": 0,
   "plate": 100,
-  "genus": "Antilope"
+  "genus": "Antilope",
+  "caption": [
+   "Tragelaphus kudu (Gray)  (Fig. 8)",
+   "Antelope \u00b7 the greater kudu with spiral horns"
+  ]
  },
  {
   "id": "o100-09",
@@ -4857,6 +7013,10 @@
   "h": 640,
   "score": 0,
   "plate": 100,
-  "genus": "Antilope"
+  "genus": "Antilope",
+  "caption": [
+   "Tragelaphus scriptus (Sundevall)  (Fig. 9)",
+   "Antelope \u00b7 the bushbuck, west central Africa"
+  ]
  }
 ]

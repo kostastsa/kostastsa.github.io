@@ -2,6 +2,8 @@
 // margins at the left and the right of the page. Each load draws a new set. A figure with a higher score in
 // mdview comes up more often: its weight is exp(0.5 * score), as in viewkit (kit.watermark).
 // The list of figures comes from data/art.json (scripts/import_art.py), inline in the page as #art-data.
+// The pointer on a figure shows a tip with its caption (f.caption: the name, then the kind and a short description).
+// The figures stay behind the page (pointer-events: none), so the script finds the figure under the pointer itself.
 (() => {
   const el = document.getElementById("art-data");
   if (!el) return;
@@ -59,4 +61,44 @@
   };
   layout();
   addEventListener("resize", layout);
+
+  const tip = document.createElement("div");
+  tip.className = "art-tip";
+  tip.setAttribute("role", "tooltip");
+  document.body.appendChild(tip);
+  const root = document.documentElement, pool = sides.flat();
+  let shown = null;
+  const hit = ev => {
+    if (ev.target !== root && ev.target !== document.body) return null;  // only on the empty margin
+    return pool.find(({f, d}) => {
+      if (d.hidden || !Array.isArray(f.caption) || !f.caption.length) return false;
+      const r = d.getBoundingClientRect();
+      return ev.clientX >= r.left && ev.clientX <= r.right && ev.clientY >= r.top && ev.clientY <= r.bottom;
+    }) || null;
+  };
+  const hide = () => {
+    if (shown) shown.d.classList.remove("on");
+    tip.classList.remove("on");
+    shown = null;
+  };
+  document.addEventListener("mousemove", ev => {
+    const it = hit(ev);
+    if (!it) return hide();
+    if (it !== shown) {
+      if (shown) shown.d.classList.remove("on");
+      tip.replaceChildren(...it.f.caption.map((t, i) => {
+        const line = document.createElement("div");
+        line.className = i ? "art-desc" : "art-name";
+        line.textContent = t;
+        return line;
+      }));
+      it.d.classList.add("on");
+      tip.classList.add("on");
+      shown = it;
+    }
+    tip.style.left = Math.max(4, Math.min(ev.clientX + 14, root.clientWidth - tip.offsetWidth - 8)) + "px";
+    tip.style.top = Math.max(4, Math.min(ev.clientY + 14, root.clientHeight - tip.offsetHeight - 8)) + "px";
+  });
+  root.addEventListener("mouseleave", hide);
+  addEventListener("scroll", hide, {passive: true});
 })();

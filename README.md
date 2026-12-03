@@ -45,3 +45,5 @@ To update the figures after you vote in mdview:
 The script also takes all the figures of the plates in `scripts/art-plates.txt`, with or without a vote. A figure without a vote gets the score 0. To use only the voted figures, empty this file.
 
 The script takes only the Haeckel figures (ids `oNNN-NN`). It does not take the other mdview figures (ids `pNNN-N`), because their source is under copyright. The color and the opacity are in `assets/css/main.css` (`.art`).
+
+Each figure has the caption from the mdview manifest (`caption`: the name, then the kind and a short description). When the pointer is on a figure, a tooltip shows the caption (`.art-tip` in `assets/css/main.css`). After a change of the captions in mdview, run the script again.

@@ -7,6 +7,8 @@ It does not take the other figures (ids pNNN-N), because their source is under c
 
 It copies each figure with a score of at least --min-score, and each figure of a plate in scripts/art-plates.txt
 (score 0 if it has no vote), to static/art/ and writes data/art.json.
+Each figure keeps its caption from the manifest (two lines: the name with the figure numbers, then the kind and a
+short description). The page shows it in a tip when the pointer is on the figure.
 It removes old figures from static/art/. Run it again when the scores change in mdview.
 
     python3 scripts/import_art.py [--min-score 1]
@@ -63,7 +65,8 @@ def main():
         if score < args.min_score and plate not in keep_plates:
             continue
         picked.append({"id": fid, "file": f["line"], "w": f["w"], "h": f["h"], "score": score,
-                       "plate": plate, "genus": m.group(2).capitalize() if m else ""})
+                       "plate": plate, "genus": m.group(2).capitalize() if m else "",
+                       "caption": [str(t).strip() for t in f.get("caption") or [] if str(t).strip()]})
 
     OUT_IMG.mkdir(parents=True, exist_ok=True)
     keep = {p["file"] for p in picked}

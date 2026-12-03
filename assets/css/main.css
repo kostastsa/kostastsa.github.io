@@ -119,5 +119,16 @@ h3::before { content: "### "; color: var(--primary); }
   -webkit-mask-position: center; mask-position: center;
 }
 .art[hidden] { display: none; }
-@media (prefers-color-scheme: dark) { .art { --art-opacity: .22; } }
-@media print { .art { display: none; } }
+.art.on { --art-opacity: .45; }
+.art-tip {
+  position: fixed; left: -999px; top: 0; z-index: 30;
+  max-width: 22rem; padding: .25rem .55rem;
+  font-size: 12px; line-height: 1.4;
+  color: var(--text); background: var(--bg); border: 1px solid var(--rule);
+  pointer-events: none; opacity: 0; transition: opacity .15s;
+}
+.art-tip.on { opacity: 1; }
+.art-tip .art-name { font-weight: 600; }
+.art-tip .art-desc { color: var(--muted); }
+@media (prefers-color-scheme: dark) { .art { --art-opacity: .22; } .art.on { --art-opacity: .5; } }
+@media print { .art, .art-tip { display: none; } }
