@@ -61,8 +61,17 @@
       }
     });
   };
+  // Do the layout again each time its inputs change. Safari can run this script before main.css applies: then the
+  // body is as wide as the window, there are no margins, and no resize event comes when the style arrives.
+  // The ResizeObserver sees the body change width (and calls once at the start).
+  let queued = 0;
+  const relayout = () => { if (!queued) queued = requestAnimationFrame(() => { queued = 0; layout(); }); };
   layout();
-  addEventListener("resize", layout);
+  addEventListener("resize", relayout);
+  addEventListener("load", relayout);
+  addEventListener("pageshow", relayout);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) relayout(); });
+  if (window.ResizeObserver) new ResizeObserver(relayout).observe(document.body);
 
   const tip = document.createElement("div");
   tip.className = "art-tip";
