@@ -15,7 +15,8 @@
   </main>
   {{ partial "footer.html" . }}
   {{ with hugo.Data.art }}
-  <script type="application/json" id="art-data" data-base="{{ "art/" | relURL }}">{{ . | jsonify | safeJS }}</script>
+  {{ $life := slice (resources.Get "js/life.js") (resources.Get "js/life-dialog.js") | resources.Concat "js/life-bundle.js" | minify | fingerprint }}
+  <script type="application/json" id="art-data" data-base="{{ "art/" | relURL }}" data-life="{{ $life.RelPermalink }}">{{ . | jsonify | safeJS }}</script>
   {{ with resources.Get "js/art.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}
   {{ end }}
 </body>

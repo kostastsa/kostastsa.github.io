@@ -47,3 +47,13 @@ The script also takes all the figures of the plates in `scripts/art-plates.txt`,
 The script takes only the Haeckel figures (ids `oNNN-NN`). It does not take the other mdview figures (ids `pNNN-N`), because their source is under copyright. The color and the opacity are in `assets/css/main.css` (`.art`).
 
 Each figure has the caption from the mdview manifest (`caption`: the name, then the kind and a short description). When the pointer is on a figure, a tooltip shows the caption (`.art-tip` in `assets/css/main.css`). After a change of the captions in mdview, run the script again.
+
+### Life from a figure
+
+A click on a figure in the margin opens a dialog with the Game of Life. The start state is the mask of the figure: each cell that covers enough ink is alive. The dialog has controls for the start mode, the rule and the grid size.
+
+- `assets/js/life.js`: the engine and the mask code.
+- `assets/js/life-dialog.js`: the dialog. The styles are in `assets/css/main.css` (`.life-*`).
+- `assets/js/art.js`: finds the figure under the click and loads the two files above as one bundle. The page loads the bundle only on the first click.
+
+The lab page `sandbox/life/` has more controls (whole plates, the threshold, custom rules). Hugo does not publish it. To open it, see `sandbox/life/README.md`.

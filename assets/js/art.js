@@ -4,6 +4,8 @@
 // The list of figures comes from data/art.json (scripts/import_art.py), inline in the page as #art-data.
 // The pointer on a figure shows a tip with its caption (f.caption: the name, then the kind and a short description).
 // The figures stay behind the page (pointer-events: none), so the script finds the figure under the pointer itself.
+// A click on a figure opens Life from that figure (life.js + life-dialog.js, one bundle at #art-data's data-life).
+// The script loads the bundle only on the first click.
 (() => {
   const el = document.getElementById("art-data");
   if (!el) return;
@@ -77,6 +79,7 @@
     }) || null;
   };
   const hide = () => {
+    root.classList.remove("art-hover");
     if (shown) shown.d.classList.remove("on");
     tip.classList.remove("on");
     shown = null;
@@ -92,13 +95,32 @@
         line.textContent = t;
         return line;
       }));
+      if (el.dataset.life) tip.append(Object.assign(document.createElement("div"),
+                                                     {className: "art-hint", textContent: "click: Game of Life from this figure"}));
       it.d.classList.add("on");
       tip.classList.add("on");
+      if (el.dataset.life) root.classList.add("art-hover");
       shown = it;
     }
     tip.style.left = Math.max(4, Math.min(ev.clientX + 14, root.clientWidth - tip.offsetWidth - 8)) + "px";
     tip.style.top = Math.max(4, Math.min(ev.clientY + 14, root.clientHeight - tip.offsetHeight - 8)) + "px";
   });
   root.addEventListener("mouseleave", hide);
+
+  let bundle = null;
+  const loadLife = () => bundle || (bundle = new Promise((ok, bad) => {
+    const s = document.createElement("script");
+    s.src = el.dataset.life;
+    s.onload = ok;
+    s.onerror = () => { bundle = null; bad(new Error("life bundle")); };
+    document.head.appendChild(s);
+  }));
+  document.addEventListener("click", ev => {
+    if (!el.dataset.life || ev.button !== 0) return;
+    const it = hit(ev);
+    if (!it) return;
+    hide();
+    loadLife().then(() => window.openLife(it.f, el.dataset.base)).catch(() => {});
+  });
   addEventListener("scroll", hide, {passive: true});
 })();

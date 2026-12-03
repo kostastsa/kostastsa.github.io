@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Life from Haeckel (sandbox)</title>
+<style>
+@font-face { font-family: "Plex Mono"; font-weight: 400; src: url("../../static/fonts/plex-mono-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Plex Mono"; font-weight: 600; src: url("../../static/fonts/plex-mono-600-normal.woff2") format("woff2"); }
+:root {
+  --bg: #ffffff; --text: #232333; --muted: #737373; --rule: #e6e6e6;
+  --primary: #dc143c; --border: #663399; --accent: #c400c4;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #202124; --text: #f2f2f2; --muted: #a8a8a8; --rule: #34363a;
+          --primary: #50fa7b; --border: #0066ff; --accent: #ff55ff; }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: var(--bg); color: var(--text);
+  font: 13px/1.6 "Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  display: grid; grid-template-columns: 19rem 1fr; min-height: 100vh;
+}
+aside { padding: 1.2rem 1.2rem 2rem; border-right: 1px dotted var(--border); overflow-y: auto; max-height: 100vh; }
+h1 { font-size: 15px; margin: 0 0 .2rem; }
+h1::before { content: "# "; color: var(--primary); }
+.sub { color: var(--muted); margin: 0 0 1rem; }
+fieldset { border: 0; border-top: 1px solid var(--rule); margin: 0 0 .6rem; padding: .5rem 0 0; }
+legend { color: var(--muted); padding: 0 .4rem 0 0; font-size: 12px; text-transform: lowercase; }
+label { display: grid; grid-template-columns: 6.5rem 1fr 3rem; align-items: center; gap: .4rem; margin: .25rem 0; }
+label.check { grid-template-columns: auto 1fr; }
+label output { color: var(--muted); text-align: right; font-size: 12px; }
+select, input[type=text], button {
+  font: inherit; color: var(--text); background: var(--bg);
+  border: 1px solid var(--rule); padding: .15rem .35rem; min-width: 0;
+}
+select, input[type=text] { width: 100%; }
+label > select, label > input[type=text] { grid-column: 2 / 4; }
+input[type=range] { width: 100%; accent-color: var(--primary); }
+input[type=checkbox] { accent-color: var(--primary); }
+button { cursor: pointer; }
+button:hover { border-color: var(--primary); }
+button.primary { background: var(--primary); color: var(--bg); border-color: var(--primary); font-weight: 600; }
+.row { display: flex; gap: .4rem; flex-wrap: wrap; margin: .4rem 0; }
+.row button { flex: 1; }
+.seg { display: flex; margin: .25rem 0 .4rem; }
+.seg button { flex: 1; border-radius: 0; }
+.seg button[aria-pressed=true] { border-color: var(--primary); color: var(--primary); font-weight: 600; }
+main { position: relative; display: grid; place-items: center; padding: 1.5rem; overflow: hidden; }
+#stage { position: relative; }
+#stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+#life { image-rendering: pixelated; cursor: crosshair; touch-action: none; }
+#ghost { opacity: .14; }
+#stats { position: absolute; left: 1.2rem; top: 1rem; color: var(--muted); font-size: 12px; white-space: pre; }
+#stats b { color: var(--text); font-weight: 600; }
+#caption { position: absolute; left: 1.2rem; right: 1.2rem; bottom: .9rem; color: var(--muted); font-size: 12px; text-align: center; }
+#caption b { color: var(--text); }
+.hint { color: var(--muted); font-size: 11px; margin-top: 1rem; }
+kbd { border: 1px solid var(--rule); padding: 0 .25rem; font: inherit; }
+.err { color: var(--primary); }
+@media (max-width: 760px) {
+  body { grid-template-columns: 1fr; }
+  aside { max-height: none; border-right: 0; border-bottom: 1px dotted var(--border); }
+  main { min-height: 90vw; }
+}
+</style>
+</head>
+<body>
+<aside>
+  <h1>Life from Haeckel</h1>
+  <p class="sub">The start state is the binary mask of a figure (or of a whole plate) from the margins.</p>
+
+  <fieldset>
+    <legend>source</legend>
+    <div class="seg" role="group">
+      <button id="srcFig" aria-pressed="true">figure</button>
+      <button id="srcPlate" aria-pressed="false">plate</button>
+    </div>
+    <label>figure <select id="pick"></select></label>
+    <div class="row"><button id="random">random</button></div>
+  </fieldset>
+
+  <fieldset>
+    <legend>start mask</legend>
+    <label>mode
+      <select id="mode">
+        <option value="lines">lines: the ink only</option>
+        <option value="soup">soup: lines + random inside</option>
+        <option value="solid">solid: lines + filled inside</option>
+      </select>
+    </label>
+    <label>cells <input type="range" id="cols" min="48" max="480" step="8" value="192"><output id="colsO"></output></label>
+    <label>ink ≥ <input type="range" id="th" min="0.01" max="0.6" step="0.01" value="0.12"><output id="thO"></output></label>
+    <label>density <input type="range" id="dens" min="0.05" max="0.9" step="0.01" value="0.35"><output id="densO"></output></label>
+    <label>border <input type="range" id="pad" min="0" max="0.4" step="0.01" value="0.15"><output id="padO"></output></label>
+  </fieldset>
+
+  <fieldset>
+    <legend>rule</legend>
+    <label>preset
+      <select id="preset">
+        <option value="B3/S23">Conway: B3/S23</option>
+        <option value="B36/S23">HighLife: B36/S23</option>
+        <option value="B3678/S34678">Day &amp; Night: B3678/S34678</option>
+        <option value="B3/S12345">Maze: B3/S12345</option>
+        <option value="B3/S1234">Mazectric: B3/S1234</option>
+        <option value="B35678/S5678">Diamoeba: B35678/S5678</option>
+        <option value="B4678/S35678">Anneal: B4678/S35678</option>
+        <option value="B2/S">Seeds: B2/S</option>
+        <option value="B1357/S1357">Replicator: B1357/S1357</option>
+        <option value="">custom…</option>
+      </select>
+    </label>
+    <label>rule <input type="text" id="rule" value="B3/S23" spellcheck="false"></label>
+    <label class="check"><input type="checkbox" id="wrap" checked> wrap the edges (torus)</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>run</legend>
+    <div class="row">
+      <button id="play" class="primary">play</button>
+      <button id="step">step</button>
+      <button id="reset">reset</button>
+    </div>
+    <label>speed <input type="range" id="speed" min="1" max="60" step="1" value="15"><output id="speedO"></output></label>
+    <label>trails <input type="range" id="trail" min="0" max="0.97" step="0.01" value="0.85"><output id="trailO"></output></label>
+    <label class="check"><input type="checkbox" id="ghostOn" checked> show the figure behind</label>
+  </fieldset>
+
+  <div class="row"><button id="link">copy link to this state</button></div>
+
+  <p class="hint">
+    <kbd>space</kbd> play/pause · <kbd>→</kbd> step · <kbd>r</kbd> reset · <kbd>n</kbd> random<br>
+    Drag on the grid to draw cells. Hold <kbd>shift</kbd> to erase.<br>
+    Art: Ernst Haeckel, <i>Kunstformen der Natur</i> (1904), public domain.
+  </p>
+</aside>
+
+<main>
+  <div id="stats"></div>
+  <div id="stage"><canvas id="ghost"></canvas><canvas id="life"></canvas></div>
+  <div id="caption"></div>
+</main>
+
+<script src="../../assets/js/life.js"></script>
+<script>
+(async () => {
+  const DATA = "../../data/art.json", ART = "../../static/art/";
+  const $ = id => document.getElementById(id);
+  const ui = {};
+  for (const id of ["srcFig", "srcPlate", "pick", "random", "mode", "cols", "th", "dens", "pad", "preset", "rule",
+                    "wrap", "play", "step", "reset", "speed", "trail", "ghostOn", "link", "stats", "caption",
+                    "stage", "ghost", "life"]) ui[id] = $(id);
+
+  let figs;
+  try { figs = await (await fetch(DATA)).json(); }
+  catch (e) {
+    ui.caption.innerHTML = `<span class="err">Cannot read ${DATA}. Serve the repo root over HTTP (see README.md).</span>`;
+    return;
+  }
+  const byId = new Map(figs.map(f => [f.id, f]));
+  const plates = [...new Set(figs.map(f => f.plate))].sort((a, b) => a - b);
+  const plateFigs = p => figs.filter(f => f.plate === p).sort((a, b) => a.id.localeCompare(b.id));
+  const nameOf = f => (f.caption && f.caption[0] || f.id).replace(/\s+\(Fig\..*$/, "").replace(/\s+\(.*?\)\s*$/, "");
+
+  // ---- state (also in the URL hash) ----
+  const st = {src: "fig", id: figs[0].id, plate: plates[0], mode: "lines", cols: 192, th: 0.12, dens: 0.35,
+              pad: 0.15, rule: "B3/S23", wrap: true, speed: 15, trail: 0.85, ghost: true, seed: 1};
+  const readHash = () => {
+    const h = new URLSearchParams(location.hash.slice(1));
+    for (const [k, v] of h) {
+      if (!(k in st)) continue;
+      st[k] = typeof st[k] === "number" ? +v : typeof st[k] === "boolean" ? v === "1" : v;
+    }
+    if (!byId.has(st.id)) st.id = figs[0].id;
+    if (!plates.includes(st.plate)) st.plate = plates[0];
+  };
+  const writeHash = () => {
+    const h = new URLSearchParams();
+    for (const [k, v] of Object.entries(st)) h.set(k, typeof v === "boolean" ? (v ? "1" : "0") : v);
+    history.replaceState(null, "", "#" + h);
+  };
+  readHash();
+
+  // ---- images ----
+  const cache = new Map();
+  const loadImg = file => {
+    if (!cache.has(file)) cache.set(file, new Promise((ok, bad) => {
+      const im = new Image();
+      im.onload = () => ok(im);
+      im.onerror = () => bad(new Error(file));
+      im.src = ART + file;
+    }));
+    return cache.get(file);
+  };
+
+  // ---- colors from the CSS, for the canvas ----
+  let col = {};
+  const readColors = () => {
+    const cs = getComputedStyle(document.documentElement);
+    const rgb = v => {
+      const c = document.createElement("canvas").getContext("2d");
+      c.fillStyle = cs.getPropertyValue(v).trim();
+      const h = c.fillStyle;   // normalized to #rrggbb
+      return [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+    };
+    col = {primary: rgb("--primary"), text: cs.getPropertyValue("--text").trim()};
+  };
+  readColors();
+
+  // ---- the automaton ----
+  let src = null, life = null, start = null, heat = null, img = null, ctx = null;
+  let running = false, hashes = [], period = 0, startPop = 0;
+
+  const buildSource = async () => {
+    if (st.src === "fig") {
+      const f = byId.get(st.id);
+      src = composeFigure(await loadImg(f.file), {pad: st.pad});
+      ui.caption.innerHTML = "";
+      const [name, desc] = f.caption || [f.id, ""];
+      ui.caption.append(Object.assign(document.createElement("b"), {textContent: name}), document.createElement("br"),
+                        document.createTextNode(`${desc} · plate ${f.plate}`));
+    } else {
+      const list = plateFigs(st.plate);
+      src = composePlate(await Promise.all(list.map(f => loadImg(f.file))), {pad: Math.max(0.02, st.pad / 2)});
+      ui.caption.innerHTML = "";
+      ui.caption.append(Object.assign(document.createElement("b"), {textContent: `Plate ${st.plate}`}),
+                        document.createTextNode(` · ${list.length} figures · ${list[0].genus}`));
+    }
+    drawGhost();
+    layout();
+  };
+
+  const drawGhost = () => {
+    const g = ui.ghost, c = g.getContext("2d");
+    g.width = src.width; g.height = src.height;
+    c.drawImage(src, 0, 0);
+    c.globalCompositeOperation = "source-in";
+    c.fillStyle = col.text;
+    c.fillRect(0, 0, g.width, g.height);
+    c.globalCompositeOperation = "source-over";
+    g.style.display = st.ghost ? "" : "none";
+  };
+
+  const rebuild = () => {   // a new grid and a new start state from the source
+    if (!src) return;
+    const cols = st.cols, rows = Math.max(8, Math.round(cols * src.height / src.width));
+    start = maskFromCanvas(src, cols, rows, {mode: st.mode, threshold: st.th, density: st.dens, seed: st.seed});
+    if (!life || life.cols !== cols || life.rows !== rows) {
+      life = new Life(cols, rows, st.rule, {wrap: st.wrap});
+      ui.life.width = cols; ui.life.height = rows;
+      ctx = ui.life.getContext("2d");
+      img = ctx.createImageData(cols, rows);
+    }
+    life.wrap = st.wrap;
+    if (!life.setRule(st.rule)) life.setRule("B3/S23");
+    reset();
+  };
+
+  const reset = () => {
+    life.load(start);
+    heat = new Float32Array(start.length);
+    for (let i = 0; i < start.length; i++) heat[i] = start[i];
+    startPop = life.pop; hashes = []; period = 0;
+    render(); stats();
+  };
+
+  const hash = a => {   // FNV-1a over the cells, for the detection of a cycle
+    let h = 2166136261;
+    for (let i = 0; i < a.length; i++) h = Math.imul(h ^ a[i], 16777619);
+    return h >>> 0;
+  };
+
+  const advance = () => {
+    life.step();
+    const a = life.cells, d = st.trail;
+    for (let i = 0; i < a.length; i++) heat[i] = a[i] ? 1 : heat[i] * d;
+    if (!period) {
+      const h = hash(a), j = hashes.lastIndexOf(h);
+      if (j >= 0) period = hashes.length - j;
+      hashes.push(h);
+      if (hashes.length > 64) hashes.shift();
+    }
+  };
+
+  const render = () => {
+    const a = life.cells, p = img.data, [r, g, b] = col.primary;
+    for (let i = 0, k = 0; i < a.length; i++, k += 4) {
+      p[k] = r; p[k + 1] = g; p[k + 2] = b;
+      p[k + 3] = a[i] ? 255 : st.trail ? heat[i] * 110 : 0;
+    }
+    ctx.putImageData(img, 0, 0);
+  };
+
+  const stats = () => {
+    const ratio = startPop ? (100 * life.pop / startPop).toFixed(0) : "–";
+    ui.stats.innerHTML = `gen  <b>${life.gen}</b>\npop  <b>${life.pop}</b>  (${ratio}% of start)\n` +
+      `grid ${life.cols}×${life.rows}  ${life.rule.text}` +
+      (life.pop === 0 ? "\n<b>extinct</b>" : period ? `\n<b>${period === 1 ? "still" : "cycle, period " + period}</b>` : "");
+  };
+
+  // ---- layout: the largest box with the aspect of the source ----
+  const layout = () => {
+    if (!src) return;
+    const m = ui.stage.parentElement.getBoundingClientRect();
+    const k = Math.min((m.width - 48) / src.width, (m.height - 96) / src.height);
+    ui.stage.style.width = src.width * k + "px";
+    ui.stage.style.height = src.height * k + "px";
+  };
+  addEventListener("resize", layout);
+
+  // ---- the loop ----
+  let last = 0, acc = 0;
+  const frame = t => {
+    if (running) {
+      acc += Math.min(250, t - (last || t));
+      const dt = 1000 / st.speed;
+      let n = 0;
+      while (acc >= dt && n < 8) { advance(); acc -= dt; n++; }
+      if (n) { render(); stats(); }
+    }
+    last = t;
+    requestAnimationFrame(frame);
+  };
+  requestAnimationFrame(frame);
+
+  const setRunning = v => {
+    running = v; acc = 0;
+    ui.play.textContent = v ? "pause" : "play";
+  };
+
+  // ---- controls ----
+  const fillPick = () => {
+    ui.pick.replaceChildren();
+    ui.pick.previousSibling.textContent = st.src === "fig" ? "figure " : "plate ";
+    if (st.src === "fig") {
+      for (const p of plates) {
+        const og = document.createElement("optgroup");
+        og.label = `Plate ${p}`;
+        for (const f of plateFigs(p)) og.append(new Option(`${nameOf(f)} · ${f.id}`, f.id));
+        ui.pick.append(og);
+      }
+      ui.pick.value = st.id;
+    } else {
+      for (const p of plates) {
+        const l = plateFigs(p);
+        ui.pick.append(new Option(`Plate ${p} · ${l[0].genus} · ${l.length}`, p));
+      }
+      ui.pick.value = String(st.plate);
+    }
+    ui.srcFig.setAttribute("aria-pressed", st.src === "fig");
+    ui.srcPlate.setAttribute("aria-pressed", st.src === "plate");
+  };
+
+  const sync = () => {   // the state into the controls
+    for (const k of ["mode", "cols", "th", "dens", "pad", "speed", "trail"]) ui[k].value = st[k];
+    ui.rule.value = st.rule;
+    ui.preset.value = [...ui.preset.options].some(o => o.value === st.rule) ? st.rule : "";
+    ui.wrap.checked = st.wrap;
+    ui.ghostOn.checked = st.ghost;
+    $("colsO").textContent = st.cols;
+    $("thO").textContent = Math.round(st.th * 100) + "%";
+    $("densO").textContent = Math.round(st.dens * 100) + "%";
+    $("padO").textContent = Math.round(st.pad * 100) + "%";
+    $("speedO").textContent = st.speed + "/s";
+    $("trailO").textContent = st.trail ? st.trail.toFixed(2) : "off";
+    ui.dens.closest("label").style.opacity = st.mode === "soup" ? 1 : .4;
+  };
+
+  const change = async (k, v, how) => {
+    st[k] = v;
+    sync(); writeHash();
+    if (how === "source") { await buildSource(); rebuild(); }
+    else if (how === "mask") rebuild();
+  };
+
+  const pickRandom = () => {
+    if (st.src === "fig") {   // weighted by the mdview score, as in the margins
+      const w = figs.map(f => Math.exp(0.5 * Math.max(-6, Math.min(6, f.score || 0))));
+      let x = Math.random() * w.reduce((a, b) => a + b, 0), i = 0;
+      while (i < figs.length - 1 && (x -= w[i]) >= 0) i++;
+      st.id = figs[i].id;
+    } else st.plate = plates[Math.floor(Math.random() * plates.length)];
+    st.seed = 1 + Math.floor(Math.random() * 1e6);
+    fillPick();
+    change("seed", st.seed, "source");
+  };
+
+  ui.srcFig.onclick = () => { st.src = "fig"; fillPick(); change("src", "fig", "source"); };
+  ui.srcPlate.onclick = () => {
+    st.src = "plate"; st.plate = byId.get(st.id).plate; fillPick(); change("src", "plate", "source");
+  };
+  ui.pick.onchange = () => st.src === "fig" ? change("id", ui.pick.value, "source") : change("plate", +ui.pick.value, "source");
+  ui.random.onclick = pickRandom;
+  ui.mode.onchange = () => change("mode", ui.mode.value, "mask");
+  ui.cols.oninput = () => change("cols", +ui.cols.value, "mask");
+  ui.th.oninput = () => change("th", +ui.th.value, "mask");
+  ui.dens.oninput = () => change("dens", +ui.dens.value, "mask");
+  ui.pad.oninput = () => change("pad", +ui.pad.value, "source");
+  ui.preset.onchange = () => { if (ui.preset.value) change("rule", ui.preset.value, "mask"); else ui.rule.focus(); };
+  ui.rule.onchange = () => {
+    const r = parseRule(ui.rule.value);
+    ui.rule.style.borderColor = r ? "" : "var(--primary)";
+    if (r) change("rule", r.text, "mask");
+  };
+  ui.wrap.onchange = () => { st.wrap = ui.wrap.checked; life.wrap = st.wrap; writeHash(); };
+  ui.speed.oninput = () => change("speed", +ui.speed.value);
+  ui.trail.oninput = () => { change("trail", +ui.trail.value); render(); };
+  ui.ghostOn.onchange = () => { st.ghost = ui.ghostOn.checked; ui.ghost.style.display = st.ghost ? "" : "none"; writeHash(); };
+  ui.play.onclick = () => setRunning(!running);
+  ui.step.onclick = () => { setRunning(false); advance(); render(); stats(); };
+  ui.reset.onclick = () => { setRunning(false); reset(); };
+  ui.link.onclick = async () => {
+    writeHash();
+    try { await navigator.clipboard.writeText(location.href); ui.link.textContent = "copied"; }
+    catch (e) { ui.link.textContent = "copy failed: see the address bar"; }
+    setTimeout(() => ui.link.textContent = "copy link to this state", 1500);
+  };
+
+  addEventListener("keydown", ev => {
+    if (ev.target.matches("input[type=text], select")) return;
+    if (ev.key === " ") { ev.preventDefault(); setRunning(!running); }
+    else if (ev.key === "ArrowRight") ui.step.onclick();
+    else if (ev.key === "r") ui.reset.onclick();
+    else if (ev.key === "n") pickRandom();
+  });
+
+  // ---- draw on the grid ----
+  let paint = null;
+  const cellAt = ev => {
+    const r = ui.life.getBoundingClientRect();
+    return [Math.floor((ev.clientX - r.left) / r.width * life.cols), Math.floor((ev.clientY - r.top) / r.height * life.rows)];
+  };
+  ui.life.addEventListener("pointerdown", ev => {
+    const [x, y] = cellAt(ev);
+    paint = ev.shiftKey ? 0 : 1;
+    ui.life.setPointerCapture(ev.pointerId);
+    life.set(x, y, paint); heat[y * life.cols + x] = paint;
+    period = 0; hashes = [];
+    render(); stats();
+  });
+  ui.life.addEventListener("pointermove", ev => {
+    if (paint === null) return;
+    const [x, y] = cellAt(ev);
+    life.set(x, y, paint);
+    if (x >= 0 && y >= 0 && x < life.cols && y < life.rows) heat[y * life.cols + x] = paint;
+    render(); stats();
+  });
+  ui.life.addEventListener("pointerup", () => paint = null);
+
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { readColors(); drawGhost(); render(); });
+
+  fillPick(); sync();
+  await buildSource();
+  rebuild();
+})();
+</script>
+</body>
+</html>
