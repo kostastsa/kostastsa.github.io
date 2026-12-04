@@ -8,6 +8,7 @@ enableRobotsTXT = true
   tagline = "ML researcher. Bayesian inference for dynamical systems and signal processing."
   description = "Personal website of Kostas Tsampourakis: research, publications and CV."
   avatar = "/images/profile.jpg"
+  avatarLine = "/images/avatar-outline.webp"   # shown in place of avatar; a click opens Life
 
 [[params.social]]
   name = "Google Scholar"

@@ -78,6 +78,14 @@ h3::before { content: "### "; color: var(--primary); }
 .intro::after { content: ""; display: table; clear: both; }
 .avatar { float: right; width: 120px; height: 120px; object-fit: cover; border-radius: 50%; margin: .3rem 0 1rem 1.5rem; }
 .intro p:first-of-type { margin-top: 0; }
+/* The avatar as a line drawing in the theme color (an RGBA image with the ink in alpha, as a mask). A click opens Life. */
+.avatar-line {
+  float: right; width: 150px; height: 150px; margin: 0 0 .8rem 1.5rem; padding: 0; border: 0; cursor: pointer;
+  background: var(--primary); transition: background-color .2s ease, transform .2s ease;
+  -webkit-mask: var(--line) center / contain no-repeat; mask: var(--line) center / contain no-repeat;
+}
+.avatar-line:hover { transform: scale(1.04); }
+.avatar-line:focus-visible { outline: 2px dotted var(--primary); outline-offset: 4px; }
 
 /* Post list (blog) */
 .entry { padding: 1rem 0; }
@@ -97,6 +105,7 @@ h3::before { content: "### "; color: var(--primary); }
 @media (max-width: 30rem) {
   .news li { grid-template-columns: 1fr; gap: 0; }
   .avatar { width: 88px; height: 88px; }
+  .avatar-line { width: 110px; height: 110px; }
 }
 
 /* Publications */

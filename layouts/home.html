@@ -1,6 +1,11 @@
 {{ define "main" }}
 <section class="intro">
-  {{ with site.Params.avatar }}<img class="avatar" src="{{ . | relURL }}" alt="Photo of {{ site.Title }}" width="120" height="120">{{ end }}
+  {{ with site.Params.avatarLine }}
+  {{ $u := . | relURL }}
+  {{ $fig := dict "id" "avatar" "file" $u "caption" (slice site.Title "A line drawing from a photo") }}
+  <button type="button" class="avatar-line" style="{{ printf "--line: url(%q)" $u | safeCSS }}" data-life-fig="{{ $fig | jsonify }}"
+          aria-label="Line drawing of {{ site.Title }}. Opens the Game of Life." title="Click: Game of Life from this drawing"></button>
+  {{ else }}{{ with site.Params.avatar }}<img class="avatar" src="{{ . | relURL }}" alt="Photo of {{ site.Title }}" width="120" height="120">{{ end }}{{ end }}
   {{ .Content }}
 </section>
 

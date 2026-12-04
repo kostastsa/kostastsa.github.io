@@ -15,6 +15,9 @@ The `-D` flag also shows the draft posts.
 - News items: `data/news.yaml` (newest first).
 - Publications: `content/publications.md`.
 - CV: replace `static/cv.pdf`.
+- Avatar: the line drawing `static/images/avatar-outline.webp` (`avatarLine` in `hugo.toml`), in the theme color. A click on it opens Life. Without `avatarLine`, the page shows the photo `avatar`. To make a new drawing:
+  1. Run `swift scripts/person_mask.swift photo.jpg mask.png` (a person mask, made on the Mac).
+  2. Run `uv run --with opencv-python-headless --with numpy scripts/photo_outline.py photo.jpg static/images/avatar-outline.webp --crop X,Y,W,H --width 240 --mask mask.png`.
 - Name, tagline, social links and menu: `hugo.toml`.
 
 ## Write a blog post
@@ -50,10 +53,10 @@ Each figure has the caption from the mdview manifest (`caption`: the name, then 
 
 ### Life from a figure
 
-A click on a figure in the margin opens a dialog with the Game of Life. The start state is the mask of the figure: each cell that covers enough ink is alive. The dialog has controls for the start mode, the rule and the grid size.
+A click on a figure in the margin, or on the avatar drawing, opens a dialog with the Game of Life. The start state is the mask of the figure: each cell that covers enough ink is alive. The dialog has controls for the start mode, the rule and the grid size.
 
 - `assets/js/life.js`: the engine and the mask code.
 - `assets/js/life-dialog.js`: the dialog. The styles are in `assets/css/main.css` (`.life-*`).
-- `assets/js/art.js`: finds the figure under the click and loads the two files above as one bundle. The page loads the bundle only on the first click.
+- `assets/js/art.js`: finds the figure under the click (or the element with `data-life-fig`) and loads the two files above as one bundle. The page loads the bundle only on the first click. The bundle URL is on `<body data-life>`.
 
 The lab page `sandbox/life/` has more controls (whole plates, the threshold, custom rules). Hugo does not publish it. To open it, see `sandbox/life/README.md`.

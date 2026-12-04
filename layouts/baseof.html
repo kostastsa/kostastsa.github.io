@@ -8,16 +8,16 @@
   {{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">{{ end }}
   {{ with resources.Get "css/main.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
 </head>
-<body>
+{{- $life := slice (resources.Get "js/life.js") (resources.Get "js/life-dialog.js") | resources.Concat "js/life-bundle.js" | minify | fingerprint }}
+<body data-life="{{ $life.RelPermalink }}">
   {{ partial "header.html" . }}
   <main>
     {{ block "main" . }}{{ end }}
   </main>
   {{ partial "footer.html" . }}
   {{ with hugo.Data.art }}
-  {{ $life := slice (resources.Get "js/life.js") (resources.Get "js/life-dialog.js") | resources.Concat "js/life-bundle.js" | minify | fingerprint }}
-  <script type="application/json" id="art-data" data-base="{{ "art/" | relURL }}" data-life="{{ $life.RelPermalink }}">{{ . | jsonify | safeJS }}</script>
-  {{ with resources.Get "js/art.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}
+  <script type="application/json" id="art-data" data-base="{{ "art/" | relURL }}">{{ . | jsonify | safeJS }}</script>
   {{ end }}
+  {{ with resources.Get "js/art.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}
 </body>
 </html>
